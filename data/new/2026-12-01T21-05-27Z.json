@@ -1,0 +1,32 @@
+[
+ {
+  "company": "Ricoh",
+  "role": "Co-op, Software Developer",
+  "location": "Kitchener, ON, Canada",
+  "link": "https://cbha.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/8529",
+  "source": "Indeed",
+  "jd": "**Co-op, Associate Software Developer**\n\nRicoh's Global Solutions Engineering (GSE) group has an opening for a Co-op Software Developer. GSE is part of the Software Development Center Americas (SDC-A), which works with Global teams developing software products used by our customers, ranging from small businesses to global enterprises. The solutions typically are based on scalable cloud or server architectures, and primarily implemented in Java, with other technologies used when appropriate.\n  \n  \nJoining our team, you will gain exposure to a variety of development technologies and be able to work together with developers on the global teams. We have a quiet, productive work environment, with the opportunity to collaborate with other bright software developers, enabling you to grow your skills. We encourage our team members to go beyond their job descriptions and help each other to both exceed our project goals and to grow their technical expertise.\n\n**RESPONSIBILITIES:**\n\n�· Work as independently and/or as a part of a development team, under the direction of a software development manager or a senior software developer\n\n�· Analyze requirements or specification documents\n\n�· Perform detail design and coding as required\n\n�· Complete unit and/or integration testing (as necessary) to ensure correct functionality\n\n�· Create technical documentation describing your design and implementation\n\n�· Investigate and respond to technical enquiries from external software developers\n\n**EDUCATION & EXPERIENCE:**\n\n�· Currently in a university degree or college diploma, preferably in Computer Science or an equivalent field.\n\n**SKILLS:**\n\n�· Must currently be a student seeking co-op.\n\n�· Strong object-oriented programming skills.\n\n�· Some software development experience including, Java/C# development.\n\n�· Know some Core Java, Java OEM, Android and/or iOS technologies.\n\n�· Preferably have some knowledge in using Java development tools such as Eclipse, Ant, Maven, SVN and Apache Tomcat.",
+  "posted": "2026-12-01",
+  "target": false,
+  "id": "3ee850c12b",
+  "found_at": "2026-12-01T14:05-07:00",
+  "visa": "",
+  "fit": 3,
+  "fit_why": "Core Java/Android/iOS and Java tooling; his main stack is TS/Python"
+ },
+ {
+  "company": "The Hartford",
+  "role": "Intern, Model & AI Risk Management",
+  "location": "Hartford, CT",
+  "link": "https://zapply.jobs/l/d/workday-thehartford-careers-external-R2627969",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "check sponsorship",
+  "target": false,
+  "id": "b4ec53897f",
+  "found_at": "2026-12-01T14:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ }
+]
