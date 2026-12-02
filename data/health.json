@@ -17,10 +17,10 @@
  },
  "heartbeat_sent": "2026-11-30",
  "indeed_fail_streak": 0,
- "last_active_run": "2026-12-02T00:05:26.928080+00:00",
- "last_indeed_ok": "2026-12-02T00:05:26.928080+00:00",
- "last_linkedin_ok": "2026-12-02T00:05:26.928080+00:00",
- "last_run": "2026-12-02T00:05:26.928080+00:00",
+ "last_active_run": "2026-12-02T01:05:28.783090+00:00",
+ "last_indeed_ok": "2026-12-02T01:05:28.783090+00:00",
+ "last_linkedin_ok": "2026-12-02T01:05:28.783090+00:00",
+ "last_run": "2026-12-02T01:05:28.783090+00:00",
  "linkedin_zero_streak": 0,
  "missed_summary_reported": "2026-10-16",
  "repo_fail_streak": {
@@ -129,14 +129,14 @@
  ],
  "today": {
   "date": "2026-12-01",
-  "linkedin_results": 885,
-  "linkedin_runs": 11,
-  "new_canada": 12,
-  "new_jobs": 59,
+  "linkedin_results": 964,
+  "linkedin_runs": 12,
+  "new_canada": 13,
+  "new_jobs": 68,
   "problems": [
    "ℹ️ Workday careers pages paused"
   ],
-  "runs": 11,
+  "runs": 12,
   "target_new": 4,
   "visa_dropped": 1
  },
