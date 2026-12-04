@@ -1382,6 +1382,13 @@ def run():
             li_us_rel = sum(is_relevant(j["role"], j["location"]) for j in li_jobs if j not in li_ca)
             log(f"  Canada: {len(li_ca)} results ({li_ca_rel} pass the filter) · "
                 f"US: {len(li_jobs) - len(li_ca)} results ({li_us_rel} pass the filter)")
+            # Every Canadian title the filter rejected, so a missed role can be spotted in the
+            # Actions log (Dec 4 2026: 94% of Canadian LinkedIn results were being rejected and
+            # nothing recorded what they were).
+            rejects = sorted({f"{j['role']} — {j['company']}" for j in li_ca
+                              if not is_relevant(j["role"], j["location"])})
+            if rejects:
+                log("  Canadian titles rejected: " + " | ".join(r[:90] for r in rejects[:150]))
             all_jobs += li_jobs
             health["last_linkedin_ok"] = NOW.isoformat()
             health["today"]["linkedin_runs"] += 1
