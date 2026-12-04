@@ -1,0 +1,32 @@
+[
+ {
+  "company": "Tesla",
+  "role": "Software Engineer Intern - Robotaxi",
+  "location": "Austin, TX",
+  "link": "https://www.tesla.com/careers/search/job/291830",
+  "source": "Simplify Summer 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "check sponsorship",
+  "target": false,
+  "id": "47893d200d",
+  "found_at": "2026-12-03T20:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ },
+ {
+  "company": "Keysight Technologies",
+  "role": "Machine Learning Engineer Intern",
+  "location": "Santa Rosa, CA",
+  "link": "https://jobs.keysight.com/jobs/60404?icims=1&lang=en-us",
+  "source": "Simplify Summer 2027",
+  "jd": "Overview \n\n Keysight is a mission-critical design enablement partner for organizations solving the world’s most complex engineering challenges. With deep engineering expertise and leading design, emulation, and test solutions, our ~16,800 employees help customers in over 100 countries accelerate innovation across communications, automotive, energy, quantum, aerospace and defense, semiconductor, and artificial intelligence markets. Learn more about what we do . \n   \n At Keysight, people come together to explore new ideas, challenge what's possible, and advance the technologies defining the future. Here, you'll find opportunities to do your best work, take your career further, and thrive in an award-winning culture . Learn more about our benefits . \n  \n Keysight AI Labs is looking for a Machine Learning Engineer Intern to join the Models and Data Science team for summer 2027. The intern will develop, train, and evaluate deep learning models for Keysight design, test, and measurement applications, working alongside machine learning engineers, data scientists, and domain experts across the company. The role is based in Santa Rosa, CA.\n \n Responsibilities \n\n• Develop, train, and evaluate deep learning models for Keysight design, test, and measurement applications. \n• Build data pipelines that turn simulation and measurement data into training-ready datasets. \n• Design experiments, benchmark models against baselines, and report results with clear metrics. \n• Write production-quality Python and C++ code with tests in a shared codebase. \n• Work with domain experts and product teams across Keysight to integrate models into software and hardware workflows. \n Qualifications \n\n• Pursuing a PhD in Computer Science, Electrical Engineering, Applied Mathematics, Physics, or related field. MS students with substantial research or project experience will be considered. \n• Hands-on experience training and evaluating deep learning models in PyTorch. \n• Experience with modern architectures such as Transformers, GNNs, or Neural Operators. \n• Strong ML fundamentals, including experiment design, metric selection, and model validation. \n• Proficiency in Python and C++ with solid software engineering practices (Git, testing, modular design). Desired Qualifications:\n\n• Experience with multi-GPU or HPC training and CUDA. \n• Background in optimization methods such as Bayesian optimization or reinforcement learning. \n• Experience applying ML to scientific, engineering, or signal data (simulation, measurement, time series). \n• Publications or patents in machine learning, including papers at venues such as NeurIPS, ICML, or ICLR.  \n CA Pay Range:$63.79 - $68.69 \n  \n Keysight Internship Program Requirements \n  \n Candidates who wish to be considered must be currently enrolled in an accredited college/university as of September 2027. Applicants who have graduated before September 2027 will not be considered unless they are starting a MS or PHD program after graduating.\n\n Keysight Technologies Inc. is an equal opportunity employer. Qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status, disability or any other protected categories under all applicable laws.\n  \n Careers Privacy Statement ***Keysight is an Equal Opportunity Employer.***",
+  "posted": "",
+  "visa": "no restriction found",
+  "target": false,
+  "id": "99c03c8651",
+  "found_at": "2026-12-03T20:05-07:00",
+  "fit": 3,
+  "fit_why": "Requires PhD enrollment and PyTorch deep learning research; not his core"
+ }
+]
