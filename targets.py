@@ -279,6 +279,27 @@ def _workday_post(api, body):
     return r
 
 
+def _workday_get(url):
+    """GET through the same gate as _workday_post (one at a time, WORKDAY_GAP_SEC apart, the
+    first 429 stops all Workday traffic for the run). Used for JD fetches. Added Dec 4 2026: JD
+    fetches used to bypass the gate and kept hitting Workday while it was refusing us."""
+    with _WD_LOCK:
+        if _wd_state["blocked"]:
+            raise WorkdayBlocked(_wd_state["blocked"])
+        wait = _wd_state["last"] + WORKDAY_GAP_SEC - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            r = HTTP.get(url, timeout=TIMEOUT, headers={"Accept": "application/json"})
+        finally:
+            _wd_state["last"] = time.time()
+        if r.status_code == 429:
+            _wd_state["blocked"] = f"Workday answered HTTP 429 ({url.split('/wday/')[0]})"
+            raise WorkdayBlocked(_wd_state["blocked"])
+    r.raise_for_status()
+    return r
+
+
 def f_workday(host, tenant, site):
     """Workday's own JSON search API (what the careers page itself calls)."""
     out, seen = [], set()

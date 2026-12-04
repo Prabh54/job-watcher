@@ -183,11 +183,11 @@ ROLE_WORDS = (
 # Hard disqualifiers: these kill a title wherever they appear. Wrong level, wrong degree,
 # wrong discipline, or a role I actively don't want (QA/test, IT support, PM).
 EXCLUDE_WORDS = (
-    r"\b(senior|sr\.?|staff|principal|lead|manager|director|phd|ph\.d|doctoral|postdoc|mba|"
+    # "Member of Technical Staff" is an ordinary engineer title at AI companies, not a staff level.
+    r"\b(senior|sr\.?|(?<!technical )staff|principal|lead|manager|director|phd|ph\.d|doctoral|postdoc|mba|"
     r"master'?s|masters|graduate student|high school|new grad|new graduate|"
     r"hardware|firmware|embedded|asic|fpga|rtl|electrical|mechanical|civil|"
-    r"chemical|manufacturing|supplier|sales|marketing|recruit\w*|human resources|accounting|"
-    r"legal|nurs\w*|clinical|french|bilingual|doctorat|ma[iî]trise|"
+    r"chemical|nurs\w*|french|bilingual|doctorat|ma[iî]trise|"
     r"qa|quality assurance|test|tester|testing|sdet|"
     r"it support|help ?desk|technical support|desktop support|"
     r"product manag\w*|program manag\w*|project manag\w*)\b"
@@ -200,7 +200,13 @@ EXCLUDE_WORDS = (
 # A bare "Technical Analyst Intern" still gets dropped, because there is no anchor.
 SOFT_EXCLUDE_WORDS = (
     r"\b(analyst|analyste|business intelligence|verification|information technology|"
-    r"architect|consultant|consulting|solutions engineer|support engineer)\b"
+    r"architect|consultant|consulting|solutions engineer|support engineer|"
+    # Team / domain words, moved here from EXCLUDE_WORDS on Dec 4 2026. As hard drops they threw
+    # away real SWE roles named after the team they sit in: "Software Engineer - Intern - Campus
+    # Recruiting 2027" (Domino), "Manufacturing Software Engineer Intern" (Intuitive, Skydio),
+    # "Web Marketing Intern - Front-end Developer" (TI). A plain "Marketing Intern" or
+    # "Recruiting Coordinator Intern" still drops: no engineering anchor.
+    r"manufacturing|supplier|sales|marketing|recruit\w*|human resources|accounting|legal|clinical)\b"
 )
 SWE_ANCHOR = (
     r"\b(software (engineer\w*|developer|development)|swe|sde|"
@@ -913,21 +919,85 @@ def from_targets(health):
 
 # ----------------------------------------------------------------------------- links + JDs
 
-def resolve_link(url, wd_cache=None):
+def resolve_link(url, wd_cache=None, wd_index=None):
     """Turn a Zapply link into the real posting link (see zapply.py).
 
     Zapply's /l/d/ redirects stopped working for scripts in Oct 2026 (they all land on the
     generic zapply.jobs/jobs/ page), which left every Zapply row at "Needs JD". The slug names
-    the original posting, so zapply.direct_link() rebuilds it; Workday hosts are looked up once
-    and cached in seen.json.
+    the original posting, so zapply.direct_link() rebuilds it. Workday rows are matched to the
+    same req in another repo's direct link first (wd_index, no network); otherwise one search
+    call on the tenant's known host, through the shared Workday gate in targets.py.
     """
     if "zapply.jobs/" not in url:
         return url
     try:
-        return zapply.direct_link(url, wd_cache)
+        return zapply.direct_link(url, wd_cache, wd_index, post=T._workday_post)
+    except T.WorkdayBlocked:
+        return url
     except Exception as e:
         log(f"  Zapply link not resolved ({e.__class__.__name__}): {url[:80]}")
         return url
+
+
+ZAPPLY_PENDING_DAYS = 21          # how long a delivered dead Zapply link waits for a working twin
+
+
+def zapply_upgrades(seen, all_jobs, new, wd_cache, wd_index):
+    """Fix the links of jobs already in the sheet with a dead zapply.jobs link (Dec 4 2026).
+
+    About 1 in 10 delivered jobs came from Zapply and its link couldn't be rebuilt, so the row
+    had no JD and a link that doesn't open the posting. The same posting very often shows up
+    on speedyapply or Simplify too, sometimes hours later. Each run, every pending dead link is
+    matched against this run's direct-link rows (same company + role + place, or the same
+    Workday req). A match becomes an "upgrade" record in data/new with "replaces": the dead
+    link, and sync.py rewrites that row's link (and fills the JD) in place: no new row, no push.
+    Index lookups only: no Workday calls for pending rows.
+    """
+    pending = seen.get("zapply_pending")
+    if pending is None:      # first run with this feature: pick up the last 3 weeks' dead links
+        pending = {}
+        for f in sorted(NEW_DIR.glob("*.json")):
+            for j in load_json(f, []):
+                if "zapply.jobs" in (j.get("link") or "") and not j.get("replaces"):
+                    pending[j["link"]] = {"company": j.get("company", ""), "role": j.get("role", ""),
+                                          "location": j.get("location", ""), "since": f.stem[:10]}
+    for j in new:
+        if "zapply.jobs" in j["link"]:
+            pending[j["link"]] = {"company": j["company"], "role": j["role"],
+                                  "location": j["location"], "since": NOW.isoformat()[:10]}
+    twins = {}
+    for j in all_jobs:
+        if "zapply.jobs" in j["link"] or not j["role"] or not is_relevant(j["role"], j["location"]):
+            continue
+        for k in job_keys(j["company"], j["role"], j["location"]):
+            twins.setdefault(k, j)
+    cutoff = (NOW - timedelta(days=ZAPPLY_PENDING_DAYS)).isoformat()[:10]
+    ups = []
+    for dead, p in list(pending.items()):
+        if p["since"] < cutoff:
+            del pending[dead]
+            continue
+        twin = next((twins[k] for k in job_keys(p["company"], p["role"], p["location"]) if k in twins), None)
+        link = twin["link"] if twin else ""
+        if not link:
+            fixed = zapply.direct_link(dead, wd_cache, wd_index, post=None)
+            link = fixed if fixed != dead else ""
+        if not link:
+            continue
+        link = clean_link(link)
+        jd = twin["jd"] if twin and len(twin.get("jd") or "") >= JD_MIN_CHARS else fetch_jd(link)
+        up = {"company": p["company"], "role": p["role"], "location": p["location"], "link": link,
+              "replaces": dead, "jd": (jd or "")[:EXCEL_CELL_LIMIT], "id": job_id(link),
+              "source": (twin or {}).get("source") or "Zapply (link fixed)", "posted": "",
+              "found_at": LOCAL.isoformat(timespec="minutes"), "upgrade": True}
+        up["visa"] = ("no sponsorship (JD) ❌" if us_role_blocked(up) else visa_label(up))
+        ups.append(up)
+        seen["links"][link] = NOW.isoformat()[:10]
+        del pending[dead]
+    seen["zapply_pending"] = pending
+    if ups:
+        log(f"Zapply: fixed {len(ups)} dead link(s) already in the sheet ({len(pending)} still waiting)")
+    return ups
 
 
 def jd_workday(url):
@@ -942,8 +1012,9 @@ def jd_workday(url):
     i = parts.index("job")
     site, rest = parts[0], "/".join(parts[i + 1:])
     tenant = p.netloc.split(".")[0]
-    d = HTTP.get(f"https://{p.netloc}/wday/cxs/{tenant}/{site}/job/{rest}",
-                 headers={"Accept": "application/json"}, timeout=TIMEOUT).json()
+    if T.workday_blocked():
+        return ""      # Workday is refusing us this run; don't add to the pile (sheet says Needs JD)
+    d = T._workday_get(f"https://{p.netloc}/wday/cxs/{tenant}/{site}/job/{rest}").json()
     return html_to_text(d.get("jobPostingInfo", {}).get("jobDescription", ""))
 
 
@@ -1382,6 +1453,16 @@ def run():
     link_cutoff = (NOW - timedelta(days=LINK_MEMORY_DAYS)).isoformat()[:10]
     # Re-clean stored links so ones saved under an older clean_link() still match today's form.
     seen["links"] = {clean_link(k): t for k, t in seen["links"].items() if t >= link_cutoff}
+    # Zapply rows last (Dec 4 2026). When Zapply and another list carry the same role, the
+    # dedupe below keeps whichever row comes first, and Zapply 2027 sits ahead of Simplify Summer
+    # 2027 in REPOS, so the dead zapply.jobs link used to win over Simplify's working one.
+    # sort() is stable, so every other row keeps its order.
+    all_jobs.sort(key=lambda j: "zapply.jobs" in (j.get("link") or ""))
+    direct_links = [clean_link(j.get("link")) for j in all_jobs if "zapply.jobs" not in (j.get("link") or "")]
+    wd_index = zapply.workday_index(direct_links)
+    wd_cache = seen.setdefault("wd_hosts", {})
+    for k in [k for k, v in wd_cache.items() if v == "none"]:
+        del wd_cache[k]       # poisoned by the old host guessing during Workday's 429s (see zapply.py)
     relevant, new, batch = 0, [], set()
     for j in all_jobs:
         j["link"] = clean_link(j["link"])
@@ -1458,7 +1539,7 @@ def run():
         log("First run: baseline saved, no per-job pushes.")
     elif new:
         for j in new:
-            j["link"] = clean_link(resolve_link(j["link"], seen.setdefault("wd_hosts", {})))
+            j["link"] = clean_link(resolve_link(j["link"], wd_cache, wd_index))
             if len(j["jd"]) < JD_MIN_CHARS:
                 j["jd"] = fetch_jd(j.get("jd_src") or j["link"])
             j.pop("jd_src", None)
@@ -1476,9 +1557,15 @@ def run():
         for j in new:
             j["visa"] = visa_label(j)
         add_fit_scores(new)
+    upgrades = [] if first_run else zapply_upgrades(seen, all_jobs, new, wd_cache, wd_index)
+    if T.workday_blocked() and not T.workday_blocked().startswith("Workday cool-down"):
+        health["workday_blocked_at"] = health.get("workday_blocked_at") or NOW.isoformat()
+    if upgrades and not new:
+        (NEW_DIR / f"{NOW:%Y-%m-%dT%H-%M-%SZ}.json").write_text(
+            json.dumps(upgrades, indent=1, ensure_ascii=False))
     if not first_run and new:
         out = NEW_DIR / f"{NOW:%Y-%m-%dT%H-%M-%SZ}.json"
-        out.write_text(json.dumps(new, indent=1, ensure_ascii=False))
+        out.write_text(json.dumps(new + upgrades, indent=1, ensure_ascii=False))
         health["today"]["new_jobs"] += len(new)
 
         health["today"]["target_new"] = health["today"].get("target_new", 0) + sum(j["target"] for j in new)
