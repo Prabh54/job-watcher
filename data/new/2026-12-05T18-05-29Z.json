@@ -1,0 +1,17 @@
+[
+ {
+  "company": "LINQ",
+  "role": "Backend Developer Intern (Unpaid) — NutraFlow",
+  "location": "Toronto, Ontario, Canada",
+  "link": "https://www.linkedin.com/jobs/view/4497568761/",
+  "source": "LinkedIn",
+  "jd": "\nLocation: Remote\nEmployment Type: Internship (Unpaid, Flexible Hours)\nProject: NurtaFlow \n\n\nAbout NutraFlow\nWe’re an early AI start up focused on meal planning and health.\n\n\nWe are looking for a motivated Backend Developer Intern to join our early-stage product team and help scale the core infrastructure behind NutraFlow.\n\n\nWhat You’ll Work On\n\n- Authentication &amp; Cloud Data Sync: Build, optimize, and secure user accounts, meal logs, custom calorie targets, and cloud persistence using Firebase Authentication and Cloud Firestore.\n\n\n\n\n\n- AI Vision &amp; API Pipelines: Maintain and improve backend integrations for our AI food recognition pipeline, focusing on response reliability.\n\n\n\n\n\n- Subscription &amp; Payment Infrastructure: Help transition our Pro membership gate into a production ready billing workflow\n\n\n\n\n\n- Database Architecture &amp; Security: Write clean Firestore security rules, structure scalable data models for daily nutrition logs, and ensure strict separation between guest sessions and authenticated user accounts.\n\n\nWhat We’re Looking For\n\n- Education: Currently pursuing a Bachelor’s or Associate’s degree in Computer Science, Software Engineering, Information Technology, or a closely related technical field.\n\n\n\n\n\n- Hands-On Experience: Prior experience building software projects (personal projects, hackathons, coursework)\n\n\n\n\n\n- Technical Foundation: \n- Solid grasp of HTML\n- Familiarity with cloud databases and authentication systems.\n- Basic understanding of Git/GitHub version control and asynchronous programming. \nMindset: Someone who enjoys debugging, writing clean and maintainable code, and shipping real features in a fast-moving startup environment.\n\n\nWhat You’ll Gain\n\n- Real-World Production and Application: Ship features directly used in a live AI + SaaS consumer health product.\n\n\n\n- Portfolio &amp; Resume Impact: Tangible experience working with AI vision APIs, cloud databases, authentication flows, and subscription SaaS architecture.\n\n\n\n- Flexible Remote Schedule: Part-time hours (10 hrs/week) structured around your class and/or schedule.\n\n\nHow to Apply\n1. Your resume\n2. A link to your GitHub or 1–2 projects you’ve built (tell us briefly what you built and what backend tools you used!).\n\n\nNote: This is an unpaid educational/portfolio-building internship intended for current students seeking hands-on backend and AI integration experience.",
+  "posted": "2026-12-05",
+  "target": false,
+  "id": "9756f93a0d",
+  "found_at": "2026-12-05T11:05-07:00",
+  "visa": "",
+  "fit": 6,
+  "fit_why": "Firebase/Firestore backend; his stack is Postgres/Node, close enough but unfamiliar"
+ }
+]
