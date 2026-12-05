@@ -121,6 +121,30 @@ CANADA_EMPLOYERS = [
          feeds=[["lever", "magnetforensics"]]),
     dict(name="Kepler Communications", aliases=["kepler communications", "kepler"], prefix=["kepler communications"],
          feeds=[["lever", "kepler"]]),
+    # ---- BC employers, added Dec 4 2026 (more Vancouver roles). Every feed below was checked by
+    # hand that day: the board exists and lists Canadian postings. Small BC companies that post
+    # co-ops mostly on their own boards and rarely on LinkedIn.
+    dict(name="Later", aliases=["later"], prefix=[], feeds=[["greenhouse", "later"]]),
+    dict(name="ProCogia", aliases=["procogia"], prefix=["procogia"], feeds=[["greenhouse", "procogia"]]),
+    dict(name="D2L", aliases=["d2l", "desire2learn"], prefix=["d2l"], feeds=[["greenhouse", "d2l"]]),
+    dict(name="Moment Energy", aliases=["moment energy"], prefix=["moment energy"], feeds=[["greenhouse", "momentenergy"]]),
+    dict(name="Roblox", aliases=["roblox"], prefix=["roblox"], feeds=[["greenhouse", "roblox"]]),
+    dict(name="AbCellera", aliases=["abcellera", "abcellera biologics"], prefix=["abcellera"], feeds=[["greenhouse", "abcellera"]]),
+    dict(name="Unbounce", aliases=["unbounce"], prefix=["unbounce"], feeds=[["greenhouse", "unbounce"]]),
+    dict(name="Workstream", aliases=["workstream"], prefix=[], feeds=[["greenhouse", "workstream"]]),
+    dict(name="Tailscale", aliases=["tailscale"], prefix=["tailscale"], feeds=[["greenhouse", "tailscale"]]),
+    dict(name="Fours", aliases=["fours"], prefix=[], feeds=[["ashby", "fours"]]),
+    dict(name="OpusClip", aliases=["opusclip", "opus clip"], prefix=["opusclip"], feeds=[["ashby", "opusclip"]]),
+    dict(name="Jane App", aliases=["jane app", "jane software", "jane"], prefix=["jane app"], feeds=[["ashby", "jane"]]),
+    dict(name="Klue", aliases=["klue"], prefix=["klue"], feeds=[["ashby", "klue"]]),
+    dict(name="Procurify", aliases=["procurify"], prefix=["procurify"], feeds=[["ashby", "procurify"]]),
+    dict(name="Thinkific", aliases=["thinkific"], prefix=["thinkific"], feeds=[["ashby", "thinkific"]]),
+    dict(name="Trulioo", aliases=["trulioo"], prefix=["trulioo"], feeds=[["ashby", "trulioo"]]),
+    dict(name="Kabam", aliases=["kabam", "kabam games"], prefix=["kabam"], feeds=[["lever", "kabam"]]),
+    dict(name="Xradar", aliases=["xradar"], prefix=["xradar"], feeds=[["bamboohr", "xradar"]]),
+    dict(name="SSI", aliases=["ssi", "schneider electric ssi", "ssi corporate"], prefix=[], feeds=[["bamboohr", "ssicorporate"]]),
+    dict(name="Critical Environment Technologies", aliases=["critical environment technologies", "cetci"],
+         prefix=["critical environment technologies"], feeds=[["bamboohr", "cetci"]]),
 ]
 for _c in CANADA_EMPLOYERS:
     _c.update(band="Canadian employer", canada_only=True)
@@ -201,6 +225,20 @@ def _text(s):
     s = re.sub(r"<[^>]+>", " ", s)
     s = html.unescape(s)
     return re.sub(r"[ \t]+", " ", s).strip()
+
+
+def f_bamboohr(slug):
+    """BambooHR careers pages (small BC companies: Xradar, SSI, CETCI). Added Dec 4 2026."""
+    d = _get(f"https://{slug}.bamboohr.com/careers/list", headers={"Accept": "application/json"}).json()
+    out = []
+    for j in d.get("result", []):
+        loc = j.get("location") or {}
+        place = ", ".join(x for x in (loc.get("city"), loc.get("state")) if x)
+        if j.get("isRemote"):
+            place = (place + "; Remote").strip("; ")
+        out.append(dict(role=j.get("jobOpeningName", ""), location=place,
+                        link=f"https://{slug}.bamboohr.com/careers/{j.get('id')}", jd=""))
+    return out
 
 
 def f_greenhouse(slug):
@@ -512,7 +550,7 @@ READERS = {
     "greenhouse": f_greenhouse, "lever": f_lever, "ashby": f_ashby, "workday": f_workday,
     "rmk": f_rmk, "amazon": f_amazon, "microsoft": f_microsoft, "atlassian": f_atlassian,
     "jobvite": f_jobvite, "icims": f_icims, "rippling": f_rippling, "radancy": f_radancy,
-    "avature": f_avature, "google": f_google,
+    "avature": f_avature, "google": f_google, "bamboohr": f_bamboohr,
 }
 
 

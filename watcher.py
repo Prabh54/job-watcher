@@ -10,6 +10,8 @@ Sources
               Searches: "software intern" + "software co-op" in Canada, California, Texas.
   Repos     — speedyapply USA internships, Zapply Internships-2027, Simplify off-season,
               Zapply Canada-Internships-2027, negarprh Canadian-Tech-Internships-2027.
+              Simplify Summer 2027 (Oct 28), and four Canadian lists (Dec 4 2026): whoshiringtech,
+              Bobwillrule, frogg, michelleokolie.
   Indeed    — Indeed Canada via JobSpy (free). Canada only. Added Nov 18 2026.
   Career pages — the target companies in targets.py (core_companies.csv), polled straight from
               their own careers feeds (Greenhouse, Lever, Ashby, Workday, SuccessFactors, Amazon,
@@ -25,8 +27,9 @@ Each run
   1. Pull every source.
   2. Keep intern / co-op roles in SWE, data, AI/ML located in Canada, the US or remote.
   3. Drop anything already seen (same link, or same company + role in the last 30 days).
-  4. Fetch the job description where possible (LinkedIn, Greenhouse, Lever, Ashby, Workday,
-     SmartRecruiters, Workable, and any page that publishes standard job-posting data).
+  4. Fetch the job description where possible (jd_fetch.py: Greenhouse, Lever, Ashby, Workday,
+     SmartRecruiters, Workable, Oracle Cloud, BambooHR, UKG, ADP, Dover, job-posting data, Jina
+     Reader). Score fit; US roles at 6/10 or under go to data/us_low_fit.csv, not the sheet.
   5. Push each new job to your phone (ntfy) and write them to data/new/<timestamp>.json.
   6. Push an alert if a source is failing, and a daily summary at 9pm Vancouver time.
 
@@ -55,6 +58,7 @@ from zoneinfo import ZoneInfo
 
 import requests
 
+import jd_fetch as JDF  # job-description readers, shared with the Mac backfill (jd_fetch.py)
 import targets as T   # target-company list + careers-feed readers (targets.py)
 import zapply         # rebuilds real posting links from Zapply's dead redirect links (zapply.py)
 
@@ -150,7 +154,20 @@ REPOS = {
     # (RBC Developer Intern x9, SOTI, ...). Listed after the others so a role they share keeps
     # its original source.
     "Simplify Summer 2027": ("html", "https://raw.githubusercontent.com/SimplifyJobs/Summer2027-Internships/dev/README.md"),
+    # Added Dec 4 2026 for more Canadian (and BC) roles. All Canada-only lists, updated daily or
+    # more often, with direct employer links (Bobwillrule's go through go.vansh.nyc redirects,
+    # which resolve_link() follows). whoshiringtech keeps closed rows marked 🚧 / 📦: skipped.
+    # (mazentalsam/Canada-CS-Internships-New-Grad was considered and left out: it stopped updating
+    # on Nov 7 2026 and its links all go through csjobs.ca, some behind its paid tier.)
+    "whoshiringtech Canada": ("md", "https://raw.githubusercontent.com/whoshiringtech/Canada-Tech-Internships-2027/main/README.md"),
+    "Bobwillrule Canada": ("md", "https://raw.githubusercontent.com/Bobwillrule/Canadian-Internship-List/main/README.md"),
+    "frogg Canada": ("md", "https://raw.githubusercontent.com/seun-ipaye/frogg-canadian-internships/main/README.md"),
+    "michelleokolie Canada": ("md", "https://raw.githubusercontent.com/michelleokolie/canada-tech-internships-summer-2027/main/README.md"),
 }
+# Canada-only lists whose Location column often names just the city ("Victoria", "Halifax").
+# ", Canada" is added to those so the Canada test (and the 🇨🇦 push) sees them correctly.
+CANADA_ONLY_REPOS = {"whoshiringtech Canada", "Bobwillrule Canada", "frogg Canada", "michelleokolie Canada"}
+VANSH_RESOLVE_PER_RUN = 250       # go.vansh.nyc short links resolved per run (cached in seen.json)
 # Repos that were live before first-sweep protection existed. Any repo not in this set gets a
 # first sweep the first time it loads (see run()), so adding a list never floods the phone.
 ORIGINAL_REPOS = {"speedyapply USA", "Zapply 2027", "Simplify off-season", "Zapply Canada", "negarprh Canada"}
@@ -311,6 +328,12 @@ MAX_INDIVIDUAL_PUSHES = 25        # more new jobs than this in one run → the r
 # earn one with a fit score of at least this, because I need sponsorship there and a weak US
 # posting is not worth a notification. Everything else goes into one digest push per run.
 PUSH_FIT_FLOOR_US = 7
+# US roles scoring this or lower never reach the sheet (Dec 4 2026: keep US 7+ only). They are
+# saved to data/us_low_fit.csv instead, so nothing is thrown away. Canadian roles, target-company
+# roles and unscored roles (no description to judge) are never cut by this.
+US_FIT_CUTOFF = 6
+US_LOW_FIT_FILE_NAME = "us_low_fit.csv"
+JINA_PER_RUN = 15                 # Jina Reader fallback calls per run (free tier: 20/minute)
 JD_MIN_CHARS = 200
 
 # --- Fit score (Haiku) ---------------------------------------------------------------
@@ -352,6 +375,7 @@ HEALTH_FILE = DATA / "health.json"
 BACKLOG_FILE = DATA / "backlog.csv"
 TARGET_BACKLOG_FILE = DATA / TARGET_BACKLOG_FILE_NAME
 REPO_BACKLOG_FILE = DATA / REPO_BACKLOG_FILE_NAME
+US_LOW_FIT_FILE = DATA / US_LOW_FIT_FILE_NAME
 
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "").strip()
 CANDIDATE_PROFILE = os.environ.get("CANDIDATE_PROFILE", "").strip()
@@ -452,6 +476,7 @@ def strip_cell(cell):
     cell = re.sub(r"!\[[^\]]*\]\([^)]*\)", " ", cell)
     cell = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", cell)
     cell = cell.replace("**", "").replace("__", "")
+    cell = re.sub(r"\\([()\[\]_*|#])", r"\1", cell)     # markdown escapes: "\(Summer 2027\)"
     return " ".join(html.unescape(cell).split()).strip(" ;")
 
 
@@ -483,6 +508,8 @@ def clean_link(url):
         # ?s= tag only says which Zapply list it came from (gh-internships-2027 vs
         # gh-canada-internships-2027), so keeping it made one job look like two.
         return urlunparse(p._replace(query="", fragment=""))
+    if "go.vansh.nyc" in p.netloc:
+        return url
     path = p.path
     if "ashbyhq.com" in p.netloc:
         path = re.sub(r"/application/?$", "", path)  # same posting as the bare job page
@@ -775,8 +802,8 @@ def parse_markdown_tables(text, name):
             continue
         if len(cells) <= max(header.values()):
             continue
-        if "🔒" in line:
-            continue  # closed
+        if "🔒" in line or "🚧" in line or "📦" in line:
+            continue  # closed (whoshiringtech marks closed 🚧 and 90-day-old 📦 rows instead of removing them)
         company = strip_cell(cells[header.get("company", 0)])
         if company in ("", "↳"):
             company = last_company
@@ -831,6 +858,11 @@ def from_repo(name, kind, url):
     jobs = parse_html_tables(r.text, name) if kind == "html" else parse_markdown_tables(r.text, name)
     if not jobs:
         raise RuntimeError("parsed 0 listings (repo format may have changed)")
+    if name in CANADA_ONLY_REPOS:
+        for j in jobs:
+            loc = j["location"]
+            if not in_canada(loc) and not re.search(NA_CODES, loc):
+                j["location"] = f"{loc}, Canada" if loc else "Canada"
     return jobs
 
 
@@ -928,6 +960,15 @@ def resolve_link(url, wd_cache=None, wd_index=None):
     same req in another repo's direct link first (wd_index, no network); otherwise one search
     call on the tenant's known host, through the shared Workday gate in targets.py.
     """
+    if "go.vansh.nyc/" in url:
+        # Short links in Bobwillrule's list (and vanshb03's). One GET, following the redirect.
+        try:
+            r = HTTP.get(url, timeout=TIMEOUT, allow_redirects=True, stream=True)
+            final = r.url
+            r.close()
+            return final if final and "go.vansh.nyc" not in final else url
+        except Exception:
+            return url
     if "zapply.jobs/" not in url:
         return url
     try:
@@ -985,7 +1026,7 @@ def zapply_upgrades(seen, all_jobs, new, wd_cache, wd_index):
         if not link:
             continue
         link = clean_link(link)
-        jd = twin["jd"] if twin and len(twin.get("jd") or "") >= JD_MIN_CHARS else fetch_jd(link)
+        jd = twin["jd"] if twin and len(twin.get("jd") or "") >= JD_MIN_CHARS else fetch_jd(link, p["company"])
         up = {"company": p["company"], "role": p["role"], "location": p["location"], "link": link,
               "replaces": dead, "jd": (jd or "")[:EXCEL_CELL_LIMIT], "id": job_id(link),
               "source": (twin or {}).get("source") or "Zapply (link fixed)", "posted": "",
@@ -1000,103 +1041,40 @@ def zapply_upgrades(seen, all_jobs, new, wd_cache, wd_index):
     return ups
 
 
-def jd_workday(url):
-    p = urlparse(url)
-    if "myworkdayjobs.com" not in p.netloc:
-        return ""
-    parts = [x for x in p.path.split("/") if x]
-    if parts and re.fullmatch(r"[a-z]{2}-[A-Z]{2}", parts[0]):
-        parts = parts[1:]
-    if "job" not in parts:
-        return ""
-    i = parts.index("job")
-    site, rest = parts[0], "/".join(parts[i + 1:])
-    tenant = p.netloc.split(".")[0]
-    if T.workday_blocked():
-        return ""      # Workday is refusing us this run; don't add to the pile (sheet says Needs JD)
-    d = T._workday_get(f"https://{p.netloc}/wday/cxs/{tenant}/{site}/job/{rest}").json()
-    return html_to_text(d.get("jobPostingInfo", {}).get("jobDescription", ""))
-
-
-def jd_jsonld(url):
-    """Most career pages embed schema.org JobPosting data with the full description."""
-    page = HTTP.get(url, timeout=TIMEOUT).text
-    for block in re.findall(r'(?is)<script[^>]+application/ld\+json[^>]*>(.*?)</script>', page):
-        try:
-            data = json.loads(block.strip())
-        except Exception:
-            continue
-        stack = data if isinstance(data, list) else [data]
-        while stack:
-            node = stack.pop()
-            if isinstance(node, dict):
-                t = node.get("@type")
-                if (t == "JobPosting" or (isinstance(t, list) and "JobPosting" in t)) and node.get("description"):
-                    return html_to_text(node["description"])
-                stack.extend(v for v in node.values() if isinstance(v, (dict, list)))
-            elif isinstance(node, list):
-                stack.extend(node)
-    return ""
-
-
-def jd_page_text(url):
-    """Last resort: the page's visible text, if it looks like a job posting."""
-    page = HTTP.get(url, timeout=TIMEOUT).text
-    page = re.sub(r"(?is)<(nav|header|footer)[^>]*>.*?</\1>", " ", page)
-    text = html_to_text(page)
-    if len(text) > 800 and re.search(r"\b(qualifications|requirements|responsibilities|what you.ll do|about the role)\b", text, re.I):
-        return text[:12000]
-    return ""
-
-
-def fetch_jd(url):
-    """Best-effort JD text. Returns '' when the site doesn't expose it."""
+def _req_get(url, accept_json=False):
+    """jd_fetch's GET, through this run's requests session. Never raises."""
     try:
-        m = re.search(r"greenhouse\.io/(?:embed/job_app\?for=)?([\w-]+)/jobs/(\d+)", url) or \
-            re.search(r"greenhouse\.io/.*?for=([\w-]+).*?token=(\d+)", url)
-        if m:
-            d = HTTP.get(f"https://boards-api.greenhouse.io/v1/boards/{m.group(1)}/jobs/{m.group(2)}",
-                         timeout=TIMEOUT).json()
-            return html_to_text(html.unescape(d.get("content", "")))
-        m = re.search(r"jobs\.lever\.co/([\w.-]+)/([\w-]{36})", url)
-        if m:
-            d = HTTP.get(f"https://api.lever.co/v0/postings/{m.group(1)}/{m.group(2)}", timeout=TIMEOUT).json()
-            parts = [d.get("descriptionPlain", "")]
-            for lst in d.get("lists", []):
-                parts.append(lst.get("text", "") + ":\n" + html_to_text(lst.get("content", "")))
-            parts.append(d.get("additionalPlain", ""))
-            return "\n\n".join(p for p in parts if p)
-        m = re.search(r"jobs\.ashbyhq\.com/([\w.%-]+)/([\w-]{36})", url)
-        if m:
-            d = HTTP.get(f"https://api.ashbyhq.com/posting-api/job-board/{m.group(1)}", timeout=TIMEOUT).json()
-            for j in d.get("jobs", []):
-                if j.get("id") == m.group(2):
-                    return j.get("descriptionPlain") or html_to_text(j.get("descriptionHtml", ""))
-            return ""
-        if "myworkdayjobs.com" in url:
-            return jd_workday(url)
-        m = re.search(r"jobs\.smartrecruiters\.com/([\w.-]+)/(\d+)", url)
-        if m:
-            d = HTTP.get(f"https://api.smartrecruiters.com/v1/companies/{m.group(1)}/postings/{m.group(2)}",
-                         timeout=TIMEOUT).json()
-            sec = d.get("jobAd", {}).get("sections", {})
-            return "\n\n".join(html_to_text(sec[k].get("text", "")) for k in
-                               ("companyDescription", "jobDescription", "qualifications", "additionalInformation")
-                               if k in sec)
-        m = re.search(r"apply\.workable\.com/([\w-]+)/j/(\w+)", url)
-        if m:
-            d = HTTP.get(f"https://apply.workable.com/api/v2/accounts/{m.group(1)}/jobs/{m.group(2)}",
-                         timeout=TIMEOUT).json()
-            return "\n\n".join(html_to_text(d.get(k, "")) for k in ("description", "requirements", "benefits") if d.get(k))
-        if "linkedin.com" in url:
-            return ""
-        if "icims.com" in url:  # iCIMS shows the posting inside an iframe page
-            url = url + ("&" if "?" in url else "?") + "in_iframe=1"
-        url = re.sub(r"(amazon\.jobs/(?:\w+/)?jobs/\d+)/apply", r"\1", url)
-        return jd_jsonld(url) or jd_page_text(url)
-    except Exception as e:
-        log(f"  JD fetch failed for {url[:80]}: {e.__class__.__name__}")
-        return ""
+        r = HTTP.get(url, timeout=TIMEOUT, headers={"Accept": "application/json"} if accept_json else None)
+        return JDF.Resp(r.status_code, r.text, r.url)
+    except Exception:
+        return JDF.Resp(0, "", url)
+
+
+def _workday_get(api):
+    """Workday JD calls go through the shared gate in targets.py (one at a time, and the first
+    HTTP 429 stops all Workday traffic for the run). None = not now; the Mac backfill gets it."""
+    if T.workday_blocked():
+        return None
+    try:
+        r = T._workday_get(api)
+        return JDF.Resp(r.status_code, r.text, r.url)
+    except T.WorkdayBlocked:
+        return None
+    except requests.HTTPError as e:
+        return JDF.Resp(e.response.status_code, e.response.text, api)
+    except Exception:
+        return JDF.Resp(0, "", api)
+
+
+def fetch_jd(url, company=""):
+    """Best-effort JD text ('' when the site doesn't expose it). The readers live in jd_fetch.py,
+    shared with the Mac backfill (fill_jds.py): Greenhouse (incl. company sites with ?gh_jid=),
+    Lever, Ashby, Workday, SmartRecruiters, Workable, Oracle Cloud, BambooHR, UKG/UltiPro, ADP,
+    Dover, schema.org JobPosting data, the page text, and Jina Reader as the last resort."""
+    text, state = JDF.fetch_jd(url, company, get=_req_get, workday_get=_workday_get)
+    if state != "ok":
+        log(f"  no JD ({state}) for {url[:80]}")
+    return text
 
 
 # ----------------------------------------------------------------------------- fit score
@@ -1251,7 +1229,9 @@ def summary_text(t):
     problems = sorted(set(t.get("problems", [])))
     text = (f"{t.get('runs', 0)} runs · {t.get('new_jobs', 0)} new jobs ({t.get('new_canada', 0)} 🇨🇦)"
             f" ({t.get('visa_dropped', 0)} US roles skipped for citizenship/no sponsorship)\n"
-            f"{TARGET_STAR} Target companies: {t.get('target_new', 0)} new\n"
+            + (f"{t['us_low_fit']} US roles at fit {US_FIT_CUTOFF} or under saved to data/{US_LOW_FIT_FILE_NAME}\n"
+               if t.get("us_low_fit") else "")
+            + f"{TARGET_STAR} Target companies: {t.get('target_new', 0)} new\n"
             f"LinkedIn: {t.get('linkedin_runs', 0)} checks, {t.get('linkedin_results', 0)} results billed\n"
             + ("Problems: " + "; ".join(problems) if problems else "All sources OK"))
     return text, problems
@@ -1347,6 +1327,7 @@ def run():
         return
     health["last_run"] = NOW.isoformat()
     health["last_active_run"] = NOW.isoformat()
+    JDF.jina_budget(JINA_PER_RUN)
     health["today"]["runs"] += 1
 
     all_jobs = []
@@ -1471,10 +1452,25 @@ def run():
     for k in [k for k, v in wd_cache.items() if v == "none"]:
         del wd_cache[k]       # poisoned by the old host guessing during Workday's 429s (see zapply.py)
     relevant, new, batch = 0, [], set()
+    # go.vansh.nyc short links (Bobwillrule's list) are resolved to the employer's own link BEFORE
+    # the duplicate check, so a posting already delivered from another list isn't sent again under
+    # a different link. Each short link is resolved once and remembered in seen.json.
+    vansh = seen.setdefault("vansh", {})
+    vansh_left = VANSH_RESOLVE_PER_RUN
     for j in all_jobs:
         j["link"] = clean_link(j["link"])
         if not j["role"] or not j["link"] or not is_relevant(j["role"], j["location"]):
             continue
+        if "go.vansh.nyc/" in j["link"]:
+            short = j["link"]
+            if short not in vansh:
+                if vansh_left <= 0:
+                    continue      # over this run's resolve budget: picked up next run
+                vansh_left -= 1
+                final = clean_link(resolve_link(short))
+                if "go.vansh.nyc" not in final:
+                    vansh[short] = final      # a failed lookup isn't remembered; retried next run
+            j["link"] = vansh.get(short, short)
         if j.get("visa") == "no" and not in_canada(j["location"]):
             continue  # repo says no sponsorship / US citizens only
         relevant += 1
@@ -1490,6 +1486,8 @@ def run():
             continue
         batch.update(ks | {j["link"]})
         new.append(j)
+    if len(vansh) > 3000:
+        seen["vansh"] = dict(list(vansh.items())[-3000:])
     new_ca = sum(in_canada(j["location"]) for j in new)
     log(f"{relevant} relevant of {len(all_jobs)} total → {len(new)} new ({new_ca} Canadian)")
     health["today"]["new_canada"] = health["today"].get("new_canada", 0) + new_ca
@@ -1548,7 +1546,7 @@ def run():
         for j in new:
             j["link"] = clean_link(resolve_link(j["link"], wd_cache, wd_index))
             if len(j["jd"]) < JD_MIN_CHARS:
-                j["jd"] = fetch_jd(j.get("jd_src") or j["link"])
+                j["jd"] = fetch_jd(j.get("jd_src") or j["link"], j.get("company", ""))
             j.pop("jd_src", None)
             j["jd"] = j["jd"][:EXCEL_CELL_LIMIT]
             j["id"] = job_id(j["link"])
@@ -1564,6 +1562,21 @@ def run():
         for j in new:
             j["visa"] = visa_label(j)
         add_fit_scores(new)
+        low_us = [j for j in new if not in_canada(j["location"]) and not j.get("target")
+                  and isinstance(j.get("fit"), int) and j["fit"] <= US_FIT_CUTOFF]
+        if low_us:
+            fresh = not US_LOW_FIT_FILE.exists()
+            with US_LOW_FIT_FILE.open("a", newline="", encoding="utf-8") as f:
+                w = csv.writer(f)
+                if fresh:
+                    w.writerow(["Found", "Fit", "Company", "Role", "Location", "Source", "Link", "Fit_Why"])
+                for j in low_us:
+                    w.writerow([LOCAL.strftime("%Y-%m-%d"), j["fit"], j["company"], j["role"],
+                                j["location"], j["source"], j["link"], j.get("fit_why", "")])
+            log(f"US fit {US_FIT_CUTOFF} or under: {len(low_us)} role(s) saved to data/{US_LOW_FIT_FILE_NAME}, not sent to the sheet")
+            health["today"]["us_low_fit"] = health["today"].get("us_low_fit", 0) + len(low_us)
+            low_ids = {id(j) for j in low_us}
+            new = [j for j in new if id(j) not in low_ids]
     upgrades = [] if first_run else zapply_upgrades(seen, all_jobs, new, wd_cache, wd_index)
     if T.workday_blocked() and not T.workday_blocked().startswith("Workday cool-down"):
         health["workday_blocked_at"] = health.get("workday_blocked_at") or NOW.isoformat()
@@ -1633,8 +1646,8 @@ def run():
                  "\n".join(f"• {star(j)}{j['company']} — {j['role']}" for j in rest[:40]), tags=["briefcase"])
         if quiet:
             push(f"+{len(quiet)} lower-priority US roles",
-                 "In the sheet, not worth a push each (US, fit under "
-                 f"{PUSH_FIT_FLOOR_US} or unscored):\n"
+                 "In the sheet, not worth a push each (US, no description to score yet; "
+                 "the Mac backfill fills it in):\n"
                  + "\n".join(f"• {j['company']} — {j['role']}"
                               + (f" ({j['fit']}/10)" if j.get("fit") else "") for j in quiet[:40]),
                  priority=2, tags=["briefcase"])

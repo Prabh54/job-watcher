@@ -30,12 +30,21 @@ Anything else (oracle-*, qualcomm-*) is returned unchanged.
 
 import re
 
-import requests
+try:                      # requests is optional so the Mac backfill (stdlib only) can import this
+    import requests
+    HTTPError = requests.HTTPError
+except ImportError:       # pragma: no cover
+    requests = None
+
+    class HTTPError(Exception):
+        """Raised by a caller's post() for a 4xx/5xx answer (the Mac backfill's stand-in)."""
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) "
       "Chrome/126 Safari/537.36")
-HTTP = requests.Session()
-HTTP.headers.update({"User-Agent": UA})
+HTTP = None
+if requests is not None:
+    HTTP = requests.Session()
+    HTTP.headers.update({"User-Agent": UA})
 TIMEOUT = 15
 UUID = r"[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}"
 # Req IDs use uppercase prefixes (JR-, R_, REQ-, DT-) and site slugs are lowercase, so the prefix
@@ -108,7 +117,7 @@ def _workday(slug, cache, index=None, post=None):
         try:
             resp = post(f"https://{host}/wday/cxs/{tenant}/{site}/jobs",
                         {"appliedFacets": {}, "limit": 20, "offset": 0, "searchText": req})
-        except requests.HTTPError:
+        except HTTPError:
             continue                                 # wrong site spelling; try the other one
         for p in resp.json().get("jobPostings", []):
             blob = (p.get("externalPath", "") + " " + " ".join(p.get("bulletFields") or [])).lower()
