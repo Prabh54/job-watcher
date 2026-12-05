@@ -57,11 +57,13 @@ JINA_PER_RUN = 60         # Jina Reader's free tier allows 20 a minute; calls ar
 WORKDAY_GAP_SEC = 4.0     # Workday refused 1.5s spacing from home on Dec 4 2026
 WORKDAY_RETRY_WAIT = 45   # after a 429, wait this long and try once more before giving up for the run
 WORKDAY_BUSY = "Workday busy"   # Error_Detail prefix for rows to retry next sync
-WORKDAY_MAX_RETRIES = 2          # a "Workday busy" row is retried on at most 2 later syncs...
+WORKDAY_MAX_RETRIES = 0          # Dec 4 2026: one try per row, no retries (Prabhraj applies to fresh rows)
 WORKDAY_RETRIES_PER_SYNC = 30    # ...and at most 30 of them per sync (newest first), so syncs stay quick
 CLOSED_SHEET = "Closed"
 DUP_SHEET = "Duplicates"
-DUP_SINCE = "2026-12-04"   # only rows added from this date on are checked for duplicates (history untouched)
+RECENT_DAYS = 3            # only rows found in the last 3 days are looked up or checked for duplicates;
+                           # older rows are never touched (Dec 4 2026: he applies to the last 1-2 days)
+DUP_CLEANUP = False
 DUP_STATUSES = {"New", "Needs JD", "Check by hand", "Low fit", "No sponsorship"}
 LOW_FIT_US = 6            # Dec 4 2026: keep US roles at fit 7+
 JD_MIN_CHARS = 200
@@ -280,21 +282,28 @@ def backfill(log=print, excel_is_open=lambda: False, batch_is_running=lambda: Fa
     wd_retry = state.setdefault("wd_retry", {})
     retry_rows = []
     links, todo, to_close, to_dup, keys = [], [], [], [], set()
+    recent = (datetime.now() - timedelta(days=RECENT_DAYS)).strftime("%Y-%m-%d")
+    relabel = []
     for r in range(2, last + 1):
         link = str(cell(r, "Application_Link") or "").strip()
         status = str(cell(r, "Status") or "").strip()
         if link:
             links.append(link)
         k = dup_key(cell(r, "Company_Name"), cell(r, "Role_Title"), cell(r, "Location"))
-        if (k[1] and k in keys and status in DUP_STATUSES
-                and str(cell(r, "Found_At") or "") >= DUP_SINCE):
+        # Duplicates: sync.py now refuses them before they're added, so only the one-time Dec 4
+        # cleanup ever used this. Off, so rows already in the sheet are never moved.
+        if (DUP_CLEANUP and k[1] and k in keys and status in DUP_STATUSES
+                and str(cell(r, "Found_At") or "") >= recent):
             to_dup.append(r)             # the same posting is already higher up in the sheet
             continue
         keys.add(k)
         if status == "Closed":
             to_close.append(r)            # marked by hand (or by the first version): move it
-        elif link and status == "Needs JD":
+        elif link and status == "Needs JD" and str(cell(r, "Found_At") or "") >= recent:
             todo.append(r)
+        elif status == "Check by hand" and str(cell(r, "Error_Detail") or "").startswith(WORKDAY_BUSY) \
+                and not WORKDAY_MAX_RETRIES:
+            relabel.append(r)            # from the version that retried; retries are off now
         elif (link and status == "Check by hand" and str(cell(r, "Error_Detail") or "").startswith(WORKDAY_BUSY)
               and wd_retry.get(link, 0) < WORKDAY_MAX_RETRIES):
             retry_rows.append(r)
@@ -304,7 +313,9 @@ def backfill(log=print, excel_is_open=lambda: False, batch_is_running=lambda: Fa
         wd_retry[link] = wd_retry.get(link, 0) + 1
         todo.append(r)
 
-    if not todo and not to_close and not to_dup:
+    for r in relabel:
+        put(r, "Error_Detail", "Workday wouldn't give the description to a script; open the link")
+    if not todo and not to_close and not to_dup and not relabel:
         return 0
     if not BACKUP_PATH.exists():
         BACKUP_PATH.parent.mkdir(exist_ok=True)
@@ -392,7 +403,7 @@ def backfill(log=print, excel_is_open=lambda: False, batch_is_running=lambda: Fa
                        }.get(st, "")
                 if not why:
                     if _is_workday(real) and _wd["stopped"]:
-                        if wd_retry.get(row["link"], 0) >= WORKDAY_MAX_RETRIES:
+                        if wd_retry.get(row["link"], 0) >= WORKDAY_MAX_RETRIES or not WORKDAY_MAX_RETRIES:
                             why = "Workday wouldn't give the description to a script; open the link"
                         else:
                             why = f"{WORKDAY_BUSY} (refusing automatic requests); retried next sync"
@@ -429,7 +440,7 @@ def backfill(log=print, excel_is_open=lambda: False, batch_is_running=lambda: Fa
            + (f", {len(to_dup)} duplicate(s) moved to the {DUP_SHEET} tab" if to_dup else "")
            + (f", {low} US low fit" if low else "") + (f", {nosp} US no sponsorship" if nosp else "")
            + (f", {relinked} Zapply link(s) fixed" if relinked else "")
-           + (", Workday refused (those retry next sync)" if _wd["stopped"] else ""))
+           + (", Workday refused some" if _wd["stopped"] else ""))
     log(msg)
     if filled or moved or by_hand or to_dup:
         notify(msg)
