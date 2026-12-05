@@ -145,6 +145,19 @@ CANADA_EMPLOYERS = [
     dict(name="SSI", aliases=["ssi", "schneider electric ssi", "ssi corporate"], prefix=[], feeds=[["bamboohr", "ssicorporate"]]),
     dict(name="Critical Environment Technologies", aliases=["critical environment technologies", "cetci"],
          prefix=["critical environment technologies"], feeds=[["bamboohr", "cetci"]]),
+    # Dec 4 2026 (evening): more Canadian employers with BC or large Canadian teams, boards checked
+    # by hand that day.
+    dict(name="Jobber", aliases=["jobber"], prefix=["jobber"], feeds=[["ashby", "jobber"]]),
+    dict(name="Benevity", aliases=["benevity"], prefix=["benevity"], feeds=[["ashby", "benevity"]]),
+    dict(name="Neo Financial", aliases=["neo financial", "neo"], prefix=["neo financial"], feeds=[["ashby", "neofinancial"]]),
+    dict(name="Hopper", aliases=["hopper"], prefix=[], feeds=[["ashby", "hopper"]]),
+    dict(name="Float", aliases=["float", "float financial"], prefix=["float financial"], feeds=[["ashby", "float"]]),
+    dict(name="Clearco", aliases=["clearco"], prefix=["clearco"], feeds=[["ashby", "clearco"]]),
+    dict(name="AlayaCare", aliases=["alayacare"], prefix=["alayacare"], feeds=[["greenhouse", "alayacare"]]),
+    dict(name="Geotab", aliases=["geotab"], prefix=["geotab"], feeds=[["greenhouse", "geotab"]]),
+    dict(name="League", aliases=["league", "league inc"], prefix=[], feeds=[["greenhouse", "leagueinc"]]),
+    dict(name="Questrade", aliases=["questrade", "questrade financial group"], prefix=["questrade"], feeds=[["greenhouse", "questrade"]]),
+    dict(name="StackAdapt", aliases=["stackadapt"], prefix=["stackadapt"], feeds=[["greenhouse", "stackadapt"]]),
 ]
 for _c in CANADA_EMPLOYERS:
     _c.update(band="Canadian employer", canada_only=True)

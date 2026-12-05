@@ -131,6 +131,11 @@ INDEED_TERMS = [
     "software engineering student", "data co-op", "machine learning intern",
     "full stack intern", "backend co-op",
 ]
+# Dec 4 2026: BC-only searches with deliberately broad terms. BC postings often have titles the
+# software keywords miss ("Co-op Student, IT Applications", "Junior Developer (Co-op)"); the normal
+# title filter still decides what's relevant. Free (no Apify).
+INDEED_BC_TERMS = ["co-op", "intern", "student developer", "junior developer co-op"]
+INDEED_BC_LOCATION = "British Columbia"
 INDEED_RESULTS_PER_TERM = 50      # per search per run; a normal hourly window returns far fewer
 INDEED_FAIL_STREAK_ALERT = 4      # daytime runs in a row with Indeed failing before a push
 
@@ -163,10 +168,14 @@ REPOS = {
     "Bobwillrule Canada": ("md", "https://raw.githubusercontent.com/Bobwillrule/Canadian-Internship-List/main/README.md"),
     "frogg Canada": ("md", "https://raw.githubusercontent.com/seun-ipaye/frogg-canadian-internships/main/README.md"),
     "michelleokolie Canada": ("md", "https://raw.githubusercontent.com/michelleokolie/canada-tech-internships-summer-2027/main/README.md"),
+    # Dec 4 2026 (evening): one more live Canada-only list (updated daily, direct links). hanzili's
+    # canada_sde_intern_position was checked and left out: last updated Nov 9 2026.
+    "HansonChen06 Canada": ("md", "https://raw.githubusercontent.com/HansonChen06/canada-tech-internships/main/README.md"),
 }
 # Canada-only lists whose Location column often names just the city ("Victoria", "Halifax").
 # ", Canada" is added to those so the Canada test (and the 🇨🇦 push) sees them correctly.
-CANADA_ONLY_REPOS = {"whoshiringtech Canada", "Bobwillrule Canada", "frogg Canada", "michelleokolie Canada"}
+CANADA_ONLY_REPOS = {"whoshiringtech Canada", "Bobwillrule Canada", "frogg Canada", "michelleokolie Canada",
+                     "HansonChen06 Canada"}
 VANSH_RESOLVE_PER_RUN = 250       # go.vansh.nyc short links resolved per run (cached in seen.json)
 # Repos that were live before first-sweep protection existed. Any repo not in this set gets a
 # first sweep the first time it loads (see run()), so adding a list never floods the phone.
@@ -733,9 +742,10 @@ def from_indeed(lookback_sec):
     from jobspy import scrape_jobs
     jobs, errors, links = [], [], set()
     hours = max(2, math.ceil(lookback_sec / 3600))
-    for term in INDEED_TERMS:
+    searches = [(t, "Canada") for t in INDEED_TERMS] + [(t, INDEED_BC_LOCATION) for t in INDEED_BC_TERMS]
+    for term, where in searches:
         try:
-            df = scrape_jobs(site_name=["indeed"], search_term=term, location="Canada",
+            df = scrape_jobs(site_name=["indeed"], search_term=term, location=where,
                              country_indeed="Canada", results_wanted=INDEED_RESULTS_PER_TERM,
                              hours_old=hours, description_format="markdown", verbose=0)
         except Exception as e:
@@ -758,7 +768,7 @@ def from_indeed(lookback_sec):
         time.sleep(2)
     # JobSpy logs a block (403/429) instead of raising, so nothing at all across every search
     # counts as a failure, not as a quiet hour.
-    if len(errors) == len(INDEED_TERMS):
+    if len(errors) == len(searches):
         raise RuntimeError(errors[0][:250])
     return jobs
 
