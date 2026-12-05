@@ -1,0 +1,17 @@
+[
+ {
+  "company": "Metanoya Marketing",
+  "role": "Software Developer Intern – AI & Integrations",
+  "location": "Remote, Canada",
+  "link": "https://ca.indeed.com/viewjob?jk=1bbcdc0c5cadcb01",
+  "source": "Indeed",
+  "jd": "**Job description**\n\nJunior Athletics runs youth basketball programs in Mississauga. We’re hiring a **Software Developer Intern** to help build and improve the internal tools our team uses every day.\n\nYou’ll work on a real project from start to finish. You’ll build features, connect software through APIs, and test your work with the staff who will use it.\n\n**What you’ll do**\n\n* Build features in an existing web application using Next.js and TypeScript.\n* Connect software tools through APIs and help troubleshoot integration issues.\n* Test changes, fix bugs, and document your work so the team can maintain it.\n\n**What we’re looking for**\n\n* Experience with JavaScript or TypeScript and familiarity with React.\n* A project where you’ve worked with an API or database. School and personal projects count.\n* Basic familiarity with Git and a willingness to ask questions and share progress.\n* Experience with Next.js or Supabase is a bonus.\n\nPay: $17.95-$20.00 per hour\n\nExpected hours: No more than 20.0 per week\n\nBenefits:\n\n* Casual dress\n* Flexible schedule\n* Work from home\n\nApplication question(s):\n\n* Are you currently in university?\n* Are you over 18yrs old?\n* Do you have projects available to present within an interview?\n* Have you built an AI Agent before?\n\nWork Location: Remote",
+  "posted": "2026-12-05",
+  "target": false,
+  "id": "d0386c5595",
+  "found_at": "2026-12-05T07:05-07:00",
+  "visa": "",
+  "fit": 9,
+  "fit_why": "Next.js/TypeScript/React/API integration match; core stack, low-bar requirements"
+ }
+]
