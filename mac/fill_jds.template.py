@@ -57,6 +57,8 @@ JINA_PER_RUN = 60         # Jina Reader's free tier allows 20 a minute; calls ar
 WORKDAY_GAP_SEC = 4.0     # Workday refused 1.5s spacing from home on Dec 4 2026
 WORKDAY_RETRY_WAIT = 45   # after a 429, wait this long and try once more before giving up for the run
 WORKDAY_BUSY = "Workday busy"   # Error_Detail prefix for rows to retry next sync
+WORKDAY_MAX_RETRIES = 2          # a "Workday busy" row is retried on at most 2 later syncs...
+WORKDAY_RETRIES_PER_SYNC = 30    # ...and at most 30 of them per sync (newest first), so syncs stay quick
 CLOSED_SHEET = "Closed"
 DUP_SHEET = "Duplicates"
 DUP_SINCE = "2026-12-04"   # only rows added from this date on are checked for duplicates (history untouched)
@@ -275,6 +277,8 @@ def backfill(log=print, excel_is_open=lambda: False, batch_is_running=lambda: Fa
             last = r
             break
 
+    wd_retry = state.setdefault("wd_retry", {})
+    retry_rows = []
     links, todo, to_close, to_dup, keys = [], [], [], [], set()
     for r in range(2, last + 1):
         link = str(cell(r, "Application_Link") or "").strip()
@@ -289,9 +293,16 @@ def backfill(log=print, excel_is_open=lambda: False, batch_is_running=lambda: Fa
         keys.add(k)
         if status == "Closed":
             to_close.append(r)            # marked by hand (or by the first version): move it
-        elif link and (status == "Needs JD" or
-                       (status == "Check by hand" and str(cell(r, "Error_Detail") or "").startswith(WORKDAY_BUSY))):
+        elif link and status == "Needs JD":
             todo.append(r)
+        elif (link and status == "Check by hand" and str(cell(r, "Error_Detail") or "").startswith(WORKDAY_BUSY)
+              and wd_retry.get(link, 0) < WORKDAY_MAX_RETRIES):
+            retry_rows.append(r)
+    retry_rows.sort(key=lambda r: str(cell(r, "Found_At") or ""), reverse=True)
+    for r in retry_rows[:WORKDAY_RETRIES_PER_SYNC]:
+        link = str(cell(r, "Application_Link")).strip()
+        wd_retry[link] = wd_retry.get(link, 0) + 1
+        todo.append(r)
 
     if not todo and not to_close and not to_dup:
         return 0
@@ -353,6 +364,7 @@ def backfill(log=print, excel_is_open=lambda: False, batch_is_running=lambda: Fa
                 put(r, "Application_Link", real)
                 links.append(real)
                 relinked += 1
+            wd_retry.pop(row["link"], None) if st in ("ok", "closed") else None
             if st == "ok" and len(text) >= JD_MIN_CHARS:
                 jd = text[:EXCEL_CELL_LIMIT]
                 put(r, "Job_Description", jd)
@@ -380,7 +392,10 @@ def backfill(log=print, excel_is_open=lambda: False, batch_is_running=lambda: Fa
                        }.get(st, "")
                 if not why:
                     if _is_workday(real) and _wd["stopped"]:
-                        why = f"{WORKDAY_BUSY} (refusing automatic requests); retried next sync"
+                        if wd_retry.get(row["link"], 0) >= WORKDAY_MAX_RETRIES:
+                            why = "Workday wouldn't give the description to a script; open the link"
+                        else:
+                            why = f"{WORKDAY_BUSY} (refusing automatic requests); retried next sync"
                     elif "linkedin.com" in real:
                         why = "LinkedIn page; descriptions aren't read from LinkedIn"
                     else:
