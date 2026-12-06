@@ -1,0 +1,32 @@
+[
+ {
+  "company": "Tinder",
+  "role": "Backend Engineer Intern",
+  "location": "Palo Alto, CA; LA",
+  "link": "https://jobs.lever.co/matchgroup/54a814d1-9a73-43d7-a266-c933ffd99ce3/apply",
+  "source": "Simplify Summer 2027",
+  "jd": "Our Mission\nAs humans, there are few things more exciting than meeting someone new. At Tinder, we’re inspired by the challenge of keeping the magic of human connection alive. With tens of millions of users, hundreds of millions of downloads, 2+ billion swipes per day, 20+ million matches per day, and a presence in 190+ countries, our reach is expansive—and rapidly growing. \nWe work together to solve complex problems. Behind the simplicity of every match, we think deeply about human relationships, behavioral science, network economics, AI and ML, online and real-world safety, cultural nuances, loneliness, love, sex, and more.\n\nOur Values\nTake the Lead: We don't ghost our work or each other. Just as users don't leave their matches hanging, we don't let each other down.\nMove Fast: We have a bias for action and urgency. Something that could be done tomorrow would be better if done today.\nBetter Together: We keep connection at the heart of dating and at the heart of how we work. Just as our users are better when they connect with others, so are we when we collaborate.\nReal Talk: We say the hard thing the human way. Just as we ask our users to behave with kindness and candor in our community, we expect Team Tinder to do the same.\nSafety First: We act with integrity, transparency, and consistency so people feel safe—whether they're swiping, matching, or working alongside us.\nSpark Fun: We have fun to unlock creativity, fuel innovation, and help us build better experiences for daters.\n\n\nProgram Duration\nThe internship program will run from June 1 through August 31, 2027.\n \nWhere you’ll work\nThis is a hybrid role that requires in-office collaboration three days per week in either Los Angeles or Palo Alto, California. \n \nAbout the Role \nAs a Backend Engineer Intern at Tinder, you will partner directly with senior members of the engineering team and be empowered to contribute solutions to Tinder’s backend system. We are deeply invested in improving architecture design, exploring and leveraging new technologies in interesting ways to deliver an app that continues to shape how people connect globally.\n\n\nWhat you'll do::\n• Collaborate across Tinder Engineering on the expansion of our service platform. \n\n• Develop and operate scalable and resilient distributed services that run on Amazon Web Services (AWS). \n\n• Build large scale distributed systems that handle billions of data events a day. \n\n• Write unit and integration tests.  \n\n• Access to cutting-edge Generative AI tools and the opportunity to apply them in real-world engineering work.\n\nWhat we're looking for::\n• Aspiring backend developer who’s excited to work on large scale challenges with cutting-edge technology. \n\n• Proficiency in coding with at least one language (Java, Scala, Python,Typescript, Nodejs, etc.). \n\n• Foundational knowledge of basic Computer Science principles: data structures and algorithms. \n\n• Curiosity and creativity in leveraging Generative AI to reimagine feature building and development workflows. \n\n• Currently pursuing a BS/BA, MS, or PhD in Computer Science or a related field.\n\nNice to have::\n• Prior internship or work experience on backend systems. \n\n• Completed relevant project experience (i.e. hackathons, personal projects, GitHub, Open Source, volunteer coding experience etc.). \n\n• Knowledge of technologies such as; Protocol Buffers, gRPC, Apache Kafka, Apache Flink, ElasticSearch, Redis. \n\n• Aware of AWS technologies like; DynamoDB, S3, RDS, ElastiCache.\n\nCommitment to Inclusion\n \nAt Tinder, we don’t just accept difference, we celebrate it. We strive to build a workplace that reflects the rich diversity of our members around the world, and we value unique perspectives and backgrounds. Even if you don’t meet all the listed qualifications, we invite you to apply and show us how your skills could transfer. Tinder is proud to be an equal opportunity workplace where we welcome people of all sexes, gender identities, races, ethnicities, disabilities, and other lived experiences. Learn more here: https://www.lifeattinder.com/dei\n \nIf you require reasonable accommodation to complete a job application, pre-employment testing, or a job interview or to otherwise participate in the hiring process, please speak to your Talent Acquisition Partner directly.\n \n#Tinder",
+  "posted": "",
+  "visa": "no restriction found",
+  "target": false,
+  "id": "586be59897",
+  "found_at": "2026-12-06T09:05-07:00",
+  "fit": 8,
+  "fit_why": "Backend Java/Python/TS services on AWS at scale; strong backend fit"
+ },
+ {
+  "company": "Campbell Soup Company",
+  "role": "Agentic AI Engineer Co-Op",
+  "location": "USA - Remote",
+  "link": "https://zapply.jobs/l/d/workday-campbellsoup-externalcareers-globalsite-Req-66015",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "check sponsorship",
+  "target": false,
+  "id": "c2e2b0aa44",
+  "found_at": "2026-12-06T09:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ }
+]
