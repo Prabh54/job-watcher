@@ -655,6 +655,7 @@
   "google|forward deployed engineering intern bsms summer 2027|us": "2026-11-15T18:05:28.136835+00:00",
   "google|software developer intern|ca-on-qc": "2026-12-05T02:05:28.494116+00:00",
   "gorbel|front end web developer co op|us": "2026-11-22T19:56:01.663762+00:00",
+  "graco|ai intern|us": "2026-12-06T15:05:28.517540+00:00",
   "granite construction|people analytics intern data engineering|us": "2026-12-03T02:05:31.815160+00:00",
   "great american insurance company|data engineer intern|us": "2026-11-28T02:05:29.735813+00:00",
   "great american insurance company|extreme programming engineer intern|us": "2026-11-15T18:05:28.136835+00:00",
@@ -7769,6 +7770,7 @@
   "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01892812": "2026-12-03",
   "https://zapply.jobs/l/d/workday-globalhr-rec-rtx-ext-gateway-01893003": "2026-12-03",
   "https://zapply.jobs/l/d/workday-globusmedical-gmed-careers-JR108063": "2026-11-06",
+  "https://zapply.jobs/l/d/workday-graco-graco-careers-R0023512": "2026-12-06",
   "https://zapply.jobs/l/d/workday-highmarkhealth-highmark-J285906": "2026-10-07",
   "https://zapply.jobs/l/d/workday-highmarkhealth-highmark-J286836": "2026-10-07",
   "https://zapply.jobs/l/d/workday-highmarkhealth-highmark-J287476": "2026-10-07",
@@ -8556,6 +8558,12 @@
    "location": "Qc, CA",
    "role": "Stage - Hiver 2027- Support à l’ingénierie du développement / Internship - Winter 2027 -...",
    "since": "2026-11-18"
+  },
+  "https://zapply.jobs/l/d/workday-graco-graco-careers-R0023512": {
+   "company": "Graco",
+   "location": "Dayton, Minnesota, USA",
+   "role": "AI intern",
+   "since": "2026-12-06"
   },
   "https://zapply.jobs/l/d/workday-hpe-jobsathpe-1217939": {
    "company": "HPE (University)",
