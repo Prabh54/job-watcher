@@ -1,0 +1,17 @@
+[
+ {
+  "company": "Ensign Services",
+  "role": "Data Engineer Internship Position - CA, AZ, TX, CO, ID",
+  "location": "San Juan Capistrano, CA",
+  "link": "https://www.linkedin.com/jobs/view/4498642412/",
+  "source": "LinkedIn",
+  "jd": "\nCompany Description Ensign Services provides support services to skilled nursing and assisted living facilities, focusing on high-quality care for residents and patients. The organization partners with care centers to help improve clinical outcomes, operational efficiency, and resident experience. Team members contribute to a mission-driven environment that values integrity, collaboration, and continuous improvement. Ensign Services offers opportunities to learn from experienced professionals in healthcare operations and support functions.\n\n\nRole Description This Data Engineer Internship Position is a hybrid role based in California, United States, with a combination of onsite work and some work-from-home flexibility. Interns will assist in building and maintaining data pipelines, supporting Extract Transform Load (ETL) processes, and helping to manage data warehousing solutions that serve skilled nursing and assisted living operations. Day-to-day tasks may include designing and refining data models, performing data quality checks, collaborating with analytics teams to prepare data for reporting, and documenting technical processes and workflows. Interns will work closely with senior data engineers and analysts to troubleshoot data issues, optimize performance, and learn best practices in data engineering within a healthcare-support environment. This is an internship role intended to provide hands-on experience and professional development in data engineering.\n\n\nQualifications\n\n- Candidates should possess skills in Data Engineering and Data Warehousing to support the design and maintenance of data infrastructure.\n- Candidates should possess skills in Data Modeling and Extract Transform Load (ETL) to build reliable and scalable data pipelines.\n- Candidates should possess skills in Data Analytics to help interpret data, support reporting needs, and collaborate with business and clinical teams.\n- Familiarity with SQL and at least one programming language commonly used in data engineering (such as Python or Java) is beneficial.\n- Understanding of database concepts, cloud data platforms, or business intelligence tools is an advantage.\n- Strong analytical thinking, attention to detail, and the ability to document technical work clearly are expected.\n- Ability to work collaboratively in a hybrid environment, manage time effectively, and show eagerness to learn from mentors and peers.\n- Current enrollment in or recent completion of a degree program in Computer Science, Data Science, Information Systems, or a related field is preferred.",
+  "posted": "2026-12-07",
+  "target": false,
+  "id": "53b6c5e3b9",
+  "found_at": "2026-12-07T14:05-07:00",
+  "visa": "no restriction found",
+  "fit": 7,
+  "fit_why": "Data pipelines, SQL, ETL, Python — strong overlap with his ETL work"
+ }
+]
