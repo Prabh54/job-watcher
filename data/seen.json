@@ -272,6 +272,7 @@
   "bright network consulting|data science intern|ca": "2026-11-13T14:05:38.012771+00:00",
   "bristol myers squibb|data quantitative sciences statistical programming intern summer 2027|us": "2026-11-15T18:05:28.136835+00:00",
   "bristol myers squibb|data science intern undergrad summer 2027|us": "2026-11-18T18:05:29.614353+00:00",
+  "bristol myers squibb|summer intern ai for single cell spatial genomics in neurodegeneration|us": "2026-12-07T22:05:30.756255+00:00",
   "bristol myers squibb|summer intern data science pharmacometric programming|us": "2026-12-07T19:05:25.836091+00:00",
   "brixenta|data analytics ai enablement graduate intern|us": "2026-11-28T18:05:28.837269+00:00",
   "brixenta|data analytics and ai intern|us": "2026-11-16T14:05:31.103139+00:00",
@@ -709,6 +710,7 @@
   "ibm|confluent software engineering intern 2027|us": "2026-12-02T18:05:34.970322+00:00",
   "ibm|intern data scientist 2027 ai data analytics|us": "2026-11-20T23:05:32.013799+00:00",
   "ibm|software developer intern 2027 austin|us": "2026-11-20T14:05:39.252302+00:00",
+  "icapital network|platform infrastructure summer 2027 intern|us": "2026-12-07T22:05:30.756255+00:00",
   "icf international|ai engineer intern|us": "2026-11-27T17:05:30.489487+00:00",
   "icf|2027 summer intern ai engineer|us": "2026-11-16T19:58:26.160234+00:00",
   "icf|2027 summer intern cloud engineer aws azure reston va|us": "2026-11-15T14:05:30.466984+00:00",
@@ -3451,6 +3453,7 @@
   "https://job-boards.greenhouse.io/hpiq/jobs/6116398004": "2026-10-07",
   "https://job-boards.greenhouse.io/hpiq/jobs/6176783004": "2026-10-07",
   "https://job-boards.greenhouse.io/hyannisportresearch/jobs/7822989003": "2026-10-07",
+  "https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002": "2026-12-07",
   "https://job-boards.greenhouse.io/iconiqhandshake/jobs/8391972": "2026-11-27",
   "https://job-boards.greenhouse.io/idmeuniversityrecruiting/jobs/7980429003": "2026-10-28",
   "https://job-boards.greenhouse.io/imc/jobs/4962456101": "2026-10-08",
@@ -7092,6 +7095,7 @@
   "https://zapply.jobs/l/d/greenhouse-gardacp-6239821004": "2026-10-30",
   "https://zapply.jobs/l/d/greenhouse-genscript-5253581007": "2026-10-07",
   "https://zapply.jobs/l/d/greenhouse-gusto-8415853": "2026-11-30",
+  "https://zapply.jobs/l/d/greenhouse-icapitalnetwork-8958678002": "2026-12-07",
   "https://zapply.jobs/l/d/greenhouse-imc-4962456101": "2026-10-08",
   "https://zapply.jobs/l/d/greenhouse-k2spacecorporation-5447206008": "2026-10-10",
   "https://zapply.jobs/l/d/greenhouse-knowbe4-8903101002": "2026-10-21",
@@ -7483,6 +7487,7 @@
   "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1608542": "2026-11-15",
   "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1608665": "2026-11-18",
   "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609303": "2026-12-07",
+  "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609308": "2026-12-07",
   "https://zapply.jobs/l/d/workday-brunswick-search-JR-051160": "2026-10-14",
   "https://zapply.jobs/l/d/workday-brunswick-search-JR-051236": "2026-10-07",
   "https://zapply.jobs/l/d/workday-brunswick-search-JR-051760": "2026-10-07",
@@ -8458,6 +8463,12 @@
    "company": "Bristol Myers Squibb",
    "location": "Cambridge Crossing MA US",
    "role": "Summer Intern, Data Science – Pharmacometric Programming",
+   "since": "2026-12-07"
+  },
+  "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609308": {
+   "company": "Bristol Myers Squibb",
+   "location": "Seattle 400 Dexter - WA - US",
+   "role": "Summer Intern – AI for Single-Cell & Spatial Genomics in Neurodegeneration",
    "since": "2026-12-07"
   },
   "https://zapply.jobs/l/d/workday-campbellsoup-externalcareers-globalsite-Req-66015": {
