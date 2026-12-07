@@ -17,10 +17,10 @@
  },
  "heartbeat_sent": "2026-12-06",
  "indeed_fail_streak": 0,
- "last_active_run": "2026-12-07T22:05:30.756255+00:00",
- "last_indeed_ok": "2026-12-07T22:05:30.756255+00:00",
- "last_linkedin_ok": "2026-12-07T22:05:30.756255+00:00",
- "last_run": "2026-12-07T22:05:30.756255+00:00",
+ "last_active_run": "2026-12-07T23:05:29.074694+00:00",
+ "last_indeed_ok": "2026-12-07T23:05:29.074694+00:00",
+ "last_linkedin_ok": "2026-12-07T23:05:29.074694+00:00",
+ "last_run": "2026-12-07T23:05:29.074694+00:00",
  "linkedin_zero_streak": 0,
  "missed_summary_reported": "2026-10-16",
  "repo_fail_streak": {
@@ -201,15 +201,15 @@
  ],
  "today": {
   "date": "2026-12-07",
-  "linkedin_results": 586,
-  "linkedin_runs": 9,
+  "linkedin_results": 702,
+  "linkedin_runs": 10,
   "new_canada": 2,
-  "new_jobs": 17,
+  "new_jobs": 18,
   "problems": [],
-  "runs": 9,
+  "runs": 10,
   "target_new": 2,
-  "us_low_fit": 2,
-  "visa_dropped": 6
+  "us_low_fit": 4,
+  "visa_dropped": 7
  },
  "workday_blocked_at": "2026-12-07T20:05:30.895021+00:00",
  "yesterday": {
