@@ -1,0 +1,32 @@
+[
+ {
+  "company": "Confidential",
+  "role": "Data Engineering Intern",
+  "location": "Canada",
+  "link": "https://www.linkedin.com/jobs/view/4496472471/",
+  "source": "LinkedIn",
+  "jd": "\nData Engineering Intern – Canada\nLocation: Canada (Remote)\nWork Mode: 100% Remote\n\n\nAbout the Opportunity\nWe are looking for a motivated Data Engineering Intern to support the development, management, and optimization of data systems. The ideal candidate should have an interest in data infrastructure, pipeline development, and transforming raw data into reliable and usable formats.\n\n\nKey Responsibilities\n\n- Design, develop, and maintain data pipelines to support efficient data collection and processing.\n- Assist in building and managing ETL/ELT workflows for integrating data from multiple sources.\n- Extract, clean, transform, and organize structured and unstructured datasets.\n- Work with relational and non-relational databases to manage and retrieve data efficiently.\n- Write and optimize SQL queries for data extraction, transformation, and reporting.\n- Use Python or other programming languages to automate data processing tasks.\n- Support the development and maintenance of data warehouses and data lakes.\n- Perform data validation and quality checks to ensure accuracy, consistency, and reliability.\n- Identify and troubleshoot issues related to data pipelines and processing workflows.\n- Collaborate with analytics and technical teams to understand data requirements and improve existing systems.\n\n\nRequired Skills\n\n- Basic knowledge of SQL and Python.\n- Understanding of databases, data structures, and data processing concepts.\n- Familiarity with ETL/ELT processes and data integration.\n- Strong analytical, logical thinking, and problem-solving abilities.\n- Good communication and collaboration skills.\n\n\nPreferred Qualifications\n\n- Bachelor's or Master's degree in Computer Science, Data Engineering, Information Technology, Software Engineering, or a related field.\n- Academic or practical experience working with databases, data pipelines, or data processing projects.\n- Familiarity with tools and technologies such as Apache Spark, Hadoop, Kafka, Airflow, or dbt.\n- Basic understanding of cloud platforms such as AWS, Microsoft Azure, or Google Cloud Platform.\n- Exposure to data warehousing concepts, data lakes, and distributed computing.\n- Experience with version control tools such as Git or GitHub.\n- Understanding of data modelling, database design, and query optimization.\n- Familiarity with Linux environments, scripting, or workflow automation.\n- Fresh graduates and candidates with relevant academic projects or personal portfolios are encouraged to apply.\n\n\nWhat You Can Expect\n\n- Practical exposure to data engineering workflows and projects.\n- Opportunities to strengthen technical and analytical skills.\n- Experience working in a remote professional environment.\n- Opportunities to learn industry-relevant tools and technologies.",
+  "posted": "2026-12-07",
+  "target": false,
+  "id": "cc1c02d58d",
+  "found_at": "2026-12-07T08:05-07:00",
+  "visa": "",
+  "fit": 8,
+  "fit_why": "Data pipelines, SQL, Python ETL, PostgreSQL, Git and Azure match well"
+ },
+ {
+  "company": "Magna",
+  "role": "Intern - Engineering Software",
+  "location": "Southfield, Michigan, US",
+  "link": "https://zapply.jobs/l/d/workday-magna-magna-R00260232",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "check sponsorship",
+  "target": false,
+  "id": "1e078ac7c3",
+  "found_at": "2026-12-07T08:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ }
+]

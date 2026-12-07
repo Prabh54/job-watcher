@@ -417,6 +417,7 @@
   "colorstech solar|data engineering intern|ca": "2026-11-25T03:05:27.047162+00:00",
   "compassion|2027 summer internship data and software engineering|us": "2026-11-20T20:05:29.129827+00:00",
   "compunetix|software engineer co op|us": "2026-11-18T00:05:27.098235+00:00",
+  "confidential|data engineering intern|ca": "2026-12-07T15:05:28.189737+00:00",
   "conifer health solutions|software developer intern summer 2027 onsite in dallas tx|us": "2026-11-18T17:05:28.708559+00:00",
   "constellation energy|it software developer intern|us": "2026-11-18T00:05:27.098235+00:00",
   "contoro robotics|robotics software engineer intern autonomy automation|us": "2026-11-23T23:05:31.206745+00:00",
@@ -873,6 +874,7 @@
   "magna international|ai vision machine learning co op student|ca-on": "2026-12-02T01:05:28.783090+00:00",
   "magna|ai vision machine learning co op student|ca-on": "2026-12-01T22:05:28.852110+00:00",
   "magna|ai vision machine learning co op|ca-on": "2026-12-04T14:05:26.492900+00:00",
+  "magna|intern engineering software|us": "2026-12-07T15:05:28.189737+00:00",
   "magna|junior full stack developer co op|ca-on": "2026-12-05T02:05:28.494116+00:00",
   "magnet forensics|software developer co op winter 2027|ca-on": "2026-11-22T15:05:34.410151+00:00",
   "mantech|c developer intern|us": "2026-11-26T00:05:32.146250+00:00",
@@ -1320,7 +1322,6 @@
   "sas|summer 2027 evaas instructional design e learning developer intern|us": "2026-11-11T19:49:39.198540+00:00",
   "sas|summer 2027 software developer intern go golang experience|us": "2026-11-16T22:05:31.102182+00:00",
   "sbs corp|software product intern|us": "2026-11-10T14:05:30.663372+00:00",
-  "scale|software engineering intern summer 2027|us": "2026-11-07T15:05:24.748280+00:00",
   "schnucks|data science generative ai intern|us": "2026-11-22T04:05:29.809625+00:00",
   "schweitzer engineering laboratories|software engineer intern|us": "2026-11-17T01:05:36.373508+00:00",
   "scot forge|it software development intern summer 2027|us": "2026-11-17T21:05:35.608498+00:00",
@@ -6725,6 +6726,7 @@
   "https://www.linkedin.com/jobs/view/4496382240/": "2026-11-30",
   "https://www.linkedin.com/jobs/view/4496389879/": "2026-11-30",
   "https://www.linkedin.com/jobs/view/4496392439/": "2026-11-30",
+  "https://www.linkedin.com/jobs/view/4496472471/": "2026-12-07",
   "https://www.linkedin.com/jobs/view/4496520816/": "2026-11-30",
   "https://www.linkedin.com/jobs/view/4496522277/": "2026-11-30",
   "https://www.linkedin.com/jobs/view/4496522730/": "2026-11-30",
@@ -7756,6 +7758,7 @@
   "https://zapply.jobs/l/d/workday-lplfinancial-university-R-052914": "2026-12-06",
   "https://zapply.jobs/l/d/workday-lplfinancial-university-R-053219": "2026-10-07",
   "https://zapply.jobs/l/d/workday-lumentum-lite-20261771": "2026-11-17",
+  "https://zapply.jobs/l/d/workday-magna-magna-R00260232": "2026-12-07",
   "https://zapply.jobs/l/d/workday-magna-magna-R00272147": "2026-12-01",
   "https://zapply.jobs/l/d/workday-manh-campus-16992": "2026-10-26",
   "https://zapply.jobs/l/d/workday-manulife-mfcjh-jobs-JR26081663": "2026-10-11",
@@ -8527,6 +8530,12 @@
    "location": "USA - CA - San Jose",
    "role": "Internship - Data Science & Analytics",
    "since": "2026-11-17"
+  },
+  "https://zapply.jobs/l/d/workday-magna-magna-R00260232": {
+   "company": "Magna",
+   "location": "Southfield, Michigan, US",
+   "role": "Intern - Engineering Software",
+   "since": "2026-12-07"
   },
   "https://zapply.jobs/l/d/workday-magna-magna-R00272147": {
    "company": "Magna",
