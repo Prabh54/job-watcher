@@ -200,6 +200,16 @@
   "Xradar"
  ],
  "today": {
+  "date": "2026-12-07",
+  "linkedin_results": 0,
+  "linkedin_runs": 0,
+  "new_jobs": 0,
+  "problems": [],
+  "runs": 0,
+  "visa_dropped": 0
+ },
+ "workday_blocked_at": "2026-12-07T03:05:32.004590+00:00",
+ "yesterday": {
   "date": "2026-12-06",
   "linkedin_results": 350,
   "linkedin_runs": 16,
@@ -210,20 +220,5 @@
   "target_new": 0,
   "us_low_fit": 9,
   "visa_dropped": 3
- },
- "workday_blocked_at": "2026-12-07T03:05:32.004590+00:00",
- "yesterday": {
-  "date": "2026-12-05",
-  "linkedin_results": 277,
-  "linkedin_runs": 16,
-  "new_canada": 7,
-  "new_jobs": 14,
-  "problems": [
-   "ℹ️ Workday careers pages paused"
-  ],
-  "runs": 17,
-  "target_new": 1,
-  "us_low_fit": 6,
-  "visa_dropped": 4
  }
 }
