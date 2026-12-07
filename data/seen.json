@@ -1708,6 +1708,7 @@
   "valeris|software engineer intern|us": "2026-11-19T20:55:40.148347+00:00",
   "valstad shipworks|robotics software intern manipulation simulation|us": "2026-11-11T23:05:30.119867+00:00",
   "vanguard|college to corporate it intern application development|us": "2026-11-15T18:05:28.136835+00:00",
+  "vanguard|college to corporate it internship data science pa|us": "2026-12-07T01:05:29.111422+00:00",
   "vanguard|it intern application development|us": "2026-11-15T18:05:28.136835+00:00",
   "varda space industries|site reliability internship summer 2027|us": "2026-11-07T04:05:31.379802+00:00",
   "vaylix|frontend intern|us": "2026-11-14T05:05:39.354214+00:00",
@@ -7992,6 +7993,7 @@
   "https://zapply.jobs/l/d/workday-tt-thorntontomasetti-R7675": "2026-11-30",
   "https://zapply.jobs/l/d/workday-unisys-external-REQ575421": "2026-11-11",
   "https://zapply.jobs/l/d/workday-usaa-usaajobswd-R0121200": "2026-10-28",
+  "https://zapply.jobs/l/d/workday-vanguard-vanguard-external-181766": "2026-12-07",
   "https://zapply.jobs/l/d/workday-verizon-verizon-careers-R-1101384": "2026-10-07",
   "https://zapply.jobs/l/d/workday-verizon-verizon-careers-R-1101386": "2026-10-07",
   "https://zapply.jobs/l/d/workday-verizon-verizon-careers-R-1102103": "2026-10-12",
@@ -8707,6 +8709,12 @@
    "location": "CT Hartford",
    "role": "Data Science Leadership Development Program (DSLDP) Intern",
    "since": "2026-11-30"
+  },
+  "https://zapply.jobs/l/d/workday-vanguard-vanguard-external-181766": {
+   "company": "Vanguard",
+   "location": "Malvern, PA",
+   "role": "College to Corporate IT Internship - Data Science (PA)",
+   "since": "2026-12-07"
   }
  }
 }
