@@ -200,6 +200,16 @@
   "Xradar"
  ],
  "today": {
+  "date": "2026-12-08",
+  "linkedin_results": 0,
+  "linkedin_runs": 0,
+  "new_jobs": 0,
+  "problems": [],
+  "runs": 0,
+  "visa_dropped": 0
+ },
+ "workday_blocked_at": "2026-12-08T02:30:34.042341+00:00",
+ "yesterday": {
   "date": "2026-12-07",
   "linkedin_results": 934,
   "linkedin_runs": 16,
@@ -210,18 +220,5 @@
   "target_new": 2,
   "us_low_fit": 9,
   "visa_dropped": 16
- },
- "workday_blocked_at": "2026-12-08T02:30:34.042341+00:00",
- "yesterday": {
-  "date": "2026-12-06",
-  "linkedin_results": 350,
-  "linkedin_runs": 16,
-  "new_canada": 1,
-  "new_jobs": 27,
-  "problems": [],
-  "runs": 17,
-  "target_new": 0,
-  "us_low_fit": 9,
-  "visa_dropped": 3
  }
 }
