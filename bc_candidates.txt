@@ -1,303 +1,144 @@
-# BC tech employers to probe (Vancouver, Burnaby, Richmond, Surrey, Victoria, Kelowna, North Van).
-# One name per line. Optional "|slug1,slug2" adds exact slugs to try.
-Absolute Software|absolute,absolutesoftware
-ACD Systems|acdsystems
-ActiveState|activestate
-Alida|alida
-Allocadia|allocadia
-Apera AI|apera,aperaai
-Archiact|archiact
-Arc'teryx|arcteryx,arcteryx.com
-Article|article,articlecom
-Aspect Biosystems|aspectbiosystems
-Atomic Cartoons|atomiccartoons
-Axiom Zen|axiomzen
-Ballard Power Systems|ballard,ballardpower
-Bardel Entertainment|bardel,bardelentertainment
-BC Hydro|bchydro
-Bench Accounting|bench,benchaccounting
-Best Buy Canada|bestbuycanada
-Blackbird Interactive|blackbirdinteractive,blackbird
-BlueShore Financial|blueshore
-BrainStation|brainstation
-Carbon Engineering|carbonengineering
-Cascade Aerospace|cascadeaerospace
-Certn|certn
-Change Heroes|changeheroes
-Checkfront|checkfront
-Clarius Mobile Health|clarius
-Clearly|clearly
-Clevest|clevest
-Coast Capital Savings|coastcapital
-Copperleaf|copperleaf
-CorePlan|coreplan
-Cymax Group|cymax,cymaxgroup
-D-Wave|dwave,d-wave,dwavesys
-Dapper Labs|dapperlabs
-Diligent|diligent
-DNEG|dneg
-Digital Domain|digitaldomain
-Dooly|dooly
-Echosec|echosec
-Elastic Path|elasticpath
-Encepta|encepta
-Eventbase|eventbase
-Finger Food|fingerfood
-FISPAN|fispan
-Flytographer|flytographer
-Framestore|framestore
-FreshWorks Studio|freshworks,freshworksstudio
-Fresh Prep|freshprep
-General Fusion|generalfusion
+# Round 2 (Dec 8 2026): more BC employers.
+1QBit|1qbit
+Aquatic Informatics|aquaticinformatics
+Tantalus Systems|tantalus,tantalussystems
+East Side Games|eastsidegames,esg
+Skybox Labs|skyboxlabs
+IUGO Mobile|iugo,iugomobile
+Piranha Games|piranhagames
+WildBrain|wildbrain
+Pixomondo|pixomondo
+FuseFX|fusefx
+Zoic Studios|zoic,zoicstudios
+Ghost VFX|ghostvfx
+Animal Logic|animallogic
+Industrial Light & Magic|ilm,industriallightmagic
+Brex|brex
 Grammarly|grammarly
-Hothead Games|hothead,hotheadgames
-Hyper Hippo|hyperhippo
-IcePanel|icepanel
-Image Engine|imageengine
-Indochino|indochino
-Ionomr|ionomr
-Kardium|kardium
-Kinsol|kinsol
-LayerZero|layerzerolabs,layerzero
-LlamaZOO|llamazoo
-Loop Insights|loopinsights
-Lumen5|lumen5
-Mantle|mantle
-Mogo|mogo
-Mojio|mojio
-MistyWest|mistywest
-Nano One|nanoone
-Next Level Games|nextlevelgames
-Novarc Technologies|novarc,novarctech
-Pani Energy|pani,panienergy
-Phoenix Labs|phoenixlabs
-Photonic|photonic,photonicinc
-Picovoice|picovoice
-Pixieset|pixieset
-Planview|planview
-Plantiga|plantiga
-Plenty of Fish|pof,plentyoffish
-Pulse Energy|pulseenergy
-QHR Technologies|qhr,qhrtechnologies
-Redbrick|redbrick
-Relic Entertainment|relicentertainment,relic
-Remarcable|remarcable-inc,remarcable
-ResponsiveAds|responsiveads-inc
-Routific|routific
-Saltworks Technologies|saltworks
-Sanctuary AI|sanctuary,sanctuaryai
-Scanline VFX|scanlinevfx,scanline
-Semios|semios
-SkyHive|skyhive
-Sony Pictures Imageworks|sonypicturesimageworks
-Spare Labs|spare,sparelabs
-Spring Financial|springfinancial
-StarFish Medical|starfishmedical
-STEMCELL Technologies|stemcell,stemcelltechnologies
-SuperQ Quantum Computing|superq
-Svante|svante
-Terramera|terramera
-Thunderbird Entertainment|thunderbird
-Two Hat|twohat
-Variational AI|variationalai
-Vecima Networks|vecima
-Waterworth|waterworth
-Westport Fuel Systems|westport
-Wishpond|wishpond
-Xenon Pharmaceuticals|xenon,xenonpharma
-Zaber Technologies|zaber
-Zymeworks|zymeworks
-Blue Robotics|blue-robotics
-4AG Robotics|4ag
-Huawei Canada|huaweicanada
-TELUS Digital|telus-digital
-Rivian and Volkswagen Group Technologies|rivianvw.tech
-Tenstorrent|tenstorrentuniversity
-Wayve|wayve
-Sony Imageworks|imageworks
-Kabam|kabam
-Visier|visier,visiersolutions
-GeoComply|geocomply,geocomply-2
-Dialpad|dialpad
-Clio|clio
-1Password|1password
-Faire|faire
-Shopify|shopify
-Zillow|zillow
-Slack|slack
-Unity|unity,unity3d
-Amazon Vancouver|
-Electronic Arts|
-Microsoft Vancouver|
-Motive|motive,gomotive
-Turo|turo
-Routify|
-Landed|landed
-Two Chairs|twochairs
-Clipbook|clipbook
-Altinity|altinity
-Valur|valur
-Aligned|aligned
-Osmin Health|osmin
-Alpaca Health|alpacahealth
-zipBoard|zipboard
-Deccan AI|deccanai
-Player One Space|playeronespace
-RESA Power|resapower
-Clarity|clarity
-Copilot|copilot
-Hockeystack|hockeystack
-Ledn|ledn
-Spring Health|
-Nexthop.ai|nexthop,nexthopai
-AIM Defence|aimdefence
-Zaber|zaber
-Kepler|
-Anvil|anvil
-Cohere Vancouver|
-Tailscale|
-Coconut Software|coconutsoftware
-Vendasta|vendasta
-Ritual|ritual
-Bunch|bunch
-Thrive Health|thrivehealth
-Sonder|sonder
-Copper|copper
-Hubble|hubble
-LifeLabs|lifelabs
-Fortinet|
-Teck Resources|teck
-Methanex|methanex
-Seaspan|seaspan
-Ledcor|ledcor
-PCL|pcl
-Vancity|vancity
-London Drugs|londondrugs
-Aritzia|aritzia
-lululemon|lululemon
-MEC|mec
-Canfor|canfor
-West Fraser|westfraser
-TransLink|translink
-ICBC|icbc
-WorkSafeBC|worksafebc
-PHSA|phsa
-Earth Rangers|
-Carta Worldwide|cartaworldwide
-Kindred|kindred
-Payfirma|payfirma
-Ecoation|ecoation
-AbCellera|
-Moment Energy|
-ProCogia|
-Later|
-Unbounce|
-Workstream|
-Fours|
-OpusClip|
-Jane|
-Klue|
-Procurify|
-Thinkific|
-Trulioo|
-Xradar|
-Hootsuite|
-Global Relay|
-Arcteryx|
-Tasktop|tasktop
+Plurilock|plurilock
+Ideon Technologies|ideon,ideontechnologies
+Response Biomedical|responsebiomedical
+Vivid Machines|vividmachines
+Gamesight|gamesight
+PayByPhone|paybyphone
+Unity|unity,unitytechnologies
+Dapper Labs|dapperlabs,dapper-labs
+Routific|routific,routificinc
+Picovoice|picovoice,picovoiceinc
+D-Wave|dwavesystems,dwavequantum
+Photonic|photonicinc,photonic-inc
+Kardium|kardiuminc
+STEMCELL Technologies|stemcelltech
+Zymeworks|zymeworksinc
+Bentley Systems|bentley,bentleysystems
 Avigilon|avigilon
-Sierra Wireless|sierrawireless
-Teradici|teradici
-Galvanize|galvanize
-Vision Critical|visioncritical
-ACL|acl
-Nanoleaf|nanoleaf
-Wealthsimple|
-Benevity|
-Jobber|
-Bit Rail|
-Hatch|hatch
-Instructure|
-AppDirect|appdirect
-Mobify|mobify
-Hive|hive
-Cubeit|
-Endgame|
-Rewind|rewind
-Swiftsure|
-Novus|
-Foresight|foresight
-Launch Academy|launchacademy
-e@UBC|
-Creative Destruction Lab|cdl
-Spring Activator|springactivator
-Nimbus Synergies|nimbussynergies
-Glacier Media|glaciermedia
-Daily Hive|dailyhive
-Black Press|blackpress
-Pace Group|
-Coastal Contacts|
-Cmd|cmd
-Zafin|zafin
-Optimy|
-Kickstand|
-Pivotal Payments|
-Paystone|paystone
-Wave HQ|wave,waveapps
-Clutch|clutch
-Koho|koho
-Neo Financial|
-Float|
-FreshBooks|freshbooks
-Ada|ada,ada-support
-Wealthica|
-Nuvei|
-Lightspeed|lightspeedhq,lightspeed
-Coveo|coveo
-Hopper|
-Element AI|
-Mila|
-Boréal|
-Hockey Canada|
-Strava Vancouver|
-Bunzl|
-Earth Daily Analytics|earthdaily,earthdailyanalytics
-UrtheCast|urthecast
-Kepler Communications|
-NorthStar Earth|
-Terra Nova|
-Exro|exro
-Mobility Plus|
-Eavor|eavor
-Arctic Wolf|arcticwolf
+Nintendo of Canada|nintendo
+Ubisoft|ubisoft
+Netflix Animation|netflix
+Klei Entertainment|klei,kleientertainment
+Kixeye|kixeye
+Hootsuite|hootsuite
 Sophos|sophos
-Absolute|
-Bluedot|bluedot
-Dapper|
-Axion|
-MetaOptima|metaoptima
-Kiwi|
-Ample Organics|
-CloudCover|
-Proof Analytics|
-Hyas|hyas
-Aeryon|
-Recon|
-Minerva|
-PNI Digital Media|
-Carmanah|carmanah
-Vineti|
+Fortinet|fortinet
+Teradici|teradici
+Absolute Software|absolutesoftware,absolute-software
+Copperleaf|copperleaftechnologies
+Elastic Path|elasticpathsoftware
+Galvanize|galvanize
+Diligent|diligentcorporation,diligentboard
+Allocadia|allocadiasoftware
+Clio|clio,goclio
+Visier|visier
+Coast Capital|coastcapitalsavings
+Vancity|vancity
+BC Public Service|bcpublicservice
+TELUS Health|telushealth
+Pulse Energy|pulse
+Nimbus|nimbus
+Teck|teckresources
+Methanex|methanexcorp
+Westport|westportfuelsystems
+Ballard|ballardpowersystems
+Svante|svante
+Nano One|nanoonematerials
+Ionomr|ionomrinnovations
+Carbon Engineering|carbonengineering
+Terramera|terramera
+Semios|semiosbio,thesemiosgroup
+Plantiga|plantigatech
+Kinsol|kinsolresearch
+Redbrick|redbrickgroup
+Certn|certn
+Checkfront|checkfront
+Echosec|echosecsystems
+Flytographer|flytographer
+StarFish Medical|starfish,starfishmedical
+Vecima|vecimanetworks
+ACD Systems|acdsystems,acdsee
+Pani|paniclean,panienergy
+Change Heroes|changeheroes
+Limbic|limbic
+FreshWorks Studio|freshworksstudio,fwstudio
+QHR Technologies|qhrtech
+Hyper Hippo|hyperhippoent
+Two Hat|twohatsecurity
 GoBolt|gobolt
-Fathom|fathom
-Spark Power|
-Avaya|
-Inflexion|
-Kinova|
-Blume|
-Teal|
-Swish|
-Rally|
-Vivid|
-Tutela|tutela
-Arbutus|
-Nautilus|
+Club16|
+Vendasta|
+Indochino|indochinoapparel
+Article|articlefurniture
+Aritzia|aritzia
+Best Buy Canada|bestbuy
+London Drugs|londondrugs
+Arc'teryx|arcteryxequipment
+lululemon|lululemonathletica
+Cymax|cymaxgroup
+Fresh Prep|freshprepfoods
+Spud|spud
+Bench|benchaccounting
+Mogo|mogofinance
+Fispan|fispan
+Payfirma|payfirma
+Trulioo|trulioo
+Dooly|dooly,doolyai
+Wishpond|wishpondtechnologies
+Lumen5|lumen5
+Hey Orca|heyorca
+Glacier Digital|glacier
+SkyHive|skyhivetech
+ThoughtExchange|thoughtexchange
+Bunzl|
+Recon|
+Clarius|clariusmobilehealth
+Kardium|kardium
+Aspect|aspectbiosystems
+AbCellera|abcellera
+Xenon|xenonpharma
+Precision NanoSystems|precisionnanosystems
+Sanctuary AI|sanctuary-ai,sanctuaryaiinc
+Variational AI|variational
+Apera AI|aperaai
+Novarc|novarctech
+Nexii|nexii
+LlamaZOO|llamazoo
+Archiact|archiact
+Phoenix Labs|phoenixlabsinc
+Hothead|hotheadgames
+Next Level Games|nextlevelgames
+Blackbird|blackbirdinteractive
+Relic|relicentertainment
+The Coalition|thecoalition
+Sumo Digital|sumodigital
+Digital Extremes|digitalextremes
+Kabam|kabam
+EA|ea,electronicarts
+DNEG|dneg,doubleneg
+Framestore|framestore
+Image Engine|imageengine
+Scanline|scanline,scanlinevfx
+Digital Domain|digitaldomain
+Rainmaker|rainmaker,rainmakerstudios
+Mainframe|mainframestudios
+Atomic Cartoons|atomiccartoons
+Thunderbird|thunderbirdentertainment
+Bardel|bardel-entertainment

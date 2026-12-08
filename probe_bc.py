@@ -204,6 +204,39 @@ def jobbank():
     return out
 
 
+def apify_bc():
+    """Tiny paid check (~20 results): which LinkedIn location string/geoId really returns BC jobs."""
+    import os, time
+    tok = os.environ.get("APIFY_TOKEN", "")
+    if not tok:
+        return {"error": "no APIFY_TOKEN"}
+    urls = [
+        "https://www.linkedin.com/jobs/search/?keywords=co-op&location=British%20Columbia%2C%20Canada&geoId=102044150&f_TPR=r604800&sortBy=DD",
+        "https://www.linkedin.com/jobs/search/?keywords=co-op&location=British%20Columbia%2C%20Canada&f_TPR=r604800&sortBy=DD",
+    ]
+    out = {}
+    api = "https://api.apify.com/v2"
+    auth = {"Authorization": f"Bearer {tok}"}
+    for u in urls:
+        r = requests.post(f"{api}/acts/curious_coder~linkedin-jobs-scraper/runs", headers=auth,
+                          json={"urls": [u], "scrapeCompany": False, "limitPerSource": 10},
+                          params={"maxItems": 10}, timeout=60)
+        if r.status_code >= 400:
+            out[u] = {"error": r.text[:300]}
+            continue
+        run = r.json()["data"]
+        for _ in range(60):
+            st = requests.get(f"{api}/actor-runs/{run['id']}", headers=auth, timeout=30).json()["data"]["status"]
+            if st in ("SUCCEEDED", "FAILED", "ABORTED", "TIMED-OUT"):
+                break
+            time.sleep(5)
+        items = requests.get(f"{api}/datasets/{run['defaultDatasetId']}/items", headers=auth,
+                             params={"clean": "true"}, timeout=60).json()
+        out[u] = {"status": st, "n": len(items),
+                  "rows": [f"{it.get('title')} | {it.get('companyName')} | {it.get('location')}" for it in items]}
+    return out
+
+
 def main():
     items = []
     for line in open("bc_candidates.txt", encoding="utf-8"):
@@ -214,7 +247,7 @@ def main():
         items.append((name.strip(), [x.strip() for x in sl.split(",") if x.strip()]))
     with ThreadPoolExecutor(max_workers=16) as ex:
         companies = list(ex.map(probe_company, items))
-    result = {"companies": companies, "linkedin": linkedin_geo(), "jobbank": jobbank()}
+    result = {"companies": companies, "apify_bc": apify_bc()}
     with open("probe_bc_result.json", "w") as f:
         json.dump(result, f, indent=1)
     hits = [c for c in companies if c["found"]]
@@ -222,9 +255,7 @@ def main():
     for c in hits:
         for f in c["found"]:
             print(f"{c['name']:<32} {f['ats']:<15} {f['slug']:<24} total={f['total']:<4} ca={f['canada']:<3} bc={f['bc']}")
-    print(json.dumps(result["linkedin"], indent=1)[:2000])
-    for k, v in result["jobbank"].items():
-        print(k, {x: v.get(x) for x in ("status", "final_url", "len", "articles", "error")})
+    print(json.dumps(result["apify_bc"], indent=1)[:3000])
 
 
 if __name__ == "__main__":
