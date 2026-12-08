@@ -664,11 +664,65 @@ def f_google():
     return out
 
 
+# Dec 8 2026: four more boards that small BC companies use. All free public JSON, no keys.
+# Each posting's link is the employer's own page, which jd_fetch.py already knows how to read
+# (Workable and SmartRecruiters directly, Recruitee and Breezy through their job-posting data).
+
+def f_workable(slug):
+    d = _get(f"https://apply.workable.com/api/v1/widget/accounts/{slug}?details=true").json()
+    out = []
+    for j in d.get("jobs", []):
+        place = ", ".join(x for x in (j.get("city"), j.get("state"), j.get("country")) if x)
+        if j.get("telecommuting"):
+            place = (place + "; Remote").strip("; ")
+        link = j.get("url") or j.get("shortlink") or f"https://apply.workable.com/{slug}/j/{j.get('shortcode')}/"
+        out.append(dict(role=j.get("title", ""), location=place, link=link, jd=_text(j.get("description", ""))))
+    return out
+
+
+def f_recruitee(slug):
+    d = _get(f"https://{slug}.recruitee.com/api/offers/").json()
+    out = []
+    for o in d.get("offers", []):
+        place = o.get("location") or ", ".join(x for x in (o.get("city"), o.get("country")) if x)
+        if o.get("remote"):
+            place = (place + "; Remote").strip("; ")
+        out.append(dict(role=o.get("title", ""), location=place, link=o.get("careers_url", ""),
+                        jd=_text((o.get("description") or "") + "\n" + (o.get("requirements") or ""))))
+    return out
+
+
+def f_breezy(slug):
+    d = _get(f"https://{slug}.breezy.hr/json").json()
+    out = []
+    for j in d if isinstance(d, list) else []:
+        loc = j.get("location") or {}
+        place = loc.get("name") or ", ".join(x for x in (loc.get("city"), (loc.get("country") or {}).get("name")) if x)
+        if loc.get("is_remote"):
+            place = (place + "; Remote").strip("; ")
+        out.append(dict(role=j.get("name", ""), location=place, link=j.get("url", ""), jd=""))
+    return out
+
+
+def f_smartrecruiters(company):
+    d = _get(f"https://api.smartrecruiters.com/v1/companies/{company}/postings?limit=100").json()
+    out = []
+    for j in d.get("content", []):
+        loc = j.get("location") or {}
+        place = ", ".join(x for x in (loc.get("city"), loc.get("region"), loc.get("country")) if x)
+        if loc.get("remote"):
+            place = (place + "; Remote").strip("; ")
+        out.append(dict(role=j.get("name", ""), location=place,
+                        link=f"https://jobs.smartrecruiters.com/{company}/{j.get('id')}", jd=""))
+    return out
+
+
 READERS = {
     "greenhouse": f_greenhouse, "lever": f_lever, "ashby": f_ashby, "workday": f_workday,
     "rmk": f_rmk, "amazon": f_amazon, "microsoft": f_microsoft, "atlassian": f_atlassian,
     "jobvite": f_jobvite, "icims": f_icims, "rippling": f_rippling, "radancy": f_radancy,
     "avature": f_avature, "google": f_google, "bamboohr": f_bamboohr,
+    "workable": f_workable, "recruitee": f_recruitee, "breezy": f_breezy, "smartrecruiters": f_smartrecruiters,
 }
 
 

@@ -36,6 +36,13 @@ for name, total, kept, rel in res:
             print(f"       -> {j['role']} | {j['location']} | {j['link']}")
 print(f"\n{len(check)} feeds checked, {fails} failed")
 
+import re, requests
+for term in W.JOBBANK_TERMS[:3]:
+    r = requests.get(f"https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring={term}&locationstring=British+Columbia&sort=D",
+                     headers={"User-Agent": W.UA}, timeout=30)
+    blocks = re.findall(r'(?s)<article[^>]*id="article-\d+".*?</article>', r.text)
+    locs = [" ".join(re.sub(r"<[^>]+>", " ", m).split())[:60] for m in re.findall(r'(?s)<li class="location">(.*?)</li>', r.text)]
+    print(f"Job Bank '{term}': status={r.status_code} articles={len(blocks)} locations={locs[:25]}")
 jb = W.from_jobbank()
 rel = [j for j in jb if W.is_relevant(j["role"], j["location"])]
 print(f"\nJob Bank BC: {len(jb)} postings read, {len(rel)} pass the filter")
