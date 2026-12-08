@@ -206,6 +206,7 @@
   "bask|frontend engineering intern|us": "2026-11-13T19:59:24.211667+00:00",
   "bask|software engineering intern|us": "2026-11-13T19:59:24.211667+00:00",
   "baxter international|associate data scientist co op|us": "2026-12-04T18:05:36.460886+00:00",
+  "baxter international|intern data science|us": "2026-12-08T23:05:29.840130+00:00",
   "bci|ai and automation engineer co op|ca-bc": "2026-12-05T02:05:28.494116+00:00",
   "bci|software engineer co op|ca-bc": "2026-12-05T02:05:28.494116+00:00",
   "bdo canada|co op or intern full stack developer january 2027|ca-on": "2026-11-20T05:05:29.278267+00:00",
@@ -501,6 +502,7 @@
   "eaton|stagiaire en d veloppement logiciel software development intern|other": "2026-12-02T20:05:31.572644+00:00",
   "ebay|2027 data science analytics internship|us": "2026-11-20T20:05:29.129827+00:00",
   "echo global logistics|software engineer intern|us": "2026-11-11T00:05:28.990429+00:00",
+  "ecobee|software engineer co op|ca-on": "2026-12-08T23:05:29.840130+00:00",
   "electric power engineers|software power systems engineering intern|us": "2026-11-13T23:05:29.244148+00:00",
   "electronic arts|ai engineer intern ai platform|ca-bc": "2026-12-05T02:05:28.494116+00:00",
   "electronic arts|c software engineer intern ufc vancouver summer 2027 8 months|ca-bc": "2026-11-20T19:05:29.766066+00:00",
@@ -593,6 +595,7 @@
   "genentech|software engineer intern robotics lab automation|other": "2026-11-28T03:05:29.235175+00:00",
   "genentech|summer intern ai for drug discovery|us": "2026-12-03T14:05:33.037115+00:00",
   "generac|intern ai engineering|us": "2026-11-26T00:05:32.146250+00:00",
+  "generac|software engineer co op|ca-on": "2026-12-08T23:05:29.840130+00:00",
   "general atomics|intern software computer engineering computer science|us": "2026-11-30T14:05:32.183534+00:00",
   "general atomics|intern software engineer|us": "2026-11-17T14:05:40.562673+00:00",
   "general dynamics information technology|ai and estimation intern interns|us": "2026-11-23T03:05:31.286876+00:00",
@@ -1325,7 +1328,6 @@
   "ryan|summer 2027 intern software engineering|ca-on": "2026-11-19T19:05:30.129404+00:00",
   "ryan|summer 2027 intern software engineering|us": "2026-11-16T01:05:38.739844+00:00",
   "s p global|machine learning engineer summer intern 2027|us": "2026-11-16T19:58:26.160234+00:00",
-  "sagesure|software engineer intern|us": "2026-11-08T22:24:49.337534+00:00",
   "sage|software engineering intern|us": "2026-11-19T00:05:33.611330+00:00",
   "sage|technology and ai strategy intern san jose|us": "2026-12-04T00:05:36.396451+00:00",
   "salesforce|summer 2027 intern ai foundry incubation|us": "2026-11-10T15:05:33.763936+00:00",
@@ -6909,6 +6911,7 @@
   "https://www.linkedin.com/jobs/view/4497393277/": "2026-12-04",
   "https://www.linkedin.com/jobs/view/4497396234/": "2026-12-04",
   "https://www.linkedin.com/jobs/view/4497399076/": "2026-12-04",
+  "https://www.linkedin.com/jobs/view/4497486570/": "2026-12-08",
   "https://www.linkedin.com/jobs/view/4497500021/": "2026-12-04",
   "https://www.linkedin.com/jobs/view/4497568761/": "2026-12-05",
   "https://www.linkedin.com/jobs/view/4497569922/": "2026-12-04",
@@ -7585,6 +7588,7 @@
   "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0253700": "2026-11-18",
   "https://zapply.jobs/l/d/workday-bah-bah-jobs-R0254911": "2026-12-08",
   "https://zapply.jobs/l/d/workday-baxter-baxter-JR-207560": "2026-12-04",
+  "https://zapply.jobs/l/d/workday-baxter-baxter-JR-214618": "2026-12-08",
   "https://zapply.jobs/l/d/workday-biibhr-external-REQ24209": "2026-10-15",
   "https://zapply.jobs/l/d/workday-biibhr-external-REQ24281": "2026-10-07",
   "https://zapply.jobs/l/d/workday-biibhr-external-REQ24310": "2026-10-07",
@@ -7742,6 +7746,7 @@
   "https://zapply.jobs/l/d/workday-gehc-gehc-externalsite-R4046487": "2026-10-07",
   "https://zapply.jobs/l/d/workday-generac-external-JR17511": "2026-11-26",
   "https://zapply.jobs/l/d/workday-generac-external-JR17736": "2026-10-27",
+  "https://zapply.jobs/l/d/workday-generac-external-JR19063": "2026-12-08",
   "https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202618353": "2026-10-07",
   "https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621159": "2026-10-07",
   "https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202621696": "2026-11-07",
@@ -8570,6 +8575,12 @@
    "role": "Associate Data Scientist Co-op",
    "since": "2026-12-04"
   },
+  "https://zapply.jobs/l/d/workday-baxter-baxter-JR-214618": {
+   "company": "Baxter International",
+   "location": "Round Lake, Illinois",
+   "role": "Intern - Data Science",
+   "since": "2026-12-08"
+  },
   "https://zapply.jobs/l/d/workday-bloomberg-bloombergindustrygroup-externa-145846": {
    "company": "Bloomberg Industry Group",
    "location": "Arlington, VA",
@@ -8647,6 +8658,12 @@
    "location": "Waukesha, WI - USA",
    "role": "Intern AI Engineering",
    "since": "2026-11-26"
+  },
+  "https://zapply.jobs/l/d/workday-generac-external-JR19063": {
+   "company": "Generac",
+   "location": "Toronto",
+   "role": "Software Engineer co-op",
+   "since": "2026-12-08"
   },
   "https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604440": {
    "company": "GlobalFoundries",
