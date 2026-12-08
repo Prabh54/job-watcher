@@ -28,6 +28,8 @@
   "aerospace|2027 software engineering grad intern|us": "2026-11-21T17:05:34.687212+00:00",
   "aerospace|2027 software systems engineer and acquisition grad intern|us": "2026-11-22T19:56:01.663762+00:00",
   "aerospace|2027 software tools and assurance grad intern|us": "2026-11-19T20:55:40.148347+00:00",
+  "aerovironment|data analytics and genai intern|us": "2026-12-08T00:05:26.935777+00:00",
+  "aerovironment|data analytics and generative ai intern|us": "2026-12-08T00:05:26.935777+00:00",
   "aerovironment|software engineering intern|us": "2026-12-06T18:05:31.895310+00:00",
   "aerovironment|summer 2027 machine learning intern|us": "2026-12-06T17:05:27.728098+00:00",
   "aether field|ai enablement graduate intern|us": "2026-11-27T15:05:32.072386+00:00",
@@ -45,6 +47,7 @@
   "allied consultants inc|ai ml engineer intern|us": "2026-11-19T19:05:30.129404+00:00",
   "allied consultants|power platform admin developer intern|us": "2026-11-08T18:03:15.816568+00:00",
   "allied hoa partners|data science software engineering intern summer 2027 full time|us": "2026-11-14T22:05:33.641461+00:00",
+  "ally financial|technology intern software engineering|us": "2026-12-08T00:05:26.935777+00:00",
   "alstom|stagiaire d veloppement durable et responsabilit sociale d entreprise hiver 2027|ca-qc": "2026-11-23T22:05:29.275381+00:00",
   "alstom|stagiaire en support au d veloppement des syst mes outils de gestion de projet t 2027|ca-qc": "2026-12-04T14:05:26.492900+00:00",
   "altera|ai software development engineer intern|ca-on": "2026-11-24T16:05:36.139521+00:00",
@@ -178,6 +181,7 @@
   "autodesk|stagiaire en d veloppement ia t 2027 intern ai developer summer 2027|ca-qc": "2026-11-19T00:05:33.611330+00:00",
   "autodesk|stagiaire en d veloppement logiciels t 2027 software developer intern summer 2027|ca-qc": "2026-11-19T00:05:33.611330+00:00",
   "avanade|data engineering intern|ca-on": "2026-12-05T02:05:28.494116+00:00",
+  "av|data analytics and genai intern|us": "2026-12-08T00:05:26.935777+00:00",
   "axiom space|software engineering intern summer 2027|us": "2026-11-15T02:05:37.241876+00:00",
   "ayar labs|intern ai automation hr and global operations|us": "2026-11-12T00:05:31.251848+00:00",
   "bae systems|ai ml engineer intern summer 2027|us": "2026-11-13T17:05:26.677615+00:00",
@@ -424,6 +428,7 @@
   "conifer health solutions|software developer intern summer 2027 onsite in dallas tx|us": "2026-11-18T17:05:28.708559+00:00",
   "constellation energy|it software developer intern|us": "2026-11-18T00:05:27.098235+00:00",
   "contoro robotics|robotics software engineer intern autonomy automation|us": "2026-11-23T23:05:31.206745+00:00",
+  "cooper standard|ai digital tools intern fluids product development|us": "2026-12-08T00:05:26.935777+00:00",
   "copart|data ai intern|us": "2026-12-06T14:05:29.584327+00:00",
   "copart|site reliability engineer intern|us": "2026-11-13T17:05:26.677615+00:00",
   "copart|software engineering intern|us": "2026-12-06T18:05:31.895310+00:00",
@@ -652,6 +657,7 @@
   "headstarter|software engineering intern agents fe|us": "2026-11-18T20:51:35.296677+00:00",
   "heartflow|platform engineering intern summer 2027|us": "2026-11-19T23:05:28.893356+00:00",
   "heartflow|software development intern reporting and visualization summer 2027|us": "2026-12-07T23:05:29.074694+00:00",
+  "heartflow|software development intern reporting and visualization|other": "2026-12-08T00:05:26.935777+00:00",
   "heartland business systems|cloud infrastructure engineering associate summer 2027 internship program|us": "2026-11-17T21:05:35.608498+00:00",
   "helcim inc|software internship may 2027|ca-ab": "2026-12-02T19:05:31.118217+00:00",
   "henkel|ai strategy enablement intern summer 2027|us": "2026-12-04T00:05:36.396451+00:00",
@@ -942,6 +948,7 @@
   "microsoft|software engineer fullstack product web services intern opportunities for university students|us": "2026-12-01T14:05:31.098221+00:00",
   "microsoft|software engineer intern coreai|us": "2026-12-07T14:05:30.639367+00:00",
   "microsoft|software engineer intern opportunities for university students coreai redmond wa|us": "2026-12-07T14:05:30.639367+00:00",
+  "milliman|ai product engineer intern cmh health|us": "2026-12-08T00:05:26.935777+00:00",
   "milliman|ai product engineer intern|us": "2026-11-21T00:05:28.238528+00:00",
   "mill|data infrastructure intern spring 2027|us": "2026-12-03T19:05:28.617074+00:00",
   "mindsmith|software engineering intern|us": "2026-11-18T20:51:35.296677+00:00",
@@ -1120,6 +1127,7 @@
   "pinterest|data science intern|us": "2026-11-27T17:05:30.489487+00:00",
   "pinterest|software engineer intern 2027 usa|us": "2026-11-14T16:05:33.428396+00:00",
   "pinterest|software engineer intern ai enablement usa|us": "2026-12-07T18:05:28.863818+00:00",
+  "pinterest|software engineer intern|us": "2026-12-08T00:05:26.935777+00:00",
   "piper sandler|data engineering intern|us": "2026-11-20T03:05:31.865897+00:00",
   "pivotal aero|software engineering intern|us": "2026-11-10T00:05:33.051849+00:00",
   "pivotal software|internship software engineering summer 2027|us": "2026-11-10T00:05:33.051849+00:00",
@@ -1150,6 +1158,7 @@
   "proofpoint|ai engineer intern|us": "2026-12-07T18:05:28.863818+00:00",
   "proofpoint|ai platform engineer intern enterprise ai enablement|us": "2026-12-07T20:05:30.895021+00:00",
   "proofpoint|ai program intern|us": "2026-12-07T18:05:28.863818+00:00",
+  "proofpoint|software engineer intern|ca-on": "2026-12-08T00:05:26.935777+00:00",
   "proofpoint|software engineer intern|us": "2026-12-01T23:05:42.548099+00:00",
   "proofpoint|software engineering intern agentic security|us": "2026-12-02T00:05:26.928080+00:00",
   "prox shopping|software engineering cloud computing intern unpaid|us": "2026-11-11T22:05:29.394151+00:00",
@@ -1199,6 +1208,7 @@
   "ralliant|software platform engineer intern|us": "2026-12-01T00:05:30.400836+00:00",
   "rambus|forward deployed engineer intern ai enterprise systems|us": "2026-11-10T18:05:32.937204+00:00",
   "raptor maps|software engineer intern|us": "2026-11-18T00:05:27.098235+00:00",
+  "rave aerospace|intern software engineering|us": "2026-12-08T00:05:26.935777+00:00",
   "raytheon|2027 summer intern software engineering onsite|us": "2026-11-17T21:05:35.608498+00:00",
   "raytheon|intern summer 2027 engineering agile software development onsite|us": "2026-12-05T20:50:00.824194+00:00",
   "raytheon|part time co op software engineer remote|us": "2026-12-04T05:05:31.334286+00:00",
@@ -1391,6 +1401,8 @@
   "skydio|mobile software engineer intern summer 2027|us": "2026-12-02T14:05:29.430803+00:00",
   "skydio|software engineer intern summer 2027|us": "2026-11-26T14:05:30.125520+00:00",
   "skyworks solutions inc|software engineer summer fall co op june dec 27|us": "2026-11-24T22:05:30.240326+00:00",
+  "smartsheet|software engineering intern subscriptions team|us": "2026-12-08T00:05:26.935777+00:00",
+  "smartsheet|software engineering intern table team|us": "2026-12-08T00:05:26.935777+00:00",
   "snowflake|software engineer intern ai ml summer 2027|us": "2026-11-19T22:05:28.975919+00:00",
   "snowflake|software engineer intern core infrastructure security summer 2027|us": "2026-11-19T22:05:28.975919+00:00",
   "snowflake|software engineer intern database engineering summer 2027|us": "2026-11-19T22:05:28.975919+00:00",
@@ -1413,6 +1425,7 @@
   "squarepoint capital|software developer intern|ca-qc": "2026-12-05T02:05:28.494116+00:00",
   "sri international|drexel university co op software engineering full stack development|us": "2026-11-17T21:05:35.608498+00:00",
   "sri international|drexel university co op software engineering|us": "2026-11-18T20:51:35.296677+00:00",
+  "ss c technologies|investment banking ai product intern|other": "2026-12-08T00:05:26.935777+00:00",
   "ssi|software developer co op|ca": "2026-12-05T02:05:28.494116+00:00",
   "ssi|software developer co op|ca-bc": "2026-11-25T05:05:30.188555+00:00",
   "stand insurance|applied science software engineer intern|other": "2026-12-01T00:05:30.400836+00:00",
@@ -1424,6 +1437,7 @@
   "staples|full stack software engineer intern|us": "2026-11-26T00:05:32.146250+00:00",
   "staples|software engineer intern enterprise product pricing platforms|us": "2026-12-03T00:05:33.468137+00:00",
   "starfish space|software engineer intern|us": "2026-12-05T03:05:29.593173+00:00",
+  "state of north carolina|application development intern|us": "2026-12-08T00:05:26.935777+00:00",
   "state of wisconsin investment board|data scientist intern|us": "2026-12-02T00:05:26.928080+00:00",
   "state street|agentic ai engineer intern|us": "2026-11-28T01:05:26.044077+00:00",
   "state street|agentic ai engineering intern|us": "2026-11-28T01:05:26.044077+00:00",
@@ -1727,12 +1741,14 @@
   "veeva systems|software engineer intern|us": "2026-11-26T00:05:32.146250+00:00",
   "veltrana group|data analytics and ai intern|us": "2026-11-30T15:05:31.443073+00:00",
   "veolia environnement sa|manufacturing software engineer intern|us": "2026-12-04T22:20:22.616659+00:00",
+  "veolia|manufacturing software engineer intern|us": "2026-12-08T00:05:26.935777+00:00",
   "vercel|software engineering intern summer 27|us": "2026-11-12T16:05:31.798287+00:00",
   "verisk|data science ai intern|us": "2026-11-13T16:05:31.052683+00:00",
   "verkada|backend software engineering intern 2027|us": "2026-11-19T14:05:32.581968+00:00",
   "verkada|frontend software engineering intern 2027|us": "2026-11-19T15:05:28.011225+00:00",
   "verkada|mobile software engineering intern 2027|us": "2026-11-19T14:05:32.581968+00:00",
   "verkada|security software engineering intern 2027|us": "2026-11-19T14:05:32.581968+00:00",
+  "vertex pharmaceuticals|statistical programming intern statistical programming|us": "2026-12-08T00:05:26.935777+00:00",
   "vertex pharmaceuticals|summer 2027 intern statistical programming|us": "2026-12-07T20:05:30.895021+00:00",
   "vertex pharmaceuticals|summer intern 2027 digital pathology and ai validation|us": "2026-11-25T19:05:35.897794+00:00",
   "vertiv|ai intern summer 2027|us": "2026-11-20T14:05:39.252302+00:00",
@@ -1743,6 +1759,7 @@
   "veryable|platform engineer intern|us": "2026-11-16T23:05:28.057112+00:00",
   "veterans united|software engineer intern|us": "2026-11-10T14:05:30.663372+00:00",
   "viasat|business support system bss software developer intern|us": "2026-11-18T00:05:27.098235+00:00",
+  "viasat|cybersecurity software engineer intern|us": "2026-12-08T00:05:26.935777+00:00",
   "viavi solutions|software engineering co op|us": "2026-11-16T00:05:38.448226+00:00",
   "vibrantz technologies inc|applied ai automation intern|us": "2026-11-18T19:05:29.179370+00:00",
   "visa|software engineer intern 2027 foster city ca|us": "2026-11-11T19:49:39.198540+00:00",
@@ -1873,6 +1890,7 @@
   "https://alliedsolutions.wd501.myworkdayjobs.com/allied_external/job/Carmel-IN/Software-Delivery-Management-Intern_R-011086": "2026-10-07",
   "https://allstate.wd5.myworkdayjobs.com/sourcing_event/job/USA---IL-Remote/Arity---Data-Science-Intern--Core-Telematics-_R36285": "2026-10-28",
   "https://allstate.wd5.myworkdayjobs.com/sourcing_event/job/USA---NC-Remote/Arity---Software-Engineer-Intern_R36266": "2026-10-23",
+  "https://ally.wd1.myworkdayjobs.com/Ally/job/Charlotte-NC/Summer-2027-Internship---Technology---Software-Engineering_R2600501": "2026-12-08",
   "https://alston.wd1.myworkdayjobs.com/externalcareer/job/Atlanta/Developer-Intern_JR100986": "2026-10-16",
   "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Quartus-Compiler-Software---Intern_R03108": "2026-10-07",
   "https://altera.wd1.myworkdayjobs.com/altera/job/Toronto-Ontario-Canada/Software-Engineer---Factory-Apps---Intern_R03384": "2026-10-29",
@@ -2132,12 +2150,14 @@
   "https://autodesk.wd1.myworkdayjobs.com/uni/job/Toronto-ON-CAN/Software-Development-Internship--Summer-2027-_26WD101436": "2026-10-07",
   "https://autodesk.wd1.myworkdayjobs.com/uni/job/Toronto-ON-CAN/Software-Development-Internship--Winter-2027-_26WD101435": "2026-10-07",
   "https://autostore.wd3.myworkdayjobs.com/autostore/job/Atlanta-GA-USA/Co-Op---Software-Engineering_JR102692": "2026-10-07",
+  "https://avav.wd1.myworkdayjobs.com/avav/job/Albuquerque-NM/Data-Analytics-and-GenAI-Intern_9515": "2026-12-08",
   "https://avav.wd1.myworkdayjobs.com/avav/job/Germantown-MD/Hypersonic-RF-Software-Engineering-Intern_8993": "2026-11-06",
   "https://avav.wd1.myworkdayjobs.com/avav/job/Lawrence-KS/Software-Engineering-Intern_9360": "2026-12-06",
   "https://avav.wd1.myworkdayjobs.com/avav/job/Leesburg-VA/Titan-SV-Software-Engineer-Intern_8901": "2026-10-07",
   "https://avav.wd1.myworkdayjobs.com/avav/job/Melbourne-FL/Summer-2027-Software-Engineering-Intern_8550": "2026-10-07",
   "https://avav.wd1.myworkdayjobs.com/avav/job/Minneapolis-MN/Summer-2027-Machine-Learning-Intern_8389": "2026-10-28",
   "https://avav.wd1.myworkdayjobs.com/avav/job/San-Diego-CA/Software-Engineering-Intern_8828": "2026-11-06",
+  "https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/Data-Analytics-and-GenAI-Intern_9513": "2026-12-08",
   "https://avav.wd1.myworkdayjobs.com/avav/job/Simi-Valley-CA/Summer-2027-Software-Engineering-Intern_8611": "2026-10-28",
   "https://avav.wd1.myworkdayjobs.com/avav/job/Sunrise-FL/Software-Engineering-Intern_8797": "2026-10-07",
   "https://avisbudget.wd1.myworkdayjobs.com/abg_careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---AI-Enablement-Intern-Summer-2027_R0190563": "2026-11-03",
@@ -2699,6 +2719,7 @@
   "https://compassion.wd5.myworkdayjobs.com/compassioncareers/job/USA---Global-Ministry-Center/XMLNAME-2027-Summer-Internship---Data-and-Software-Engineering_R8840": "2026-11-20",
   "https://conagrabrands.wd1.myworkdayjobs.com/careers_us/job/Omaha-Nebraska/Software-Development-Internship---Summer-2027_Req-039787": "2026-10-07",
   "https://conaservices.jobs2web.com/canada/job/Toronto-Co-op%2C-Data-Engineer-ON-M5A-1L1/1454726800/": "2026-12-01",
+  "https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594": "2026-12-08",
   "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/DevOps-Engineer-Intern_JR111751": "2026-10-14",
   "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Data---AI-Intern_JR111596": "2026-10-07",
   "https://copart.wd12.myworkdayjobs.com/copart/job/Dallas-TX---Headquarters/Site-Reliability-Engineer-Intern_JR110631": "2026-10-07",
@@ -3444,6 +3465,7 @@
   "https://job-boards.greenhouse.io/haigroup/jobs/4409386009": "2026-10-07",
   "https://job-boards.greenhouse.io/hasbro/jobs/4439483009": "2026-10-13",
   "https://job-boards.greenhouse.io/hearst/jobs/4473043009": "2026-11-04",
+  "https://job-boards.greenhouse.io/heartflowinc/jobs/6282222004": "2026-12-08",
   "https://job-boards.greenhouse.io/hexarmor/jobs/8206200003": "2026-11-17",
   "https://job-boards.greenhouse.io/heygen/jobs/4540716007": "2026-10-19",
   "https://job-boards.greenhouse.io/hivefinancialsystems/jobs/5274887007": "2026-10-28",
@@ -3585,6 +3607,8 @@
   "https://job-boards.greenhouse.io/singlestore/jobs/8220941": "2026-10-07",
   "https://job-boards.greenhouse.io/skhynixmemorysolutionsamericainc/jobs/4402959009": "2026-11-05",
   "https://job-boards.greenhouse.io/smartlyio/jobs/6186905004": "2026-10-07",
+  "https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526": "2026-12-08",
+  "https://job-boards.greenhouse.io/smartsheetur/jobs/8457811": "2026-12-08",
   "https://job-boards.greenhouse.io/solutions/jobs/4711210006": "2026-10-28",
   "https://job-boards.greenhouse.io/stackadapt-confidential/jobs/4386549009": "2026-10-07",
   "https://job-boards.greenhouse.io/stackadapt-confidential/jobs/4386552009": "2026-10-07",
@@ -4272,6 +4296,7 @@
   "https://jobs.smartrecruiters.com/Solidigm/744000148610610": "2026-10-07",
   "https://jobs.smartrecruiters.com/SyngentaGroup/744000158494415": "2026-10-29",
   "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229": "2026-12-04",
+  "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165849499": "2026-12-08",
   "https://jobs.smartrecruiters.com/Wabtec/3743990016452226": "2026-10-28",
   "https://jobs.smartrecruiters.com/Wabtec/3743990016452226-wabtec-spring-2027-software-engineering-co-op-10-week-?oga=true": "2026-10-28",
   "https://jobs.smartrecruiters.com/WellmarkInc/744000148915793-software-engineer-internship-user-experience-team-?oga=true": "2026-10-14",
@@ -4584,6 +4609,7 @@
   "https://myhrhome.wd1.myworkdayjobs.com/OneMainCareers/job/Wilmington-DE/Analytics-Intern_R2608-52225": "2026-10-07",
   "https://myview.wd3.myworkdayjobs.com/paradox_careers/job/1-Presidents-Choice-Circle-Brampton-ON/Applied-Machine-Learning---Co-op-Student_R2000697038": "2026-10-19",
   "https://nasdaq.wd1.myworkdayjobs.com/Global_External_Site/job/Denver-18-Street/Data-Engineering-Intern---2027-Summer-Internship_R0027379": "2026-11-28",
+  "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Application-Development-Intern_JR-129759": "2026-12-08",
   "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Data-Analytics-Intern_JR-125220": "2026-10-07",
   "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Data-Engineering-Intern_JR-125224": "2026-10-07",
   "https://nc.wd108.myworkdayjobs.com/NC_Careers/job/Wake-County-NC/Data-Science-Intern_JR-125225": "2026-10-07",
@@ -4862,6 +4888,7 @@
   "https://recruiting2.ultipro.com/AUD1001AUDV/JobBoard/b1e2129f-5d09-48e8-b7ff-4e900458d8a9/OpportunityDetail?opportunityId=542e34a6-1977-4fcb-a173-6f32705efcb8": "2026-11-21",
   "https://recruiting2.ultipro.com/MEL1001MEL/JobBoard/d5ffce96-7247-41c4-831b-454b3454c233/OpportunityDetail?opportunityId=da1623df-5176-4008-9b62-c1c59dda63bf": "2026-11-20",
   "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=4f353716-eb67-4f11-a274-efee2100be07": "2026-11-21",
+  "https://recruiting2.ultipro.com/MIL1017/JobBoard/f54234e9-dfde-b183-fd20-4fbdb19cba7a/OpportunityDetail?opportunityId=dc55a112-5c5a-45ca-aad6-945833ab4143": "2026-12-08",
   "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df": "2026-12-03",
   "https://recruiting2.ultipro.com/SOU1052SPPI/JobBoard/bc99b5f0-ed6b-436e-b545-2196af0704de/OpportunityDetail?opportunityId=51168e8a-cd42-4169-9c50-0019367a9d83": "2026-11-21",
   "https://recruiting2.ultipro.com/WER1000WERE/JobBoard/9cc9fbca-288f-4c69-99d7-b81d31b89844/OpportunityDetail?opportunityId=48ee1836-bd71-4533-a83a-a5170a0e984d": "2026-11-21",
@@ -5229,6 +5256,7 @@
   "https://visa.wd5.myworkdayjobs.com/visa_early_careers/job/US---Bellevue-WA/XMLNAME-2027-Sophomore-Internship-Program---Software-Engineer-Intern--Bellevue_REF089920W-1": "2026-10-29",
   "https://visa.wd5.myworkdayjobs.com/visa_talent_portal/job/US---Foster-City-CA/Software-Engineer--Intern---2027-Foster-City--CA_REF085862W": "2026-11-11",
   "https://volarisgroup.wd3.myworkdayjobs.com/BiblioCommons/job/Canada---Ontario/PEY---Junior-Fullstack-Engineer_R72454": "2026-11-13",
+  "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-2027-Intern--Statistical-Programming_REQ-31411-1": "2026-12-08",
   "https://vrtx.wd501.myworkdayjobs.com/vertex_careers/job/Boston-MA/Summer-Intern-2027--Digital-Pathology-and-AI-Validation_REQ-31421-1": "2026-11-25",
   "https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/Remote-US/Internship--AI---Agentic---Machine-Learning-Development_R-10072": "2026-10-30",
   "https://vsp.wd1.myworkdayjobs.com/vspvisioncareers/job/Remote-US/Internship--Software-Engineer_R-10046": "2026-10-28",
@@ -6848,7 +6876,13 @@
   "https://www.linkedin.com/jobs/view/4498925730/": "2026-12-06",
   "https://www.linkedin.com/jobs/view/4498935586/": "2026-12-06",
   "https://www.linkedin.com/jobs/view/4499439914/": "2026-12-07",
+  "https://www.linkedin.com/jobs/view/4499448965/": "2026-12-08",
   "https://www.linkedin.com/jobs/view/4499457366/": "2026-12-07",
+  "https://www.linkedin.com/jobs/view/4499457732/": "2026-12-08",
+  "https://www.linkedin.com/jobs/view/4499457733/": "2026-12-08",
+  "https://www.linkedin.com/jobs/view/4499457862/": "2026-12-08",
+  "https://www.linkedin.com/jobs/view/4499458723/": "2026-12-08",
+  "https://www.linkedin.com/jobs/view/4499466065/": "2026-12-08",
   "https://www.mastercontrol.com/careers/job-listings/role/?role=4738478005&gh_jid=4738478005": "2026-10-07",
   "https://www.mastercontrol.com/careers/job-listings/role/?role=4738483005&gh_jid=4738483005": "2026-10-07",
   "https://www.metacareers.com/jobs/1633096478817942": "2026-11-27",
@@ -6871,6 +6905,7 @@
   "https://www.pinterestcareers.com/jobs/?gh_jid=8138097": "2026-10-28",
   "https://www.pinterestcareers.com/jobs/?gh_jid=8140140": "2026-11-06",
   "https://www.pinterestcareers.com/jobs/?gh_jid=8140169": "2026-11-27",
+  "https://www.pinterestcareers.com/jobs/?gh_jid=8443043": "2026-12-08",
   "https://www.quantbot.com/careers/4341038009?gh_jid=4341038009": "2026-10-07",
   "https://www.redventures.com/careers/positions/open?gh_jid=8233284": "2026-10-28",
   "https://www.riotgames.com/en/work-with-us/job/8222014?gh_jid=8222014": "2026-10-07",
@@ -7972,6 +8007,7 @@
   "https://zapply.jobs/l/d/workday-sonos-sonos-R2886": "2026-10-29",
   "https://zapply.jobs/l/d/workday-sonos-sonos-R2897": "2026-11-03",
   "https://zapply.jobs/l/d/workday-spgi-spgi-careers-331714": "2026-11-16",
+  "https://zapply.jobs/l/d/workday-ssctech-ssctechnologies-R48292": "2026-12-08",
   "https://zapply.jobs/l/d/workday-statestreet-global-R-801213": "2026-11-18",
   "https://zapply.jobs/l/d/workday-statestreet-global-R-801238": "2026-11-17",
   "https://zapply.jobs/l/d/workday-statestreet-global-R-801273": "2026-11-18",
@@ -8263,12 +8299,6 @@
    "role": "Intern - Software/ Computer Engineering, Computer Science",
    "since": "2026-11-30"
   },
-  "https://zapply.jobs/l/d/eightfold-bostonscientific-563602813862390": {
-   "company": "Boston Scientific",
-   "location": "Marlborough US-MA, United...",
-   "role": "AI Acceleration Intern",
-   "since": "2026-11-16"
-  },
   "https://zapply.jobs/l/d/eightfold-eaton-687240602537": {
    "company": "Eaton",
    "location": "Brossard",
@@ -8286,12 +8316,6 @@
    "location": "Boise, Idaho, United States of...",
    "role": "Intern - Product Development AI",
    "since": "2026-11-30"
-  },
-  "https://zapply.jobs/l/d/eightfold-micron-45530213": {
-   "company": "Micron",
-   "location": "Boise, Idaho, United States of...",
-   "role": "Intern - Data Science, SMAI",
-   "since": "2026-11-16"
   },
   "https://zapply.jobs/l/d/eightfold-micron-45685196": {
    "company": "Micron",
@@ -8377,12 +8401,6 @@
    "role": "Intern - Talent Development AI Strategy",
    "since": "2026-11-25"
   },
-  "https://zapply.jobs/l/d/workday-alliancedata-breadfinancial-us-R1013421": {
-   "company": "Bread Financial",
-   "location": "Columbus, OH",
-   "role": "Intern - Software Engineering",
-   "since": "2026-11-16"
-  },
   "https://zapply.jobs/l/d/workday-altera-altera-R03414": {
    "company": "Altera",
    "location": "Toronto",
@@ -8400,18 +8418,6 @@
    "location": "California - Thousand Oaks",
    "role": "Grad Intern - siRNA Stability and Data Science (Summer 2027)",
    "since": "2026-11-23"
-  },
-  "https://zapply.jobs/l/d/workday-analogdevices-external-R269165": {
-   "company": "Analog Devices",
-   "location": "US, MA, Wilmington",
-   "role": "Software Engineering Intern (Medical Device & Healthcare Integration)",
-   "since": "2026-11-16"
-  },
-  "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00355346": {
-   "company": "ASML",
-   "location": "San Jose, CA, USA",
-   "role": "Internship-Generative AI developer",
-   "since": "2026-11-16"
   },
   "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00357861": {
    "company": "ASML",
@@ -8527,12 +8533,6 @@
    "role": "Intern AI Engineering",
    "since": "2026-11-26"
   },
-  "https://zapply.jobs/l/d/workday-generalmotors-careers-gm-JR-202624328": {
-   "company": "General Motors",
-   "location": "Oshawa",
-   "role": "2027 Winter Co-op Data Engineering Software Developer",
-   "since": "2026-11-16"
-  },
   "https://zapply.jobs/l/d/workday-globalfoundries-external-JR-2604440": {
    "company": "GlobalFoundries",
    "location": "USA - New York - Malta",
@@ -8563,12 +8563,6 @@
    "role": "AI Engineering Technical Intern",
    "since": "2026-11-20"
   },
-  "https://zapply.jobs/l/d/workday-icf-icfexternal-career-site-R2603518": {
-   "company": "ICF",
-   "location": "Reston, VA",
-   "role": "2027 Summer Intern, AI Engineer",
-   "since": "2026-11-16"
-  },
   "https://zapply.jobs/l/d/workday-intel-external-JR0289302": {
    "company": "Intel",
    "location": "US, Arizona, Phoenix",
@@ -8580,12 +8574,6 @@
    "location": "Ann Arbor, MI",
    "role": "Internship: Machine Learning / AI Intern: Physics-Informed Modeling of Wafer Shape and...",
    "since": "2026-12-04"
-  },
-  "https://zapply.jobs/l/d/workday-kla-search-2642826": {
-   "company": "KLA",
-   "location": "Milpitas, CA",
-   "role": "Computer Vision/Machine Learning Intern",
-   "since": "2026-11-16"
   },
   "https://zapply.jobs/l/d/workday-lplfinancial-university-R-052914": {
    "company": "LPL Financial",
@@ -8617,12 +8605,6 @@
    "role": "Intern - Product Development AI",
    "since": "2026-11-30"
   },
-  "https://zapply.jobs/l/d/workday-micron-external-JR117444": {
-   "company": "Micron Technology",
-   "location": "Boise, ID - Main Site",
-   "role": "Intern - Data Science, SMAI",
-   "since": "2026-11-16"
-  },
   "https://zapply.jobs/l/d/workday-micron-external-JR118093": {
    "company": "Micron Technology",
    "location": "Boise, ID - Main Site",
@@ -8634,12 +8616,6 @@
    "location": "NY Niskayuna",
    "role": "Summer 2027 Intern - Enterprise Reporting & Analytics - Data Science",
    "since": "2026-12-06"
-  },
-  "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R68985": {
-   "company": "Motorola Solutions",
-   "location": "Plantation, FL",
-   "role": "2026 Software Engineering Co-Op",
-   "since": "2026-11-16"
   },
   "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70561": {
    "company": "Motorola Solutions",
@@ -8677,22 +8653,10 @@
    "role": "Intern - IT Data Science (Summer 2027)",
    "since": "2026-12-07"
   },
-  "https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15092": {
-   "company": "Proofpoint",
-   "location": "Sunnyvale, CA",
-   "role": "AI Platform Engineer Intern - Enterprise AI Enablement",
-   "since": "2026-12-07"
-  },
   "https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15095": {
    "company": "Proofpoint",
    "location": "Draper, UT",
    "role": "AI Program Intern",
-   "since": "2026-12-07"
-  },
-  "https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15099": {
-   "company": "Proofpoint",
-   "location": "Sunnyvale, CA",
-   "role": "AI Engineer Intern",
    "since": "2026-12-07"
   },
   "https://zapply.jobs/l/d/workday-revvity-external-JR-046080": {
@@ -8743,11 +8707,11 @@
    "role": "Software Engineer Intern",
    "since": "2026-11-17"
   },
-  "https://zapply.jobs/l/d/workday-spgi-spgi-careers-331714": {
-   "company": "S&P Global",
-   "location": "Cambridge, MA",
-   "role": "Machine Learning Engineer - Summer Intern 2027",
-   "since": "2026-11-16"
+  "https://zapply.jobs/l/d/workday-ssctech-ssctechnologies-R48292": {
+   "company": "SS&C Technologies",
+   "location": "Waltham MA",
+   "role": "Investment Banking & AI Product Intern",
+   "since": "2026-12-08"
   },
   "https://zapply.jobs/l/d/workday-statestreet-global-R-801213": {
    "company": "State Street",
@@ -8819,12 +8783,6 @@
    "company": "Vanguard",
    "location": "Malvern, PA",
    "role": "College to Corporate IT Internship - Data Science (PA)",
-   "since": "2026-12-07"
-  },
-  "https://zapply.jobs/l/d/workday-vrtx-vertex-careers-REQ-31411": {
-   "company": "Vertex Pharmaceuticals",
-   "location": "Boston, MA",
-   "role": "Summer 2027 Intern, Statistical Programming",
    "since": "2026-12-07"
   }
  }
