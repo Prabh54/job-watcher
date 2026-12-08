@@ -37,12 +37,24 @@ for name, total, kept, rel in res:
 print(f"\n{len(check)} feeds checked, {fails} failed")
 
 import re, requests
-for term in W.JOBBANK_TERMS[:3]:
-    r = requests.get(f"https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring={term}&locationstring=British+Columbia&sort=D",
-                     headers={"User-Agent": W.UA}, timeout=30)
-    blocks = re.findall(r'(?s)<article[^>]*id="article-\d+".*?</article>', r.text)
-    locs = [" ".join(re.sub(r"<[^>]+>", " ", m).split())[:60] for m in re.findall(r'(?s)<li class="location">(.*?)</li>', r.text)]
-    print(f"Job Bank '{term}': status={r.status_code} articles={len(blocks)} locations={locs[:25]}")
+variants = {
+    "fprov=BC": "searchstring=developer&fprov=BC&sort=D",
+    "locationstring=BC": "searchstring=developer&locationstring=BC&sort=D",
+    "Vancouver, BC": "searchstring=developer&locationstring=Vancouver%2C+BC&sort=D",
+    "Vancouver (BC)": "searchstring=developer&locationstring=Vancouver+%28BC%29&sort=D",
+    "fprov=BC student": "searchstring=student&fprov=BC&sort=D",
+    "fprov=BC fsrc=21": "fprov=BC&fsrc=21&sort=D",
+    "fprov=BC fstd": "searchstring=developer&fprov=BC&fstd=1&sort=D",
+}
+for k, q in variants.items():
+    try:
+        r = requests.get(f"https://www.jobbank.gc.ca/jobsearch/jobsearch?{q}", headers={"User-Agent": W.UA}, timeout=30)
+        locs = [" ".join(re.sub(r"<[^>]+>", " ", m).split()).replace("Location ", "")[:30] for m in re.findall(r'(?s)<li class="location">(.*?)</li>', r.text)]
+        bc = sum(l.endswith("(BC)") for l in locs)
+        titles = [" ".join(re.sub(r"<[^>]+>", " ", t).split())[:40] for t in re.findall(r'(?s)<span class="noctitle">(.*?)</span>', r.text)]
+        print(f"Job Bank [{k}]: status={r.status_code} n={len(locs)} bc={bc} found={re.search(r'([0-9,]+) jobs? found|found ([0-9,]+)', r.text) and re.search(r'([0-9,]+) jobs? found|found ([0-9,]+)', r.text).group(0)} titles={titles[:6]} locs={locs[:6]}")
+    except Exception as e:
+        print(k, "ERR", e)
 jb = W.from_jobbank()
 rel = [j for j in jb if W.is_relevant(j["role"], j["location"])]
 print(f"\nJob Bank BC: {len(jb)} postings read, {len(rel)} pass the filter")
