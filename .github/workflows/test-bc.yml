@@ -1,0 +1,31 @@
+name: test-bc
+# One-off test of the BC expansion; runs only when the bc-expansion branch is pushed. Prints to
+# the log and saves the log to the test-bc-result branch. No pushes to the phone, no data/ writes.
+on:
+  push:
+    branches: [bc-expansion]
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python test_bc.py 2>&1 | tee /tmp/test_bc.log
+      - name: Save log
+        if: always()
+        run: |
+          git config user.name "job-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -q --orphan test-bc-result
+          git rm -rq --cached . && git clean -fdq
+          cp /tmp/test_bc.log test_bc.log
+          git add test_bc.log
+          git commit -qm "test-bc $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -qf origin test-bc-result
