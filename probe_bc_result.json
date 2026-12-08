@@ -1,0 +1,1550 @@
+{
+ "companies": [
+  {
+   "name": "1QBit",
+   "found": [
+    {
+     "ats": "workable",
+     "slug": "1qbit",
+     "board_name": "Workable",
+     "total": 1,
+     "canada": 0,
+     "bc": 0,
+     "sample": [
+      "Regional Marketing Manager, Northern Europe | London, England, United Kingdom"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Aquatic Informatics",
+   "found": []
+  },
+  {
+   "name": "Tantalus Systems",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "tantalussystems",
+     "board_name": "",
+     "total": 12,
+     "canada": 4,
+     "bc": 4,
+     "sample": [
+      "Product Manager, Grid Automation | Burnaby, British Columbia",
+      "Components Engineer | Burnaby, British Columbia",
+      "Analytics Engineer | Burnaby, British Columbia",
+      "Senior Reliability Engineer | Burnaby, British Columbia"
+     ]
+    },
+    {
+     "ats": "lever",
+     "slug": "tantalus-systems",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    },
+    {
+     "ats": "breezy",
+     "slug": "tantalus-systems",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "East Side Games",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "eastsidegames",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    },
+    {
+     "ats": "workable",
+     "slug": "esg",
+     "board_name": "ESG",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Skybox Labs",
+   "found": [
+    {
+     "ats": "lever",
+     "slug": "skyboxlabs",
+     "board_name": "",
+     "total": 8,
+     "canada": 8,
+     "bc": 8,
+     "sample": [
+      "Graphics Engineer | Minecraft | Burnaby, British Columbia",
+      "Intermediate Software Engineer (Networking/Core Systems) | Minecraft | Burnaby, British Columbia",
+      "Senior Gameplay Software Engineer (UE5) | Burnaby, British Columbia",
+      "Senior Rendering Engineer (UE5) | Burnaby, British Columbia",
+      "Senior Software Engineer (Networking/Core Systems) | Minecraft | Burnaby, British Columbia"
+     ]
+    },
+    {
+     "ats": "bamboohr",
+     "slug": "skyboxlabs",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    },
+    {
+     "ats": "workable",
+     "slug": "skybox-labs",
+     "board_name": "Skybox Labs",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "IUGO Mobile",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "iugo",
+     "board_name": "",
+     "total": 1,
+     "canada": 1,
+     "bc": 1,
+     "sample": [
+      "General Application | Burnaby, British Columbia"
+     ]
+    },
+    {
+     "ats": "workable",
+     "slug": "iugo",
+     "board_name": "Iugo Pty Ltd",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Piranha Games",
+   "found": []
+  },
+  {
+   "name": "WildBrain",
+   "found": [
+    {
+     "ats": "smartrecruiters",
+     "slug": "wildbrain",
+     "board_name": "",
+     "total": 12,
+     "canada": 2,
+     "bc": 0,
+     "sample": [
+      "Manager, Corporate Accounting | Toronto, ON, ca",
+      "Franchise Operations Coordinator | Toronto, ON, ca"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Pixomondo",
+   "found": [
+    {
+     "ats": "workable",
+     "slug": "pixomondo",
+     "board_name": "Pixomondo",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "FuseFX",
+   "found": [
+    {
+     "ats": "smartrecruiters",
+     "slug": "fusefx",
+     "board_name": "",
+     "total": 74,
+     "canada": 26,
+     "bc": 5,
+     "sample": [
+      "Senior Lighting Artist | Toronto, ON, ca",
+      "Lead Tracking & Matchmove | Toronto, ON, ca",
+      "Senior Matte Painter | Toronto, ON, ca",
+      "HR Coordinator | Toronto, ON, ca",
+      "VFX Supervisor | Toronto, ON, ca"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Zoic Studios",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "zoic",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    },
+    {
+     "ats": "bamboohr",
+     "slug": "zoicstudios",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Ghost VFX",
+   "found": [
+    {
+     "ats": "smartrecruiters",
+     "slug": "ghostvfx",
+     "board_name": "",
+     "total": 2,
+     "canada": 0,
+     "bc": 0,
+     "sample": [
+      "Modeling Supervisor | Pune, MH, in",
+      "Pipeline TD | Pune, MH, in"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Animal Logic",
+   "found": []
+  },
+  {
+   "name": "Industrial Light & Magic",
+   "found": [
+    {
+     "ats": "workable",
+     "slug": "ilm",
+     "board_name": "ILM",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Brex",
+   "found": [
+    {
+     "ats": "greenhouse",
+     "slug": "brex",
+     "board_name": "Brex",
+     "total": 261,
+     "canada": 35,
+     "bc": 35,
+     "sample": [
+      "Brex Rotational Program | Vancouver, British Columbia, Canada",
+      "Commercial Account Executive | Vancouver, British Columbia, Canada",
+      "Credit Policy & Governance Associate  | Vancouver, British Columbia, Canada",
+      "Director, Performance Marketing | Vancouver, British Columbia, Canada",
+      "Engineering Manager, FinCrime Risk | Vancouver, British Columbia, Canada"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Grammarly",
+   "found": [
+    {
+     "ats": "workable",
+     "slug": "grammarly",
+     "board_name": "Grammarly",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Plurilock",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "plurilock",
+     "board_name": "",
+     "total": 13,
+     "canada": 0,
+     "bc": 0,
+     "sample": [
+      "Endpoint Security Engineer (Mid-Level) \u2013 Carbon Black & Symantec | ",
+      "Senior Endpoint Security Engineer \u2013 Carbon Black & Symantec | ",
+      "Presales Engineer / Solutions Architect \u2013 Cybersecurity & Risk Management | "
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ideon Technologies",
+   "found": []
+  },
+  {
+   "name": "Response Biomedical",
+   "found": []
+  },
+  {
+   "name": "Vivid Machines",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "vividmachines",
+     "board_name": "",
+     "total": 5,
+     "canada": 3,
+     "bc": 1,
+     "sample": [
+      "QA Engineer | Toronto, Ontario",
+      "Sr Full Stack Engineer | Toronto, Ontario",
+      "AgTech Field Technician - Tree Fruit & Berry Research (Okanagan, BC) | Kelowna, British Columbia"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Gamesight",
+   "found": []
+  },
+  {
+   "name": "PayByPhone",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "paybyphone",
+     "board_name": "",
+     "total": 8,
+     "canada": 4,
+     "bc": 4,
+     "sample": [
+      "Site Reliability Engineer | Vancouver, British Columbia",
+      "Manager, Software Development (Vehicle Services) | Vancouver, British Columbia",
+      "Global Product Marketing Manager | Vancouver, British Columbia",
+      "Revenue and Billing Analyst | Vancouver, British Columbia"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Unity",
+   "found": []
+  },
+  {
+   "name": "Dapper Labs",
+   "found": []
+  },
+  {
+   "name": "Routific",
+   "found": []
+  },
+  {
+   "name": "Picovoice",
+   "found": []
+  },
+  {
+   "name": "D-Wave",
+   "found": []
+  },
+  {
+   "name": "Photonic",
+   "found": []
+  },
+  {
+   "name": "Kardium",
+   "found": []
+  },
+  {
+   "name": "STEMCELL Technologies",
+   "found": []
+  },
+  {
+   "name": "Zymeworks",
+   "found": []
+  },
+  {
+   "name": "Bentley Systems",
+   "found": []
+  },
+  {
+   "name": "Avigilon",
+   "found": []
+  },
+  {
+   "name": "Nintendo of Canada",
+   "found": [
+    {
+     "ats": "greenhouse",
+     "slug": "nintendo",
+     "board_name": "Nintendo ",
+     "total": 62,
+     "canada": 1,
+     "bc": 1,
+     "sample": [
+      "Advertising Coordinator [Limited Term] | Vancouver, BC"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Ubisoft",
+   "found": []
+  },
+  {
+   "name": "Netflix Animation",
+   "found": []
+  },
+  {
+   "name": "Klei Entertainment",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "klei",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Kixeye",
+   "found": []
+  },
+  {
+   "name": "Hootsuite",
+   "found": [
+    {
+     "ats": "greenhouse",
+     "slug": "hootsuite",
+     "board_name": "Hootsuite",
+     "total": 19,
+     "canada": 3,
+     "bc": 2,
+     "sample": [
+      "Enterprise Sales Development Representative | Vancouver, British Columbia, Canada",
+      "Lead, Software Development, DevOps | British Columbia, Ontario, Alberta, Nova Scotia, New Brunswick",
+      "Senior Recruiter | London, England, United Kingdom, Ontario, Canada, Toronto, Ontario, Canada"
+     ]
+    },
+    {
+     "ats": "smartrecruiters",
+     "slug": "hootsuite",
+     "board_name": "",
+     "total": 8,
+     "canada": 4,
+     "bc": 4,
+     "sample": [
+      "Software Developer | Vancouver, BC, ca",
+      "Recruiter | Vancouver, BC, ca",
+      "Sales Recruiter | Vancouver, BC, ca",
+      "Customer Success Associate | Vancouver, BC, ca"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Sophos",
+   "found": [
+    {
+     "ats": "lever",
+     "slug": "sophos",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    },
+    {
+     "ats": "ashby",
+     "slug": "sophos",
+     "board_name": "",
+     "total": 94,
+     "canada": 20,
+     "bc": 5,
+     "sample": [
+      "Senior Product Manager, AI-Native Products | Canada",
+      "Commercial Account Manager | Vancouver, British Columbia",
+      "Threat Analyst 2 | Canada",
+      "Senior Threat Analyst | Canada",
+      "Security Engineer (Threat Response), Sophos Security Team (IDR) | Canada"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Fortinet",
+   "found": []
+  },
+  {
+   "name": "Teradici",
+   "found": []
+  },
+  {
+   "name": "Absolute Software",
+   "found": []
+  },
+  {
+   "name": "Copperleaf",
+   "found": []
+  },
+  {
+   "name": "Elastic Path",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "elasticpath",
+     "board_name": "",
+     "total": 3,
+     "canada": 0,
+     "bc": 0,
+     "sample": [
+      "Financial Accountant | ",
+      "Marketing Manager | ",
+      "Marketing Manager | "
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Galvanize",
+   "found": []
+  },
+  {
+   "name": "Diligent",
+   "found": [
+    {
+     "ats": "greenhouse",
+     "slug": "diligentcorporation",
+     "board_name": "Diligent Corporation",
+     "total": 12,
+     "canada": 4,
+     "bc": 4,
+     "sample": [
+      "Customer Success Manager I \u2014 3rdRisk (a Diligent brand) | Vancouver, British Columbia, Canada",
+      "Office Manager | Vancouver, British Columbia, Canada",
+      "Senior Staff Software Engineer | Vancouver, British Columbia, Canada",
+      "Software Engineer II | Vancouver, British Columbia, Canada"
+     ]
+    },
+    {
+     "ats": "greenhouse",
+     "slug": "diligent",
+     "board_name": "Diligent Services ",
+     "total": 6,
+     "canada": 0,
+     "bc": 0,
+     "sample": [
+      "CDL Roll Off Driver (Class B) | Boca Raton, FL",
+      "Crane Operator \u2013 Class B CDL | Boca Raton, FL",
+      "Plumbing Foreman | Lakeland, FL"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Allocadia",
+   "found": []
+  },
+  {
+   "name": "Clio",
+   "found": []
+  },
+  {
+   "name": "Visier",
+   "found": [
+    {
+     "ats": "ashby",
+     "slug": "visier",
+     "board_name": "",
+     "total": 1,
+     "canada": 1,
+     "bc": 1,
+     "sample": [
+      "Payroll Specialist | CAN - Vancouver"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Coast Capital",
+   "found": []
+  },
+  {
+   "name": "Vancity",
+   "found": []
+  },
+  {
+   "name": "BC Public Service",
+   "found": []
+  },
+  {
+   "name": "TELUS Health",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "telushealth",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Pulse Energy",
+   "found": [
+    {
+     "ats": "greenhouse",
+     "slug": "pulse",
+     "board_name": "Pulse Healthcare",
+     "total": 2787,
+     "canada": 54,
+     "bc": 52,
+     "sample": [
+      "Adult Acute Speech and Language Therapist | Surrey",
+      "Adult Neuro Rehab Speech and Language Therapist | Surrey",
+      "Band 5 & 6 Midwife - Guildford | Surrey",
+      "Band 5 - Accident & Emergency (A&E) Nurse - Croydon | Croydon, Surrey",
+      "Band 5 - Accident & Emergency (A&E) Nurse - Surrey | Surrey"
+     ]
+    },
+    {
+     "ats": "ashby",
+     "slug": "pulse",
+     "board_name": "",
+     "total": 11,
+     "canada": 0,
+     "bc": 0,
+     "sample": [
+      "Account Executive | San Francisco",
+      "Software Engineer | San Francisco",
+      "DevOps Engineer | San Francisco"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nimbus",
+   "found": [
+    {
+     "ats": "greenhouse",
+     "slug": "nimbus",
+     "board_name": "Nimbus",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    },
+    {
+     "ats": "lever",
+     "slug": "nimbus",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Teck",
+   "found": []
+  },
+  {
+   "name": "Methanex",
+   "found": []
+  },
+  {
+   "name": "Westport",
+   "found": []
+  },
+  {
+   "name": "Ballard",
+   "found": []
+  },
+  {
+   "name": "Svante",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "svante",
+     "board_name": "",
+     "total": 12,
+     "canada": 12,
+     "bc": 12,
+     "sample": [
+      "Future Opportunities | Burnaby, British Columbia",
+      "Machine Structure Design Engineer | Burnaby, British Columbia",
+      "Senior Project Manager | Burnaby, British Columbia",
+      "Mechanical Systems Manager | Burnaby, British Columbia",
+      "Manager, Finance | Burnaby, British Columbia"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nano One",
+   "found": []
+  },
+  {
+   "name": "Ionomr",
+   "found": []
+  },
+  {
+   "name": "Carbon Engineering",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "carbonengineering",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Terramera",
+   "found": []
+  },
+  {
+   "name": "Semios",
+   "found": []
+  },
+  {
+   "name": "Plantiga",
+   "found": []
+  },
+  {
+   "name": "Kinsol",
+   "found": []
+  },
+  {
+   "name": "Redbrick",
+   "found": []
+  },
+  {
+   "name": "Certn",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "certn",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Checkfront",
+   "found": []
+  },
+  {
+   "name": "Echosec",
+   "found": []
+  },
+  {
+   "name": "Flytographer",
+   "found": []
+  },
+  {
+   "name": "StarFish Medical",
+   "found": []
+  },
+  {
+   "name": "Vecima",
+   "found": []
+  },
+  {
+   "name": "ACD Systems",
+   "found": []
+  },
+  {
+   "name": "Pani",
+   "found": []
+  },
+  {
+   "name": "Change Heroes",
+   "found": []
+  },
+  {
+   "name": "Limbic",
+   "found": [
+    {
+     "ats": "ashby",
+     "slug": "limbic",
+     "board_name": "",
+     "total": 7,
+     "canada": 2,
+     "bc": 0,
+     "sample": [
+      "Senior Full-stack Engineer | Canada",
+      "Senior AI/ML Engineer | Canada"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "FreshWorks Studio",
+   "found": []
+  },
+  {
+   "name": "QHR Technologies",
+   "found": []
+  },
+  {
+   "name": "Hyper Hippo",
+   "found": []
+  },
+  {
+   "name": "Two Hat",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "twohat",
+     "board_name": "",
+     "total": 1,
+     "canada": 1,
+     "bc": 1,
+     "sample": [
+      "General Application | Kelowna, British Columbia"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "GoBolt",
+   "found": []
+  },
+  {
+   "name": "Club16",
+   "found": []
+  },
+  {
+   "name": "Vendasta",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "vendasta",
+     "board_name": "",
+     "total": 10,
+     "canada": 0,
+     "bc": 0,
+     "sample": [
+      "AI Activation Strategist (Client Management / Non-Engineering) | Saskatoon, Saskatchewan",
+      "International Customer Support Specialist | Chennai, Tamil Nadu",
+      "Web support specialist | Chennai, Tamil Nadu"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Indochino",
+   "found": []
+  },
+  {
+   "name": "Article",
+   "found": []
+  },
+  {
+   "name": "Aritzia",
+   "found": []
+  },
+  {
+   "name": "Best Buy Canada",
+   "found": []
+  },
+  {
+   "name": "London Drugs",
+   "found": []
+  },
+  {
+   "name": "Arc'teryx",
+   "found": []
+  },
+  {
+   "name": "lululemon",
+   "found": []
+  },
+  {
+   "name": "Cymax",
+   "found": []
+  },
+  {
+   "name": "Fresh Prep",
+   "found": []
+  },
+  {
+   "name": "Spud",
+   "found": []
+  },
+  {
+   "name": "Bench",
+   "found": []
+  },
+  {
+   "name": "Mogo",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "mogo",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Fispan",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "fispan",
+     "board_name": "",
+     "total": 10,
+     "canada": 8,
+     "bc": 8,
+     "sample": [
+      "Intermediate Technical Support Representative | Vancouver, British Columbia",
+      "Project Manager | Vancouver, British Columbia",
+      "Product Enablement Specialist Co-op | Vancouver, British Columbia",
+      "Software Engineer - II | Vancouver, British Columbia",
+      "Senior Business Analyst | Vancouver, British Columbia"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Payfirma",
+   "found": []
+  },
+  {
+   "name": "Trulioo",
+   "found": [
+    {
+     "ats": "ashby",
+     "slug": "trulioo",
+     "board_name": "",
+     "total": 19,
+     "canada": 15,
+     "bc": 14,
+     "sample": [
+      "North America Regulatory Consultant | San Diego, CA; United States; Vancouver, BC; Toronto, ON",
+      "Senior Business Development Manager | Vancouver, BC; New York, NY; San Diego, CA; Toronto, ON; San Francisco, CA",
+      "Chief of Staff | Vancouver, BC; San Diego, CA; San Francisco, CA",
+      "Intermediate Software Engineer (Agentic AI Verification) | San Diego, CA; Vancouver, BC",
+      "IT Lead | Vancouver, BC"
+     ]
+    },
+    {
+     "ats": "bamboohr",
+     "slug": "trulioo",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Dooly",
+   "found": []
+  },
+  {
+   "name": "Wishpond",
+   "found": [
+    {
+     "ats": "lever",
+     "slug": "wishpond",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    },
+    {
+     "ats": "bamboohr",
+     "slug": "wishpond",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Lumen5",
+   "found": []
+  },
+  {
+   "name": "Hey Orca",
+   "found": []
+  },
+  {
+   "name": "Glacier Digital",
+   "found": [
+    {
+     "ats": "ashby",
+     "slug": "glacier",
+     "board_name": "",
+     "total": 2,
+     "canada": 0,
+     "bc": 0,
+     "sample": [
+      "Director of Computer Vision | San Francisco Office",
+      "Senior Business Development Manager - robotics startup | Remote MT or CT times"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "SkyHive",
+   "found": []
+  },
+  {
+   "name": "ThoughtExchange",
+   "found": [
+    {
+     "ats": "greenhouse",
+     "slug": "thoughtexchange",
+     "board_name": "ThoughtExchange",
+     "total": 1,
+     "canada": 1,
+     "bc": 0,
+     "sample": [
+      "Account Executive | Canada"
+     ]
+    },
+    {
+     "ats": "bamboohr",
+     "slug": "thoughtexchange",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Bunzl",
+   "found": []
+  },
+  {
+   "name": "Recon",
+   "found": []
+  },
+  {
+   "name": "Clarius",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "clarius",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Kardium",
+   "found": []
+  },
+  {
+   "name": "Aspect",
+   "found": [
+    {
+     "ats": "greenhouse",
+     "slug": "aspectbiosystems",
+     "board_name": "Aspect Biosystems",
+     "total": 8,
+     "canada": 6,
+     "bc": 6,
+     "sample": [
+      "Associate, Process Development (Cells)  (12 month Contract) | Vancouver, BC (on-site)",
+      "Associate Process Engineer (12 month contract) | Vancouver, BC (on-site)",
+      "Director, Clinical Operations | Vancouver, BC or Fremont, California",
+      "General Application | Vancouver, BC (on-site)",
+      "Quality Assurance Specialist | Vancouver, BC (on-site)"
+     ]
+    },
+    {
+     "ats": "bamboohr",
+     "slug": "aspectbiosystems",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "AbCellera",
+   "found": [
+    {
+     "ats": "greenhouse",
+     "slug": "abcellera",
+     "board_name": "AbCellera",
+     "total": 35,
+     "canada": 29,
+     "bc": 24,
+     "sample": [
+      "Analyste de syst\u00e8mes cliniques | Montreal",
+      "Associate Director, Regulatory Affairs | Vancouver",
+      "Clinical Quality Specialist | Vancouver",
+      "Clinical Systems Analyst | Montreal",
+      "Director, CMC Quality | Vancouver"
+     ]
+    },
+    {
+     "ats": "bamboohr",
+     "slug": "abcellera",
+     "board_name": "",
+     "total": 1,
+     "canada": 1,
+     "bc": 1,
+     "sample": [
+      "Test | Vancouver, British Columbia"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Xenon",
+   "found": [
+    {
+     "ats": "ashby",
+     "slug": "xenon",
+     "board_name": "",
+     "total": 37,
+     "canada": 4,
+     "bc": 4,
+     "sample": [
+      "Executive Director, Total Rewards | Vancouver",
+      "Senior Manager/Associate Director, Quality Control | Vancouver",
+      "Manager/Senior Manager, GMP and GLP Outsourcing (Contract) | Vancouver",
+      "Senior Manager/Associate Director, Quality Assurance, GMP | Vancouver"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Precision NanoSystems",
+   "found": []
+  },
+  {
+   "name": "Sanctuary AI",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "sanctuaryai",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Variational AI",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "variationalai",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Apera AI",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "aperaai",
+     "board_name": "",
+     "total": 2,
+     "canada": 2,
+     "bc": 2,
+     "sample": [
+      "Intermediate Mechatronics Engineer \u2013 Robotics & Grasping | Vancouver, British Columbia",
+      "Software Development Engineer \u2013 Platform | Vancouver, British Columbia"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Novarc",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "novarctech",
+     "board_name": "",
+     "total": 2,
+     "canada": 1,
+     "bc": 0,
+     "sample": [
+      "Financial Analyst | Ottawa, Ontario"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Nexii",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "nexii",
+     "board_name": "",
+     "total": 4,
+     "canada": 4,
+     "bc": 4,
+     "sample": [
+      "Structural Engineer | Squamish, British Columbia",
+      "Product Designer, Revit | Squamish, British Columbia",
+      "Engineering Manager | Squamish, British Columbia",
+      "Purchasing Manager | Squamish, British Columbia"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "LlamaZOO",
+   "found": []
+  },
+  {
+   "name": "Archiact",
+   "found": []
+  },
+  {
+   "name": "Phoenix Labs",
+   "found": []
+  },
+  {
+   "name": "Hothead",
+   "found": []
+  },
+  {
+   "name": "Next Level Games",
+   "found": []
+  },
+  {
+   "name": "Blackbird",
+   "found": [
+    {
+     "ats": "lever",
+     "slug": "blackbirdinteractive",
+     "board_name": "",
+     "total": 2,
+     "canada": 2,
+     "bc": 2,
+     "sample": [
+      "General Application | Vancouver, BC, Canada",
+      "Studio Head of Production | Vancouver, BC, Canada"
+     ]
+    },
+    {
+     "ats": "bamboohr",
+     "slug": "blackbirdinteractive",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Relic",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "relicentertainment",
+     "board_name": "",
+     "total": 2,
+     "canada": 2,
+     "bc": 2,
+     "sample": [
+      "General Application - Love Our Games? Apply Here! | Vancouver, British Columbia",
+      "Helpdesk Support Specialist (fixed term \u2013 12 months) | Vancouver, British Columbia"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "The Coalition",
+   "found": []
+  },
+  {
+   "name": "Sumo Digital",
+   "found": []
+  },
+  {
+   "name": "Digital Extremes",
+   "found": [
+    {
+     "ats": "greenhouse",
+     "slug": "digitalextremes",
+     "board_name": "Digital Extremes",
+     "total": 5,
+     "canada": 5,
+     "bc": 0,
+     "sample": [
+      "Associate Influencer Marketing Manager | London, Ontario or Remote",
+      "Concept Artist | London, Ontario",
+      "Linux Systems Administrator / Engineer  | London, Ontario",
+      "Product Marketing Manager (Strategist) | London, Ontario or Remote",
+      "Senior Data Ops and Services Programmer | London, Ontario or Remote"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Kabam",
+   "found": [
+    {
+     "ats": "lever",
+     "slug": "kabam",
+     "board_name": "",
+     "total": 25,
+     "canada": 22,
+     "bc": 14,
+     "sample": [
+      "Artiste Technique Senior (Contractuel) | Montreal",
+      "Community & Growth Marketing Co-Op | Vancouver",
+      "Game Director | Vancouver",
+      "Game Programmer (1 Year Contract) | Montreal",
+      "General Application | Vancouver"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "EA",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "ea",
+     "board_name": "",
+     "total": 3,
+     "canada": 0,
+     "bc": 0,
+     "sample": [
+      "STRTP Direct Care Staff / Facility Manager / Mental Health Rehabilitation Specialist | Chico, California",
+      "Direct Care Staff/Facility Manager | Richvale, California",
+      "Make a Difference at EA as a Bookkeeper! | Chico, California"
+     ]
+    },
+    {
+     "ats": "breezy",
+     "slug": "ea",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "DNEG",
+   "found": []
+  },
+  {
+   "name": "Framestore",
+   "found": [
+    {
+     "ats": "ashby",
+     "slug": "framestore",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    },
+    {
+     "ats": "recruitee",
+     "slug": "framestore",
+     "board_name": "",
+     "total": 24,
+     "canada": 4,
+     "bc": 0,
+     "sample": [
+      "Production Department Manager | Montreal, Quebec, Canada",
+      "Technicien.ne en ressources humaines | HR Technician | Montreal, Quebec, Canada",
+      "Systems Support Administrator | Montreal, Quebec, Canada",
+      "Expression of Interest 2026 - Melbourne | Melbourne, Victoria, Australia"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Image Engine",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "imageengine",
+     "board_name": "",
+     "total": 15,
+     "canada": 15,
+     "bc": 15,
+     "sample": [
+      "General Application - Animation/Crowds | Vancouver, British Columbia",
+      "General Application - FX TD | Vancouver, British Columbia",
+      "General Application - BG Prep/Compositing/MotionGraphic | Vancouver, British Columbia",
+      "General Application - Creature FX/Rigging | Vancouver, British Columbia",
+      "General Application - Matte Painting/Environment TD/Generalist | Vancouver, British Columbia"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Scanline",
+   "found": []
+  },
+  {
+   "name": "Digital Domain",
+   "found": []
+  },
+  {
+   "name": "Rainmaker",
+   "found": [
+    {
+     "ats": "ashby",
+     "slug": "rainmaker",
+     "board_name": "",
+     "total": 25,
+     "canada": 0,
+     "bc": 0,
+     "sample": [
+      "Manager, GNC and Test Engineering | Salt Lake City, UT",
+      "Software Engineer, Product | El Segundo, CA",
+      "Director of Business Development - California | El Segundo, CA"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Mainframe",
+   "found": []
+  },
+  {
+   "name": "Atomic Cartoons",
+   "found": [
+    {
+     "ats": "greenhouse",
+     "slug": "atomiccartoons",
+     "board_name": "Atomic Cartoons",
+     "total": 6,
+     "canada": 5,
+     "bc": 5,
+     "sample": [
+      "Assistant Editor, CG | Vancouver",
+      "CG Lighting/Compositing Artist, Unreal | Vancouver",
+      "CG Storyboard Artist  | Vancouver",
+      "Editor, CG | Vancouver",
+      "Expression Of Interest - Vancouver | Vancouver"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Thunderbird",
+   "found": [
+    {
+     "ats": "bamboohr",
+     "slug": "thunderbirdentertainment",
+     "board_name": "",
+     "total": 0,
+     "canada": 0,
+     "bc": 0,
+     "sample": []
+    }
+   ]
+  },
+  {
+   "name": "Bardel",
+   "found": []
+  }
+ ],
+ "apify_bc": {
+  "https://www.linkedin.com/jobs/search/?keywords=co-op&location=British%20Columbia%2C%20Canada&geoId=102044150&f_TPR=r604800&sortBy=DD": {
+   "status": "SUCCEEDED",
+   "n": 9,
+   "rows": [
+    "January 2027 Geology Co-op | Glencore Canada | Sparwood, British Columbia, Canada",
+    "Asset Integrity Co-op | Teck Resources Limited | Greater Vancouver, British Columbia, Canada",
+    "January 2027 Geology Co-op | Glencore | Sparwood, British Columbia, Canada",
+    "Field Coordinator Co-op | FlatironDragados | Campbell River, British Columbia, Canada",
+    "Field Coordinator Co-op | FlatironDragados | Surrey, British Columbia, Canada",
+    "Technician, Co-Op | Sunbelt Rentals, Inc. | Coquitlam, British Columbia, Canada",
+    "Test Automation Engineer, Co-Op | Motorola Solutions | Greater Vancouver Metropolitan Area",
+    "Electrical Engineering Co-op Student | KONGSBERG | Port Coquitlam, British Columbia, Canada",
+    "Robotics Software Co-op Student (Winter 2027) | 4AG Robotics | Salmon Arm, British Columbia, Canada"
+   ]
+  },
+  "https://www.linkedin.com/jobs/search/?keywords=co-op&location=British%20Columbia%2C%20Canada&f_TPR=r604800&sortBy=DD": {
+   "status": "SUCCEEDED",
+   "n": 9,
+   "rows": [
+    "Field Coordinator Co-op | FlatironDragados | Campbell River, British Columbia, Canada",
+    "Asset Integrity Co-op | Teck Resources Limited | Greater Vancouver, British Columbia, Canada",
+    "Technician, Co-Op | Sunbelt Rentals, Inc. | Coquitlam, British Columbia, Canada",
+    "January 2027 Geology Co-op | Glencore | Sparwood, British Columbia, Canada",
+    "January 2027 Geology Co-op | Glencore Canada | Sparwood, British Columbia, Canada",
+    "Electrical Engineering Co-op Student | KONGSBERG | Port Coquitlam, British Columbia, Canada",
+    "Robotics Software Co-op Student (Winter 2027) | 4AG Robotics | Salmon Arm, British Columbia, Canada",
+    "Portfolio Accounting, Winter 2027 - Vancouver (Co-op/Internship) - 4 Months | QuadReal Property Group | Vancouver, British Columbia, Canada",
+    "Field Coordinator Co-op | FlatironDragados | Surrey, British Columbia, Canada"
+   ]
+  }
+ }
+}
