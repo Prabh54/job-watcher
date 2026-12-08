@@ -901,6 +901,7 @@
   "magna|ai vision machine learning co op|ca-on": "2026-12-04T14:05:26.492900+00:00",
   "magna|intern engineering software|us": "2026-12-07T15:05:28.189737+00:00",
   "magna|junior full stack developer co op|ca-on": "2026-12-05T02:05:28.494116+00:00",
+  "magna|junior full stack developer coop|ca-on": "2026-12-08T15:05:32.643984+00:00",
   "magnet forensics|software developer co op winter 2027|ca-on": "2026-11-22T15:05:34.410151+00:00",
   "mantech|c developer intern|us": "2026-11-26T00:05:32.146250+00:00",
   "manulife financial|software engineering co op intern|us": "2026-11-14T00:05:29.675992+00:00",
@@ -1041,7 +1042,6 @@
   "northrop grumman|artificial intelligence machine learning engineer intern|us": "2026-11-28T02:05:29.735813+00:00",
   "northrop grumman|software engineer intern|us": "2026-12-03T00:05:33.468137+00:00",
   "notion|software engineer intern mobile winter 2027|us": "2026-11-28T15:05:31.591560+00:00",
-  "notion|software engineer intern summer 2027|us": "2026-11-08T15:05:27.402504+00:00",
   "nov|forward deployed engineer intern|us": "2026-11-21T00:05:28.238528+00:00",
   "nrel|graduate year round intern geospatial data science modeling and analysis|us": "2026-11-12T21:05:31.824668+00:00",
   "nrel|spring semester undergraduate intern vehicle infrastructure analysis|us": "2026-11-30T18:05:30.066969+00:00",
@@ -1825,7 +1825,6 @@
   "zeek|web design intern|us": "2026-12-01T00:05:30.400836+00:00",
   "zillow|data science intern|us": "2026-11-28T02:05:29.735813+00:00",
   "zillow|software development engineer intern|us": "2026-11-28T02:05:29.735813+00:00",
-  "zipline|aircraft software integration intern summer 2027|us": "2026-11-08T15:05:27.402504+00:00",
   "zipline|software engineer intern spring 2027|us": "2026-11-15T16:05:34.315921+00:00",
   "zipline|software systems validation intern summer 2027|us": "2026-11-22T15:05:34.410151+00:00",
   "ziprecruiter|software engineer intern|us": "2026-11-09T19:05:27.355317+00:00",
@@ -7873,6 +7872,7 @@
   "https://zapply.jobs/l/d/workday-lplfinancial-university-R-052914": "2026-12-06",
   "https://zapply.jobs/l/d/workday-lplfinancial-university-R-053219": "2026-10-07",
   "https://zapply.jobs/l/d/workday-lumentum-lite-20261771": "2026-11-17",
+  "https://zapply.jobs/l/d/workday-magna-magna-R00244793": "2026-12-08",
   "https://zapply.jobs/l/d/workday-magna-magna-R00260232": "2026-12-07",
   "https://zapply.jobs/l/d/workday-magna-magna-R00272147": "2026-12-01",
   "https://zapply.jobs/l/d/workday-manh-campus-16992": "2026-10-26",
@@ -8294,6 +8294,7 @@
   "jmfamily/jmfamily-external": "jmfamily.wd1.myworkdayjobs.com",
   "labcorp/external": "labcorp.wd1.myworkdayjobs.com",
   "lplfinancial": "lplfinancial.wd1.myworkdayjobs.com",
+  "magna": "magna.wd3.myworkdayjobs.com",
   "mksinst/mkscareersuniversity": "mksinst.wd1.myworkdayjobs.com",
   "moog/moog-external-career-site": "moog.wd5.myworkdayjobs.com",
   "mosaic/mosaic": "mosaic.wd5.myworkdayjobs.com",
@@ -8625,6 +8626,12 @@
    "location": "Fort MillCharlotte",
    "role": "Intern 2027 - Data Engineer",
    "since": "2026-12-06"
+  },
+  "https://zapply.jobs/l/d/workday-magna-magna-R00244793": {
+   "company": "Magna",
+   "location": "Milton, ON",
+   "role": "Junior Full Stack Developer Coop",
+   "since": "2026-12-08"
   },
   "https://zapply.jobs/l/d/workday-magna-magna-R00272147": {
    "company": "Magna",
