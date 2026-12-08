@@ -1,0 +1,34 @@
+name: probe-bc
+
+# One-off check for the Dec 8 2026 BC expansion. Runs only when the probe-bc branch is pushed;
+# saves its result to the probe-bc-result branch. No phone pushes, never touches main or data/.
+on:
+  push:
+    branches: [probe-bc]
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python probe_bc.py
+      - name: Save result
+        if: always()
+        run: |
+          git config user.name "job-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mv probe_bc_result.json /tmp/r.json || echo '{}' > /tmp/r.json
+          git checkout -q --orphan probe-bc-result
+          git rm -rq --cached . && git clean -fdq
+          mv /tmp/r.json probe_bc_result.json
+          git add probe_bc_result.json
+          git commit -qm "probe-bc $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -qf origin probe-bc-result
