@@ -7,12 +7,15 @@ Runs hourly on GitHub Actions (.github/workflows/watch.yml). Nothing here touche
 Sources
   LinkedIn  — Apify "curious_coder/linkedin-jobs-scraper" (no login, never touches your account).
               If Apify fails, JobSpy is used as a backup for that run.
-              Searches: "software intern" + "software co-op" in Canada, California, Texas.
+              Searches: software / developer / data intern + co-op keywords in Canada, plus broad
+              "co-op" / "intern" / "student" / "junior developer" searches in BC (Dec 8 2026;
+              replaced the California and Texas searches).
   Repos     — speedyapply USA internships, Zapply Internships-2027, Simplify off-season,
               Zapply Canada-Internships-2027, negarprh Canadian-Tech-Internships-2027.
               Simplify Summer 2027 (Oct 28), and four Canadian lists (Dec 4 2026): whoshiringtech,
               Bobwillrule, frogg, michelleokolie.
   Indeed    — Indeed Canada via JobSpy (free). Canada only. Added Nov 18 2026.
+  Job Bank  — jobbank.gc.ca, newest BC postings (free), incl. Canada Summer Jobs. Added Dec 8 2026.
   Career pages — the target companies in targets.py (core_companies.csv), polled straight from
               their own careers feeds (Greenhouse, Lever, Ashby, Workday, SuccessFactors, Amazon,
               Microsoft, Google, ...), plus CANADA_EMPLOYERS (Canadian postings only, no ⭐).
@@ -81,9 +84,15 @@ LINKEDIN_KEYWORDS = [
 ]
 LINKEDIN_LOCATIONS = [            # (name LinkedIn understands, LinkedIn geoId)
     ("Canada", "101174742"),
-    ("California, United States", "102095887"),
-    ("Texas, United States", "102748797"),
 ]
+# Dec 8 2026: the California and Texas searches were dropped and their Apify budget moved to BC.
+# US roles still arrive from the seven GitHub lists and the target companies' careers pages; BC
+# is where the sheet was thinnest. BC postings often have titles the software keywords miss
+# ("Co-op Student, IT Applications", "Junior Developer (Co-op)"), so the BC searches use broad
+# words and the normal title filter decides what's relevant. geoId 102044150 = British Columbia
+# (checked Dec 8 2026 through Apify: every result was in BC).
+LINKEDIN_BC = ("British Columbia, Canada", "102044150")
+LINKEDIN_BC_KEYWORDS = ["co-op", "intern", "student", "junior developer"]
 # Added Nov 15 2026. Canadian postings say "co-op" far more than "intern", but only two of the
 # main keywords used it. These run in Canada only, so they add 5 searches, not 15. Apify bills per
 # result returned, not per search, and an hourly window is small, so the extra cost is modest.
@@ -102,6 +111,7 @@ def linkedin_searches():
     canada = [l for l in LINKEDIN_LOCATIONS if l[0] == "Canada"]
     others = [l for l in LINKEDIN_LOCATIONS if l[0] != "Canada"]
     out = [(kw, loc, geo) for loc, geo in canada for kw in LINKEDIN_KEYWORDS + LINKEDIN_CANADA_ONLY_KEYWORDS]
+    out += [(kw, LINKEDIN_BC[0], LINKEDIN_BC[1]) for kw in LINKEDIN_BC_KEYWORDS]
     out += [(kw, loc, geo) for loc, geo in others for kw in LINKEDIN_KEYWORDS]
     return out
 # Each run looks back over the time since the last successful LinkedIn check plus a 30-minute
@@ -138,6 +148,17 @@ INDEED_BC_TERMS = ["co-op", "intern", "student developer", "junior developer co-
 INDEED_BC_LOCATION = "British Columbia"
 INDEED_RESULTS_PER_TERM = 50      # per search per run; a normal hourly window returns far fewer
 INDEED_FAIL_STREAK_ALERT = 4      # daytime runs in a row with Indeed failing before a push
+
+# --- Job Bank (BC) ---------------------------------------------------------------------
+# Added Dec 8 2026. The federal Job Bank (jobbank.gc.ca) is where small BC employers post, and
+# every Canada Summer Jobs-funded job is posted there automatically (summer 2027 jobs can't start
+# before Apr 19 2027, so expect most of them from spring). Free; its search pages answer GitHub's
+# runners. Each search is one page of the 25 newest BC postings. Most Job Bank titles carry no
+# "intern"/"co-op" word, so a posting Job Bank flags as a student job (or a Canada Summer Jobs
+# one) gets "(student job)" added to its title, and the normal title filter then decides.
+# Note on Canada Summer Jobs: open to ages 15-30, citizens / permanent residents / refugees only.
+JOBBANK_TERMS = ["software", "developer", "programmer", "web", "data", "computer", "co-op", "student"]
+JOBBANK_FAIL_STREAK_ALERT = 6
 
 # --- Night pause ---------------------------------------------------------------------
 # Nothing runs from 11pm to 6:59am Vancouver time: no LinkedIn calls (saves Apify credit) and no
@@ -769,6 +790,47 @@ def from_indeed(lookback_sec):
     # JobSpy logs a block (403/429) instead of raising, so nothing at all across every search
     # counts as a failure, not as a quiet hour.
     if len(errors) == len(searches):
+        raise RuntimeError(errors[0][:250])
+    return jobs
+
+
+def from_jobbank():
+    """The newest BC postings on Job Bank for each term in JOBBANK_TERMS."""
+    jobs, errors, links = [], [], set()
+    for term in JOBBANK_TERMS:
+        # fprov=BC is the real province filter (locationstring= barely filters; checked Dec 8 2026)
+        url = f"https://www.jobbank.gc.ca/jobsearch/jobsearch?searchstring={quote(term)}&fprov=BC&sort=D"
+        try:
+            r = requests.get(url, headers={"User-Agent": UA, "Accept-Language": "en-CA,en;q=0.9"}, timeout=30)
+            r.raise_for_status()
+        except Exception as e:
+            errors.append(f"{term}: {e}")
+            continue
+        for block in re.findall(r'(?s)<article[^>]*id="article-\d+".*?</article>', r.text):
+            m = re.search(r'href="(/jobsearch/jobposting(?:csj)?/\d+)', block)
+            title = re.search(r'(?s)<span class="noctitle">(.*?)</span>', block)
+            if not m or not title:
+                continue
+            link = "https://www.jobbank.gc.ca" + m.group(1)
+            if link in links:
+                continue
+            links.add(link)
+            loc = re.search(r'(?s)<li class="location">.*?</span>\s*<span class="wb-inv">Location</span>(.*?)</li>', block)
+            loc = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", loc.group(1))).split()) if loc else ""
+            loc = re.sub(r"\s*\((BC|ON|AB|QC|MB|SK|NS|NB|NL|PE|YT|NT|NU)\)", r", \1", loc)   # "Burnaby (BC)" -> "Burnaby, BC"
+            if not loc.endswith(", BC"):
+                continue          # the location search also returns a few postings elsewhere
+            biz = re.search(r'(?s)<li class="business">(.*?)</li>', block)
+            role = " ".join(html.unescape(re.sub(r"<[^>]+>", " ", title.group(1))).split())
+            csj = "jobpostingcsj" in m.group(1)
+            student = csj or "jobstudentflag" in block
+            if student and not re.search(INTERN_WORDS, role.lower()):
+                role += " (Canada Summer Jobs, student job)" if csj else " (student job)"
+            jobs.append({"company": " ".join(html.unescape(re.sub(r"<[^>]+>", " ", biz.group(1))).split()) if biz else "",
+                         "role": role, "location": loc, "link": link, "source": "Job Bank", "jd": "",
+                         "posted": ""})
+        time.sleep(1)
+    if len(errors) == len(JOBBANK_TERMS):
         raise RuntimeError(errors[0][:250])
     return jobs
 
@@ -1417,6 +1479,20 @@ def run():
         if health["indeed_fail_streak"] >= INDEED_FAIL_STREAK_ALERT:
             alert(health, "indeed", "⚠️ Indeed Canada failing",
                   f"{health['indeed_fail_streak']} runs in a row. LinkedIn and the repos still run. "
+                  f"Error: {str(e)[:200]}", 24)
+
+    # --- Job Bank BC (free, Dec 8 2026)
+    try:
+        jb_jobs = from_jobbank()
+        log(f"Job Bank BC: {len(jb_jobs)} postings ({sum(is_relevant(j['role'], j['location']) for j in jb_jobs)} pass the filter)")
+        all_jobs += jb_jobs
+        health["jobbank_fail_streak"] = 0
+    except Exception as e:
+        health["jobbank_fail_streak"] = health.get("jobbank_fail_streak", 0) + 1
+        log(f"Job Bank BC: FAILED ({e.__class__.__name__}: {str(e)[:200]})")
+        if health["jobbank_fail_streak"] >= JOBBANK_FAIL_STREAK_ALERT:
+            alert(health, "jobbank", "⚠️ Job Bank failing",
+                  f"{health['jobbank_fail_streak']} runs in a row. Every other source still runs. "
                   f"Error: {str(e)[:200]}", 24)
 
     # --- Repos
