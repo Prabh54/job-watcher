@@ -1,0 +1,32 @@
+name: audit-ca
+# One-off audit (Dec 8 2026); runs only when the audit-ca branch is pushed. Result goes to the
+# audit-ca-result branch. No phone pushes, never touches main or data/.
+on:
+  push:
+    branches: [audit-ca]
+permissions:
+  contents: write
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: python audit_ca.py 2>&1 | tee /tmp/audit.log
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "job-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          cp audit_ca.json /tmp/audit_ca.json 2>/dev/null || echo '{}' > /tmp/audit_ca.json
+          git checkout -q --orphan audit-ca-result
+          git rm -rq --cached . && git clean -fdq
+          cp /tmp/audit_ca.json /tmp/audit.log .
+          git add audit_ca.json audit.log
+          git commit -qm "audit $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -qf origin audit-ca-result
