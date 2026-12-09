@@ -1,0 +1,5069 @@
+{
+ "notes": [
+  "speedyapply USA: 775",
+  "Zapply 2027: 600",
+  "Simplify off-season: 210",
+  "Zapply Canada: 81",
+  "negarprh Canada: 221",
+  "Simplify Summer 2027: 1271",
+  "whoshiringtech Canada: 106",
+  "Bobwillrule Canada: 324",
+  "frogg Canada: 309",
+  "michelleokolie Canada: 53",
+  "HansonChen06 Canada: 29",
+  "careers: 4019 from 122 companies",
+  "indeed 72h: 112",
+  "jobbank: 136"
+ ],
+ "jobs": [
+  {
+   "company": "Trek Bicycle",
+   "role": "Software Delivery Intern",
+   "location": "Waterloo, WI",
+   "link": "https://trekbikes.wd1.myworkdayjobs.com/en-US/trek/job/Waterloo-Wisconsin/Software-Delivery-Intern_Trek116085",
+   "source": "speedyapply USA",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Hammond Power Solutions",
+   "role": "Simulation Platform Developer Co-op",
+   "location": "Guelph, ON, Canada",
+   "link": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5&utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "4AG Robotics",
+   "role": "Robotics Software Co-op",
+   "location": "Salmon Arm, BC, Canada",
+   "link": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "TMX Group",
+   "role": "Developer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Developer_R-6770?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Brave",
+   "role": "Software Development Intern - Web3 Core",
+   "location": "Remote in Canada",
+   "link": "https://job-boards.greenhouse.io/brave/jobs/8412532?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "EUNA Solutions",
+   "role": "Associate AI-Enablement Developer Co-op",
+   "location": "Oakville, ON, Canada",
+   "link": "https://euna.bamboohr.com/careers/822/?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Angel Host",
+   "role": "AI Product Engineer Intern Co-op",
+   "location": "Montreal, QC, Canada",
+   "link": "https://angelhost.bamboohr.com/careers/123/?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Brave",
+   "role": "Software Engineer Intern",
+   "location": "Remote in Canada",
+   "link": "https://job-boards.greenhouse.io/brave/jobs/8360001?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Acumatica",
+   "role": "Developer Intern",
+   "location": "Montreal, QC, Canada",
+   "link": "https://jobs.smartrecruiters.com/Acumatica/744000159911799?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "DataVisor",
+   "role": "Software Engineer Intern",
+   "location": "Remote in Canada",
+   "link": "https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6/apply?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Ciena",
+   "role": "Software Developer Co-op Intern",
+   "location": "Remote in Canada; Qu\u00e9bec City, QC, Canada",
+   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Software Engineer Intern - Connected Systems",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Hitachi",
+   "role": "AI Intern Supply Chain",
+   "location": "Toronto, ON, Canada",
+   "link": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/AI-Intern--Supply-Chain--Winter-2027--12months-_R0145043?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "TechInsights",
+   "role": "Software Development Co-op Student",
+   "location": "Ottawa, ON, Canada",
+   "link": "https://techinsights.applytojob.com/apply/3yhis78252/Software-Development-Coop-Student-Winter-2026?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern",
+   "location": "Mississauga, ON, Canada",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-MobiControl-Apple-HQ--January-2027-12-Months-_R10551-2?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Magnet Forensics",
+   "role": "Software Developer Co-op",
+   "location": "Ontario, Canada; Waterloo, ON, Canada; Ottawa, ON, Canada",
+   "link": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52/apply?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Hammond Power Solutions",
+   "role": "Software Developer \u2013 AI Co-op",
+   "location": "Guelph, ON, Canada",
+   "link": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6&utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Performance Engineering Intern - Platform Performance and Power",
+   "location": "Canada; Santa Clara, CA; United States",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify off-season",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Generac",
+   "role": "Software Engineer co-op",
+   "location": "Toronto",
+   "link": "https://zapply.jobs/l/d/workday-generac-external-JR19063?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Software Engineering Intern, AI Inference Systems - Summer 2027",
+   "location": "Canada Toronto +1 more",
+   "link": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030447?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Deep Learning Software Engineering Intern - Summer 2027",
+   "location": "Canada Toronto +1 more",
+   "link": "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2028999?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Roblox",
+   "role": "[Summer 2027 Canada] Software Engineer Intern, Engine",
+   "location": "Vancouver, BC",
+   "link": "https://zapply.jobs/l/d/greenhouse-roblox-8386080?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Magna",
+   "role": "Junior Full Stack Developer Coop",
+   "location": "Milton, ON",
+   "link": "https://zapply.jobs/l/d/workday-magna-magna-R00244793?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Engineering Intern",
+   "location": "CAN Kanata (2), ON",
+   "link": "https://zapply.jobs/l/d/workday-aptiv-aptiv-careers-J000704383?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Software Engineer Intern",
+   "location": "CAN Kanata (2), ON",
+   "link": "https://zapply.jobs/l/d/workday-aptiv-aptiv-careers-J000704375?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Engineer Intern",
+   "location": "CAN Kanata (2), ON",
+   "link": "https://zapply.jobs/l/d/workday-aptiv-aptiv-careers-J000704376?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Software Engineering Intern - Vehicle Controls (May - December 2027)",
+   "location": "Vancouver, BC",
+   "link": "https://zapply.jobs/l/d/ashby-rivianvw.tech-a4e49f0a-7e3c-40b1-95a1-28fd907526d0?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Software Engineering Intern - Connected Systems (May - December 2027)",
+   "location": "Vancouver, BC",
+   "link": "https://zapply.jobs/l/d/ashby-rivianvw.tech-eebfb0d2-b4d7-407b-941e-51f53f5412ec?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Pinterest",
+   "role": "Software Engineering Intern 2027 (Toronto)",
+   "location": "Toronto, ON",
+   "link": "https://zapply.jobs/l/d/greenhouse-pinterest-8138039?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Magnet Forensics",
+   "role": "Software Developer Co-op (Winter 2027)",
+   "location": "Waterloo, ON",
+   "link": "https://zapply.jobs/l/d/lever-magnetforensics-6eba87dc-f110-47b2-8015-31311ca60f52?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tower Research Capital",
+   "role": "Stagiaire en d\u00e9veloppement de logiciels (\u00e9t\u00e9 2027) / Software Developer Intern (Summer 2027)",
+   "location": "Montreal",
+   "link": "https://zapply.jobs/l/d/greenhouse-towerresearchcapital-8212179?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)",
+   "location": "Toronto",
+   "link": "https://zapply.jobs/l/d/greenhouse-lyft-8802332002?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Stripe",
+   "role": "Software Engineer, Intern (Summer)",
+   "location": "Toronto",
+   "link": "https://zapply.jobs/l/d/greenhouse-stripe-8130805?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "TribalScale",
+   "role": "Agile Software Engineer - Co-op",
+   "location": "Toronto, ON",
+   "link": "https://zapply.jobs/l/d/greenhouse-tribalscale-4687337006?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Squarepoint Capital",
+   "role": "Intern Software Developer - Montreal - 2027",
+   "location": "Montreal",
+   "link": "https://zapply.jobs/l/d/greenhouse-squarepointcapital-7905463?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Cresta",
+   "role": "Software Engineer Intern",
+   "location": "Toronto Canada",
+   "link": "https://zapply.jobs/l/d/greenhouse-cresta-4123841008?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "FY27 Intern - Software Validation Engineering Internship - Canada (16 months)",
+   "location": "Markham",
+   "link": "https://zapply.jobs/l/d/qualcomm-3099139?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Data Engineering Intern - AI & Analytics (May - December 2027)",
+   "location": "Toronto, ON",
+   "link": "https://zapply.jobs/l/d/ashby-rivianvw.tech-324b1009-ee8c-4d29-a347-b92db6795083?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Magna",
+   "role": "AI Vision & Machine Learning Co-op Student",
+   "location": "Brampton, ON",
+   "link": "https://zapply.jobs/l/d/workday-magna-magna-R00272147?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "FY27 Intern - AI/Machine Learning Internship Internship - Canada (16 months)",
+   "location": "Markham",
+   "link": "https://zapply.jobs/l/d/qualcomm-3099497?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tower Research Capital",
+   "role": "Stagiaire en machine learning / Machine Learning Intern",
+   "location": "Montreal",
+   "link": "https://zapply.jobs/l/d/greenhouse-towerresearchcapital-7077280?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Epic Games",
+   "role": "Machine Learning Intern",
+   "location": "Montreal, QC",
+   "link": "https://zapply.jobs/l/d/greenhouse-epicgames-6138140004?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Cresta",
+   "role": "Machine Learning Engineering Intern",
+   "location": "Toronto",
+   "link": "https://zapply.jobs/l/d/greenhouse-cresta-4123863008?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Trane Technologies",
+   "role": "2027 BrainBox AI Intern",
+   "location": "Montreal",
+   "link": "https://zapply.jobs/l/d/workday-tranetechnologies-trane-technologies-car-JR-7608?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Hitachi",
+   "role": "AI Intern, Supply Chain (Winter 2027, 12months)",
+   "location": "Toronto",
+   "link": "https://zapply.jobs/l/d/workday-hitachi-hitachi-R0145043?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Amazon Development Centre Canada ULC - K03",
+   "role": "ML Systems Software Development Engineer Intern, Annapurna Labs - 2027",
+   "location": "Toronto, ON",
+   "link": "https://zapply.jobs/l/d/amazon-3bf6731a-c458-4019-9705-b786a6cc8748?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "ShyftLabs",
+   "role": "AI Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://zapply.jobs/l/d/lever-shyftlabs-4f389ea7-9b98-4ed0-99c2-b25ea8cc2dcd?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Cresta",
+   "role": "Forward Deployed Engineering Intern (AI Agent)",
+   "location": "Toronto",
+   "link": "https://zapply.jobs/l/d/greenhouse-cresta-5106468008?s=gh-canada-internships-2027",
+   "source": "Zapply Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Proofpoint",
+   "role": "Software Engineer Intern (Summer 2027)",
+   "location": "Toronto, ON",
+   "link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Hammond Power Solutions",
+   "role": "Software Developer, AI Co-op (Winter 2027)",
+   "location": "Guelph, ON",
+   "link": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Hammond Power Solutions",
+   "role": "Simulation Platform Developer Co-op (Winter 2027)",
+   "location": "Guelph, ON",
+   "link": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "4AG Robotics",
+   "role": "Robotics Software Co-op (Winter 2027)",
+   "location": "Salmon Arm, BC",
+   "link": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Analysis Group",
+   "role": "Data Science Intern",
+   "location": "Montreal, QC",
+   "link": "https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job?mobile=true&needsRedirect=false",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Helcim",
+   "role": "Software Intern (Summer 2027)",
+   "location": "Calgary, AB",
+   "link": "https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Software Engineer Intern, AI Inference Systems (Summer 2027)",
+   "location": "Toronto, ON / Remote, Canada",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "TMX Group",
+   "role": "Developer Intern (Winter 2027)",
+   "location": "Toronto, ON",
+   "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Developer_R-6770",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern (Summer 2027)",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Wayve",
+   "role": "Spatial AI Intern (Summer 2027)",
+   "location": "Vancouver, BC",
+   "link": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Magna",
+   "role": "AI Vision & Machine Learning Co-op",
+   "location": "Brampton, ON",
+   "link": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Deep Learning Software Engineer Intern (Summer 2027)",
+   "location": "Toronto, ON",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "KPMG",
+   "role": "AI Builder Intern/Co-op (Summer 2027)",
+   "location": "Montreal, QC / Toronto, ON / Vancouver, BC / Calgary, AB",
+   "link": "https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern (Summer 2027)",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10735",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "iA Financial Group",
+   "role": "AI Specialist Intern",
+   "location": "Toronto, ON",
+   "link": "https://ia.wd3.myworkdayjobs.com/Professional/job/Toronto-Ontario/AI-Specialist_JR10028300",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Canadian Tire",
+   "role": "Software Development Student Intern (Winter 2027)",
+   "location": "Toronto, ON",
+   "link": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Software-Development-Student--4-Months----Winter-2027_JR168222",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern (Summer 2027)",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027-12-Months-_R10703-2",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "MDA Space",
+   "role": "Engineering Student Co-op, AI/ML Specialist (Winter 2027)",
+   "location": "Richmond, BC",
+   "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=b5aef546-676b-4f7a-8c20-acfa8f25069f",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Honeywell Aerospace",
+   "role": "Artificial Intelligence Engineer Intern",
+   "location": "Kanata, ON",
+   "link": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127878",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "EUNA Solutions",
+   "role": "Associate AI-Enablement Developer Co-op (Winter 2027)",
+   "location": "Oakville, ON",
+   "link": "https://euna.bamboohr.com/careers/822/",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Horizon Trading Solutions",
+   "role": "Java Developer Intern",
+   "location": "Montreal, QC",
+   "link": "https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011271101",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Georgian Partners Growth",
+   "role": "Physical AI and Robotics Intern (Summer 2027)",
+   "location": "Toronto, ON",
+   "link": "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228/",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "GPU Compiler Development Intern (Summer 2027)",
+   "location": "Markham, ON",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446722198182",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Roblox",
+   "role": "Software Engineer Intern, Engine (Summer 2027)",
+   "location": "Vancouver, BC",
+   "link": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "SSI",
+   "role": "Software Developer Co-op",
+   "location": "Victoria, BC",
+   "link": "https://ssicorporate.bamboohr.com/careers/101/",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "AI/Machine Learning Internship Internship (Summer 2027)",
+   "location": "Markham, ON",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446722176432",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "QSL",
+   "role": "Software Development and Artificial Intelligence Intern (Winter 2027)",
+   "location": "Qu\u00e9bec City, QC",
+   "link": "https://jobs.smartrecruiters.com/QSL/744000162086264",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Birdseye Security Solutions",
+   "role": "Software Developer Intern",
+   "location": "Mississauga, ON",
+   "link": "https://birdseyeaccount.bamboohr.com/careers/286/",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "TMX Group",
+   "role": "AI Engineer Intern (Winter 2027)",
+   "location": "Toronto, ON",
+   "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/AI-Engineering-Intern_R-6680",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Ciena",
+   "role": "AI/ML Layout Engineering Intern (Winter 2027)",
+   "location": "Ottawa, ON",
+   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/AI-ML-Layout-Engineering-Intern--Winter-2027-_R032102",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern (Summer 2027)",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027---12-months-_R10677",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "DataRobot",
+   "role": "Software Design Engineer Intern",
+   "location": "Remote, Canada",
+   "link": "https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "Machine Learning Engineering Intern (Summer 2027)",
+   "location": "Markham, ON",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721969461",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Acumatica",
+   "role": "Developer Intern (Winter 2027)",
+   "location": "Montreal, QC",
+   "link": "https://jobs.smartrecruiters.com/Acumatica/744000159911799",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "DataVisor",
+   "role": "Software Engineer Intern (Winter 2027)",
+   "location": "Remote, Canada",
+   "link": "https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6/",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "BiblioCommons",
+   "role": "Junior Full-Stack Engineer Intern",
+   "location": "Ontario, Canada",
+   "link": "https://volarisgroup.wd3.myworkdayjobs.com/BiblioCommons/job/Canada---Ontario/PEY---Junior-Fullstack-Engineer_R72454",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "BiblioCommons",
+   "role": "Junior Full-Stack Engineer Intern",
+   "location": "Ontario, Canada",
+   "link": "https://volarisgroup.wd3.myworkdayjobs.com/BiblioCommons/job/Canada---Ontario/PEY---Junior-Fullstack-Engineer_R72456",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern (Summer 2027)",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10650",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern (Summer 2027)",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027-12-Months-_R10655",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Ciena",
+   "role": "Software Developer Co-op Intern (Winter 2027)",
+   "location": "Qu\u00e9bec City, QC",
+   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Stripe",
+   "role": "Machine Learning Engineer Intern (Summer 2027)",
+   "location": "Toronto, ON",
+   "link": "https://stripe.com/jobs/search?gh_jid=8333122",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "AI Software Engineering Co-op Intern (Summer 2027)",
+   "location": "Toronto, ON",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721862429",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "AI Software Systems Co-op Intern (Summer 2027)",
+   "location": "Toronto, ON",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721862430",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern (Summer 2027)",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10611",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NUVACORE",
+   "role": "CPU Software Intern",
+   "location": "Markham, ON",
+   "link": "https://jobs.lever.co/nuvacore/f167579a-db4b-4f85-91b9-e0bfb444a37c/",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Uber",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304178",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "AtkinsR\u00e9alis",
+   "role": "Software Developer Intern, Android (Summer 2027)",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10620",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "TELUS Digital",
+   "role": "Software Engineering Intern Co-op (Summer 2027)",
+   "location": "Vancouver, BC",
+   "link": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "AI and DSP Applications Engineer Intern (Summer 2027)",
+   "location": "Markham, ON",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721686396",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Veeda AI",
+   "role": "Software Engineering Intern",
+   "location": "Toronto, ON",
+   "link": "https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb/",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "KRAFTON",
+   "role": "UI Programming Intern",
+   "location": "Montreal, QC",
+   "link": "https://job-boards.greenhouse.io/studiokraftonboard/jobs/8906470002",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Nutanix",
+   "role": "Software Developer Co-op (Winter 2027)",
+   "location": "Vancouver, BC",
+   "link": "https://jobs.jobvite.com/nutanix/job/oiwZAfw7?nl=1&nl=1&fr=false",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "Applied AI Engineering Intern (Summer 2027)",
+   "location": "Vancouver, BC",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721678733",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Linux Engineer Intern",
+   "location": "Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Engineering-Intern_J000704371",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Linux Intern",
+   "location": "Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Intern_J000704370",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Intel",
+   "role": "Compiler Engineering Intern",
+   "location": "Toronto, ON",
+   "link": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Hitachi",
+   "role": "AI Intern Supply Chain (Winter 2027)",
+   "location": "Toronto, ON",
+   "link": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/AI-Intern--Supply-Chain--Winter-2027--12months-_R0145043",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Citco",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "Machine Learning AISW Intern (Summer 2027)",
+   "location": "Markham, ON",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721636765",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Electronic Arts",
+   "role": "AI/ML Software Engineer Co-op Intern (Summer 2027)",
+   "location": "Vancouver, BC",
+   "link": "https://jobs.ea.com/en_US/careers/JobDetail/AI-ML-Software-Engineer-Intern-Summer-2027-8-Months-Masters-QVS/216234",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tower Research Capital",
+   "role": "Machine Learning Intern",
+   "location": "Montreal, QC",
+   "link": "https://www.tower-research.com/open-positions/?gh_jid=7077280",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "TechInsights",
+   "role": "Software Development Co-op Student (Winter 2026)",
+   "location": "Ottawa, ON",
+   "link": "https://techinsights.applytojob.com/apply/3yhis78252/Software-Development-Coop-Student-Winter-2026",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Manulife Financial",
+   "role": "Software Engineer Intern (Summer 2027)",
+   "location": "Waterloo, ON",
+   "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Waterloo-Ontario/Summer-Intern-2027---Software-Engineering_JR26081686-1",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Manulife Financial",
+   "role": "Software Engineer Intern (Summer 2027)",
+   "location": "Waterloo, ON",
+   "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Waterloo-Ontario/Summer-Intern-2027---Software-Engineering--12-Months-_JR26091053-1",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern (Winter 2027)",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-MobiControl-Apple-HQ--January-2027-12-Months-_R10551-2",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Databricks",
+   "role": "Software Engineer Intern (Summer 2027)",
+   "location": "Vancouver, BC",
+   "link": "https://www.databricks.com/company/careers/university-recruiting---engineering/software-engineering-intern-2027-6865687002",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Engineer Intern",
+   "location": "Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineering-Intern_J000704383",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Engineer Intern",
+   "location": "Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineer-Intern_J000704376",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Software Engineer Intern",
+   "location": "Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704381",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Engineer Intern",
+   "location": "Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineer-Intern_J000704380",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Software Engineer Intern",
+   "location": "Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Software-Engineer-Intern_J000704375",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Magnet Forensics",
+   "role": "Software Developer Co-op (Winter 2027)",
+   "location": "Waterloo, ON / Ottawa, ON",
+   "link": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52/",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Equitable Bank",
+   "role": "Software Engineer Intern (Winter 2027)",
+   "location": "Toronto, ON",
+   "link": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3/",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tenstorrent",
+   "role": "AI Software Intern",
+   "location": "Toronto, ON",
+   "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "PSP Investments",
+   "role": "GenAI and Digital Workplace Intern (Winter 2027)",
+   "location": "Montreal, QC",
+   "link": "https://investpsp.wd3.myworkdayjobs.com/psp_careers/job/Montreal/Intern--GenAI-and-Digital-Workplace--January---April-2027-_R5003",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "CAE",
+   "role": "Artificial Intelligence Intern",
+   "location": "Montreal, QC",
+   "link": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire----Intelligence-artificielle_123902",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "CAE",
+   "role": "Full Stack Developer Intern",
+   "location": "Montreal, QC",
+   "link": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Dveloppeur-Full-Stack_123907-1",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Pinterest",
+   "role": "Machine Learning Intern",
+   "location": "Toronto, ON",
+   "link": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Pinterest",
+   "role": "Software Engineering Intern",
+   "location": "Toronto, ON",
+   "link": "https://www.pinterestcareers.com/jobs/8138039/software-engineering-intern-2027-toronto/?gh_jid=8138039",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Kinaxis",
+   "role": "Intern Developer, AI Solutions (Winter 2027)",
+   "location": "Ottawa, ON",
+   "link": "https://careers-kinaxis.icims.com/jobs/35343/intern-developer%2c-ai-solutions/job",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Electronic Arts",
+   "role": "Software Engineer Intern",
+   "location": "Vancouver, BC",
+   "link": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Intern/216227",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Amazon",
+   "role": "Software Development Engineer Intern",
+   "location": "Vancouver, BC",
+   "link": "https://amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "Low Power AI Software Development Internship",
+   "location": "Markham, ON",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721143440",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tower Research Capital",
+   "role": "Software Developer Intern",
+   "location": "Montreal, QC",
+   "link": "https://www.tower-research.com/open-positions/?gh_jid=8212179",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "Sensors Subsystem Engineering Intern, Low-Power AI, Audio",
+   "location": "Markham, ON",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721109229",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Equitable Bank",
+   "role": "Full Stack Developer Co-op",
+   "location": "Waterdown, ON",
+   "link": "https://jobs.l3harris.com/job/Niagara-on-the-Lake-Full-Stack-Developer-Co-op-1-ON/1430141300/?ats=successfactors",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "DoorDash",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://job-boards.greenhouse.io/doordashcanada/jobs/8170944",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "Machine Learning Compiler & Performance Engineering Intern",
+   "location": "Markham, ON",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721064018",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Amazon",
+   "role": "Machine Learning Systems Software Development Engineer Intern, Annapurna Labs",
+   "location": "Toronto, ON",
+   "link": "https://amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Amazon",
+   "role": "Software Engineer Intern, Machine Learning",
+   "location": "Toronto, ON",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Amazon",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Amazon",
+   "role": "Software Engineer Intern, Fullstack",
+   "location": "Toronto, ON",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Amazon",
+   "role": "Data Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Amazon",
+   "role": "Data Science Intern, Algorithms",
+   "location": "Toronto, ON",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Grass Valley",
+   "role": "Software Development Intern",
+   "location": "Montreal, QC",
+   "link": "https://grassvalley.applytojob.com/apply/r0V942NWEh/Stagiaire-Dveloppement-De-Logiciel-C-Intern-Software-Development-C",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Kinaxis",
+   "role": "Developer Intern, AI Solutions",
+   "location": "Ottawa, ON",
+   "link": "https://careers-kinaxis.icims.com/jobs/35343/job?mobile=true&needsRedirect=false",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Atlassian",
+   "role": "Software Engineer Intern",
+   "location": "Burnaby, BC / Vancouver, BC / Richmond, BC",
+   "link": "https://campus-globalcareers-atlassian.icims.com/jobs/26275/software-engineer-intern%2c-2027-canada/job",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Stripe",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://stripe.com/jobs/search?gh_jid=8130805",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Zip",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://jobs.ashbyhq.com/zip/2bc7327b-1c06-418a-beeb-bec1dd70480e/",
+   "source": "negarprh Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Georgian Partners Growth",
+   "role": "AI/ML Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab/",
+   "source": "negarprh Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Proofpoint",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON, Canada; Pittsburgh, PA; Draper, UT",
+   "link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Agentic AI Engineer Intern - Summer 2027",
+   "location": "Canada; Santa Clara, CA; United States",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Helcim",
+   "role": "Software Intern",
+   "location": "Calgary, AB, Canada",
+   "link": "https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Deep Learning Software Engineer Intern",
+   "location": "Toronto, ON, Canada; Canada; Remote in Canada",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "KPMG",
+   "role": "AI Builder Intern/Co-op",
+   "location": "Montreal, QC, Canada; Toronto, ON, Canada; Calgary, AB, Canada; Vancouver, BC, Canada",
+   "link": "https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us&utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Finance AI Engineer Intern",
+   "location": "Canada; Santa Clara, CA; United States",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Software Engineer Intern - Simulation Technology",
+   "location": "Canada; Santa Clara, CA; United States",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "AI and Quant Devtech Engineering Intern",
+   "location": "Canada; Santa Clara, CA; United States",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Pason Systems",
+   "role": "Software Developer Intern - Datahub",
+   "location": "Calgary, AB, Canada",
+   "link": "https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail?opportunityId=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8&utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern",
+   "location": "Mississauga, ON, Canada",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "GPU Compiler Development Intern - Interim Engineering Intern - HW",
+   "location": "Markham, ON, Canada",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446722198182?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Roblox",
+   "role": "Software Engineer Intern - Engine",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080&utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern",
+   "location": "Mississauga, ON, Canada",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027---12-months-_R10677?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern",
+   "location": "Mississauga, ON, Canada",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10650?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Math Libraries Intern",
+   "location": "Canada; Santa Clara, CA; United States",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern",
+   "location": "Mississauga, ON, Canada",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10611?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Ryan",
+   "role": "Software Engineer Intern",
+   "location": "North York, ON, Canada",
+   "link": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "TELUS Digital",
+   "role": "Software Engineering Intern Co-op",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Steel",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Databricks",
+   "role": "Software Engineer Intern",
+   "location": "SF; Bellevue, WA; Mountain View, CA; Vancouver, BC, Canada",
+   "link": "https://boards.greenhouse.io/embed/job_app?token=6865687002&utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Software Engineer Intern - AI Inference Systems",
+   "location": "Canada; Remote in Canada",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Wayve",
+   "role": "Spatial AI Intern",
+   "location": "Sunnyvale, CA; Vancouver, BC, Canada",
+   "link": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Developer Technology Intern",
+   "location": "Canada; Santa Clara, CA; United States",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Georgian Partners Growth",
+   "role": "Physical AI and Robotics Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Deep Learning Scientist Intern - LLM, Multimodal and Agentic AI",
+   "location": "Canada; Santa Clara, CA; United States",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Scientist-Intern--LLM--Multimodal-and-Agentic-AI---Summer-2027_JR2027548?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Stripe",
+   "role": "Machine Learning Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://stripe.com/jobs/search?gh_jid=8333122&utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "AI and DSP Applications Engineer Intern",
+   "location": "Markham, ON, Canada",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721686396?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "AI/Machine Learning Intern - Interim Engineering Intern - SW",
+   "location": "Markham, ON, Canada",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446722176432?utm_source=Simplify&ref=Simplify",
+   "source": "Simplify Summer 2027",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Brave",
+   "role": "Software Development Intern - Waterloo University - Web3 Core",
+   "location": "Canada",
+   "link": "https://job-boards.greenhouse.io/brave/jobs/8412532",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Roblox",
+   "role": "[Summer 2027 Canada] Software Engineer Intern, Engine",
+   "location": "Vancouver",
+   "link": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Steel",
+   "role": "Software Engineer Intern (Summer 2027)",
+   "location": "Toronto",
+   "link": "https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Acumatica",
+   "role": "Intern Developer/ Stagiaire d\u00e9veloppeur",
+   "location": "Montreal",
+   "link": "https://jobs.smartrecruiters.com/acumatica/744000161353959",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SSI",
+   "role": "Software Developer Co-op",
+   "location": "Victoria (remote OK), Canada",
+   "link": "https://ssicorporate.bamboohr.com/careers/101",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Brave",
+   "role": "Software Engineering Intern - Waterloo University - Winter Session",
+   "location": "Canada",
+   "link": "https://job-boards.greenhouse.io/brave/jobs/8360001",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "DataVisor",
+   "role": "Software Engineer Internship - Winter 2027",
+   "location": "Toronto (remote OK)",
+   "link": "https://apply.workable.com/j/2FB6A93BF6",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "TELUS Digital",
+   "role": "Software Engineering Intern/Co-op (Canada) - Summer 2027",
+   "location": "Vancouver (remote OK)",
+   "link": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Software Engineering Intern - Vehicle Controls (May - December 2027)",
+   "location": "Vancouver (remote OK)",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Software Engineering Intern - Connected Systems (May - December 2027)",
+   "location": "Vancouver (remote OK)",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Software Engineering Intern - Applications, Infotainment & Mobile (May - December 2027)",
+   "location": "Toronto (remote OK)",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Veeda AI",
+   "role": "Internship - Software Engineering",
+   "location": "Toronto (remote OK)",
+   "link": "https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tenstorrent University Jobs",
+   "role": "Systems Intern - Validation, Software, Design, Architecture & Packaging (Canada)",
+   "location": "Toronto",
+   "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "EQ Bank",
+   "role": "Intern - Software Engineer, Winter 2027",
+   "location": "Toronto",
+   "link": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Pinterest",
+   "role": "Software Engineering Intern 2027 (Toronto)",
+   "location": "Toronto",
+   "link": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Birdseye Security Solutions",
+   "role": "Software Development Intern (Part-Time)",
+   "location": "Mississauga",
+   "link": "https://birdseyeaccount.bamboohr.com/careers/286",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Magnet Forensics",
+   "role": "Software Developer Co-op (Winter 2027)",
+   "location": "Ottawa",
+   "link": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Capital de Recherche Tower",
+   "role": "Stagiaire en d\u00e9veloppement de logiciels (\u00e9t\u00e9 2027) / Software Developer Intern (Summer 2027)",
+   "location": "Montreal",
+   "link": "https://www.tower-research.ca/postes-vacants/?gh_jid=8212194",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tower Research Capital",
+   "role": "Stagiaire en d\u00e9veloppement de logiciels (\u00e9t\u00e9 2027) / Software Developer Intern (Summer 2027)",
+   "location": "Montreal",
+   "link": "https://www.tower-research.com/open-positions/?gh_jid=8212179",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Nuclear Promise X",
+   "role": "Software Developer Intern",
+   "location": "Remote (Canada)",
+   "link": "https://jobs.ashbyhq.com/NPX/048ca8da-bfb9-4454-8147-ac9497629634",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "DoorDash Canada",
+   "role": "Software Engineer, Intern (Summer 2027) - TOR",
+   "location": "Toronto",
+   "link": "https://job-boards.greenhouse.io/doordashcanada/jobs/8170944",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Fullstack (Summer 2027 - Toronto)",
+   "location": "Toronto",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Backend (Summer 2027 - Toronto)",
+   "location": "Toronto",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Data Engineering Intern - AI & Analytics (May - December 2027)",
+   "location": "Toronto (remote OK)",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Georgian Partners Growth",
+   "role": "Physical AI & Robotics Intern (2027)",
+   "location": "Toronto (remote OK)",
+   "link": "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "EUNA Solutions",
+   "role": "Associate AI-Enablement Developer - 8 mth Coop",
+   "location": "Oakville",
+   "link": "https://euna.bamboohr.com/careers/822",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Angel Host",
+   "role": "AI Product Engineer Internship - Co-op / Work Placement",
+   "location": "Montreal",
+   "link": "https://angelhost.bamboohr.com/careers/123",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Capital de Recherche Tower",
+   "role": "Stagiaire en machine learning / Machine Learning Intern",
+   "location": "Montreal",
+   "link": "https://www.tower-research.ca/postes-vacants/?gh_jid=8286965",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tower Research Capital",
+   "role": "Stagiaire en machine learning / Machine Learning Intern",
+   "location": "Montreal",
+   "link": "https://www.tower-research.com/open-positions/?gh_jid=7077280",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tenstorrent University Jobs",
+   "role": "AI Software Intern (Canada)",
+   "location": "Toronto",
+   "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tenstorrent University Jobs",
+   "role": "AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (Canada)",
+   "location": "Toronto",
+   "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "TobogganLabs",
+   "role": "Stagiaire en science des donn\u00e9es -- Data Science Intern",
+   "location": "Montreal",
+   "link": "https://job-boards.greenhouse.io/tobogganlabs/jobs/8012583003",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Pinterest",
+   "role": "Machine Learning Intern 2027 (Toronto)",
+   "location": "Toronto",
+   "link": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)",
+   "location": "Toronto",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Data Engineer Intern (Summer 2027)",
+   "location": "Toronto",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Data Science Intern, Algorithms (Summer 2027 - Toronto)",
+   "location": "Toronto",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002",
+   "source": "whoshiringtech Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Proofpoint",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093?utm_source=Simplify&ref=Simplify",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Squarepoint Capital",
+   "role": "Software Developer Intern",
+   "location": "Montreal, Canada",
+   "link": "https://www.squarepoint-capital.com/open-opportunities?id=7905463&gh_jid=7905463",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Black Diamond Group",
+   "role": "Software Engineer Intern",
+   "location": "Calgary, Canada",
+   "link": "https://career4.successfactors.com/career?career_ns=job_listing&company=C0006518414P&career_job_req_id=4914",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Helcim",
+   "role": "Software Intern (Summer 2027)",
+   "location": "Calgary, AB",
+   "link": "https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Software Engineer Intern, AI Inference Systems (Summer 2027)",
+   "location": "Toronto, ON / Remote, Canada",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Data Engineering Intern, AI & Analytics",
+   "location": "Toronto, Canada",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Software Engineering Intern, AI Inference Systems",
+   "location": "Toronto, Canada",
+   "link": "https://jobs.nvidia.com/careers/job/893398919683",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Eaton",
+   "role": "Software Development Intern",
+   "location": "Brossard, Canada",
+   "link": "https://eaton.eightfold.ai/careers/job/687240602537",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Wayve",
+   "role": "Spatial AI Intern",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Trane Technologies",
+   "role": "BrainBox AI Intern",
+   "location": "Montreal, Canada",
+   "link": "https://tranetechnologies.wd12.myworkdayjobs.com/Trane_Technologies_Careers/job/Montreal-Quebec/XMLNAME-2027-BrainBox-AI-Intern_JR-7608-1",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Software Engineer Intern, AI Inference Systems",
+   "location": "Remote Canada",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Deep Learning Software Engineer Intern",
+   "location": "Toronto, Canada Remote Canada",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "KPMG",
+   "role": "AI Builder Co-op",
+   "location": "Montreal, Canada Toronto, Canada Calgary, Canada Vancouver, Canada",
+   "link": "https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "BMO",
+   "role": "Junior Software Developer Co-op",
+   "location": "Toronto, Canada",
+   "link": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "BMO",
+   "role": "Software Developer Co-op",
+   "location": "Toronto, Canada",
+   "link": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tecsys",
+   "role": "Developer Intern",
+   "location": "Montreal, QC",
+   "link": "https://apply.workable.com/tecsys/j/B6D2B7128A/",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Celestica",
+   "role": "Engineering AI Development Intern",
+   "location": "Toronto, Canada",
+   "link": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Engineering-AI-Development-ON/1460691233",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern (Summer 2027)",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10735",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "iA Financial Group",
+   "role": "AI Specialist Intern",
+   "location": "Toronto, ON",
+   "link": "https://ia.wd3.myworkdayjobs.com/Professional/job/Toronto-Ontario/AI-Specialist_JR10028300",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Canadian Tire",
+   "role": "Software Development Student Intern (Winter 2027)",
+   "location": "Toronto, ON",
+   "link": "https://canadiantirecorporation.wd3.myworkdayjobs.com/Enterprise_External_Careers_Site/job/Toronto-ON/Software-Development-Student--4-Months----Winter-2027_JR168222",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern (Summer 2027)",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027-12-Months-_R10703-2",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Pason Systems",
+   "role": "Software Developer Intern - Datahub",
+   "location": "Calgary, AB, Canada",
+   "link": "https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail?opportunityId=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8&utm_source=Simplify&ref=Simplify",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "MDA Space",
+   "role": "Engineering Student Co-op, AI/ML Specialist (Winter 2027)",
+   "location": "Richmond, BC",
+   "link": "https://recruiting.ultipro.ca/MAC5000MCDW/JobBoard/664818ff-3594-4bec-9f30-3394e59e19f3/OpportunityDetail?opportunityId=b5aef546-676b-4f7a-8c20-acfa8f25069f",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Honeywell Aerospace",
+   "role": "Artificial Intelligence Engineer Intern",
+   "location": "Kanata, ON",
+   "link": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127878",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Meridian Credit Union",
+   "role": "Data and Artificial Intelligence Student Intern",
+   "location": "Etobicoke, Canada St. Catharines, Canada",
+   "link": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=ea375757-76a7-4b9e-81d0-478ed7beb2e1",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Celestica",
+   "role": "Salesforce Developer 1 Intern",
+   "location": "Toronto, Canada",
+   "link": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Salesforce-Developer-1-ON/1458172833",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Canadian Solar",
+   "role": "Data Engineering Intern",
+   "location": "Kitchener, Canada",
+   "link": "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern",
+   "location": "Mississauga, ON, Canada",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718?utm_source=Simplify&ref=Simplify",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Georgian Partners Growth",
+   "role": "Physical AI and Robotics Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Horizon Trading Solutions",
+   "role": "Java Developer Intern",
+   "location": "Montreal, QC",
+   "link": "https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011271101",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Horizon Trading Solutions",
+   "role": "Java Developer Intern",
+   "location": "Montreal, Canada",
+   "link": "https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011266101",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "SSI",
+   "role": "Software Developer Co-op",
+   "location": "Victoria, BC",
+   "link": "https://ssicorporate.bamboohr.com/careers/101/",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Roblox",
+   "role": "\ud83d\udd25 Software Engineer Intern, Engine",
+   "location": "Vancouver, Canada",
+   "link": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "GPU Compiler Development Intern, HW",
+   "location": "Markham, Canada",
+   "link": "https://careers.qualcomm.com/careers/job/446722198182",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "QSL",
+   "role": "Software Development and Artificial Intelligence Intern (Winter 2027)",
+   "location": "Qu\u00e9bec City, QC",
+   "link": "https://jobs.smartrecruiters.com/QSL/744000162086264",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "AI/Machine Learning Intern",
+   "location": "Markham, Canada",
+   "link": "https://careers.qualcomm.com/careers/job/446722176432",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Zurich Insurance",
+   "role": "Data Analytics & AI Intern",
+   "location": "Toronto, Canada",
+   "link": "https://www.careers.zurich.com/job/Toronto-Data-Analytics-&-AI-Intern-ON/1377641357/?ats=successfactors",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Birdseye Security Solutions",
+   "role": "AI Systems Intern",
+   "location": "Mississauga, Canada",
+   "link": "https://birdseyeaccount.bamboohr.com/careers",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Birdseye Security Solutions",
+   "role": "Software Developer Intern",
+   "location": "Mississauga, Canada",
+   "link": "https://birdseyeaccount.bamboohr.com/careers/286",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Pason & IWS Career",
+   "role": "Software Developer Intern, Datahub",
+   "location": "Calgary, Canada",
+   "link": "https://recruiting.ultipro.ca/pas5000pason/jobboard/736c1025-c469-4ece-a487-4884545272a7/opportunitydetail?opportunityid=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Ciena",
+   "role": "AI/ML Layout Engineering Intern (Winter 2027)",
+   "location": "Ottawa, ON",
+   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/AI-ML-Layout-Engineering-Intern--Winter-2027-_R032102",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Synopsys",
+   "role": "Engineering Documentation and AI Automation Co-op",
+   "location": "Nepean, Canada",
+   "link": "https://careers.synopsys.com/job/nepean/engineering-documentation-and-ai-automation-internship-16-month-co-op/44408/103136134960",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern (Summer 2027)",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027---12-months-_R10677",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Decoda Health",
+   "role": "Software Engineer Intern, WW",
+   "location": "Toronto, Canada",
+   "link": "https://jobs.dover.com/decoda-health/206b2863-dde9-4f61-9971-c2176c0fc805",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "DataRobot",
+   "role": "Software Design Engineer Intern",
+   "location": "Remote, Canada",
+   "link": "https://datarobot.wd1.myworkdayjobs.com/en-US/DataRobot_External_Careers/job/Boston-Massachusetts-US/Software-Design-Engineer-Intern_R-102764",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "Software Validation Engineering Intern",
+   "location": "Markham, Canada",
+   "link": "https://careers.qualcomm.com/careers/job/446722003454",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "Machine Learning Engineering Intern (Summer 2027)",
+   "location": "Markham, ON",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721969461",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Acumatica",
+   "role": "Developer Intern (Winter 2027)",
+   "location": "Montreal, QC",
+   "link": "https://jobs.smartrecruiters.com/Acumatica/744000159911799",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "DataVisor",
+   "role": "Software Engineer Intern (Winter 2027)",
+   "location": "Remote, Canada",
+   "link": "https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6/",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "BiblioCommons",
+   "role": "Junior Full-Stack Engineer Intern",
+   "location": "Ontario, Canada",
+   "link": "https://volarisgroup.wd3.myworkdayjobs.com/BiblioCommons/job/Canada---Ontario/PEY---Junior-Fullstack-Engineer_R72454",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern (Summer 2027)",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10650",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern (Summer 2027)",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027-12-Months-_R10655",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "DoorDash",
+   "role": "\ud83d\udd25 Software Engineer Intern",
+   "location": "Toronto, Canada",
+   "link": "https://job-boards.greenhouse.io/doordashcanada/jobs/8170944",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Acumatica",
+   "role": "Developer Intern",
+   "location": "Montreal, Canada",
+   "link": "https://jobs.smartrecruiters.com/acumatica/744000159911799",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Ciena",
+   "role": "Software Developer Co-op Intern (Winter 2027)",
+   "location": "Qu\u00e9bec City, QC",
+   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tecsys",
+   "role": "Developer Intern",
+   "location": "Montreal, Canada",
+   "link": "https://apply.workable.com/tecsys/j/D61D5FB9AB",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Stripe",
+   "role": "\ud83d\udd25 Machine Learning Engineer Intern (Summer 2027)",
+   "location": "Toronto, ON",
+   "link": "https://stripe.com/jobs/search?gh_jid=8333122",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "TobogganLabs",
+   "role": "Data Science Intern",
+   "location": "Montreal, Canada",
+   "link": "https://job-boards.greenhouse.io/tobogganlabs/jobs/8012583003",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern (Summer 2027)",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10611",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "AI Software Engineering Co-op",
+   "location": "Toronto, Canada",
+   "link": "https://careers.qualcomm.com/careers/job/446721862429",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "AI Software Systems Co-op",
+   "location": "Toronto, Canada",
+   "link": "https://careers.qualcomm.com/careers/job/446721862430",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NUVACORE",
+   "role": "CPU Software Intern",
+   "location": "Markham, ON",
+   "link": "https://jobs.lever.co/nuvacore/f167579a-db4b-4f85-91b9-e0bfb444a37c/",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern, XSight",
+   "location": "Mississauga, Canada",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10611",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Ryan",
+   "role": "Software Engineer Intern",
+   "location": "North York, Canada",
+   "link": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Uber",
+   "role": "\ud83d\udd25 Software Engineering Intern",
+   "location": "Toronto, Canada",
+   "link": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304178",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Member Solutions",
+   "role": "Software Developer Intern",
+   "location": "Markham, Canada Remote Canada",
+   "link": "https://talentmanagementsolution.wd3.myworkdayjobs.com/Perseus-careers1/job/Markham-Ontario---CAN/Software-Developer-Intern_R53004",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Software Engineering Intern, Applications",
+   "location": "Vancouver, Canada",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Software Engineering Intern, Vehicle Controls",
+   "location": "Vancouver, Canada",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "AI and DSP Applications Engineer Intern (Summer 2027)",
+   "location": "Markham, ON",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721686396",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Nutanix",
+   "role": "Software Developer Co-op (Winter 2027)",
+   "location": "Vancouver, BC",
+   "link": "https://jobs.jobvite.com/nutanix/job/oiwZAfw7?nl=1&nl=1&fr=false",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "Applied AI Engineering Intern (Summer 2027)",
+   "location": "Vancouver, BC",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721678733",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Linux Engineer Intern",
+   "location": "Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Engineering-Intern_J000704371",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Linux Intern",
+   "location": "Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Intern_J000704370",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Intel",
+   "role": "Compiler Engineering Intern",
+   "location": "Toronto, ON",
+   "link": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Veeda AI",
+   "role": "Software Engineering Intern",
+   "location": "Toronto, Canada",
+   "link": "https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "AI and DSP Applications Engineer Intern",
+   "location": "Markham, Canada",
+   "link": "https://careers.qualcomm.com/careers/job/446721686396",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "KRAFTON",
+   "role": "UI Programming Intern",
+   "location": "Montreal, Canada",
+   "link": "https://job-boards.greenhouse.io/studiokraftonboard/jobs/8906470002",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Software Engineer Intern",
+   "location": "Kanata, Canada Ottawa, Canada",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704366",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Aptiv",
+   "role": "Linux Engineering Intern",
+   "location": "Kanata, Canada",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Engineering-Intern_J000704371",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Linux Intern",
+   "location": "Kanata, Canada",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Intern_J000704370",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "Applied AI Engineer Intern",
+   "location": "Markham, ON, Canada",
+   "link": "https://careers.qualcomm.com/careers/job/446721664194",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Cloud Administrator Intern",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Cloud-Administrator--Intern-_R10569",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Picton Mahoney Asset Management",
+   "role": "Data Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://pictonmahoney.bamboohr.com/careers/387",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "Machine Learning AISW Intern",
+   "location": "Markham, ON, Canada",
+   "link": "https://careers.qualcomm.com/careers/job/446721636765",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Citco",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "Machine Learning Compiler & Performance Engineering Intern",
+   "location": "Markham, Canada",
+   "link": "https://careers.qualcomm.com/careers/job/446721064018",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "Low Power AI Software Development Intern",
+   "location": "Markham, Canada",
+   "link": "https://careers.qualcomm.com/careers/job/446721143440",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Eaton",
+   "role": "C++ Developer Intern, Research & Development Engineering",
+   "location": "Brossard, QC, Canada",
+   "link": "https://eaton.eightfold.ai/careers/job/687239542740",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "TechInsights",
+   "role": "Software Development Co-op Student (Winter 2026)",
+   "location": "Ottawa, ON",
+   "link": "https://techinsights.applytojob.com/apply/3yhis78252/Software-Development-Coop-Student-Winter-2026",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tower Research Capital",
+   "role": "\ud83d\udd25 Machine Learning Intern",
+   "location": "Montreal, QC",
+   "link": "https://tower-research.com/open-positions/?gh_jid=7077280",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Manulife Financial",
+   "role": "Software Engineer Intern (Summer 2027)",
+   "location": "Waterloo, ON",
+   "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Waterloo-Ontario/Summer-Intern-2027---Software-Engineering_JR26081686-1",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Manulife Financial",
+   "role": "Software Engineer Intern (Summer 2027)",
+   "location": "Waterloo, ON",
+   "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_adminJobs/job/Waterloo-Ontario/Summer-Intern-2027---Software-Engineering--12-Months-_JR26091053-1",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern (Winter 2027)",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-MobiControl-Apple-HQ--January-2027-12-Months-_R10551-2",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern, SOTI MobiControl Apple HQ",
+   "location": "Mississauga, ON",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-MobiControl-Apple-HQ--January-2027-12-Months-_R10551-2",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Engineering Intern",
+   "location": "CAN Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineering-Intern_J000704383",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Engineer Intern",
+   "location": "CAN Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineer-Intern_J000704380",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Engineer Intern",
+   "location": "CAN Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineer-Intern_J000704376",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Software Engineer Intern",
+   "location": "CAN Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Software-Engineer-Intern_J000704375",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Databricks",
+   "role": "Software Engineer Intern (Summer 2027)",
+   "location": "Vancouver, BC",
+   "link": "https://www.databricks.com/company/careers/university-recruiting---engineering/software-engineering-intern-2027-6865687002",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Engineer Intern",
+   "location": "Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineering-Intern_J000704383",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Engineer Intern",
+   "location": "Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineer-Intern_J000704376",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Software Engineer Intern",
+   "location": "Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704381",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Engineer Intern",
+   "location": "Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineer-Intern_J000704380",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Software Engineer Intern",
+   "location": "Kanata, ON",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Software-Engineer-Intern_J000704375",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Magnet Forensics",
+   "role": "Software Developer Co-op (Winter 2027)",
+   "location": "Waterloo, ON / Ottawa, ON",
+   "link": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52/",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Equitable Bank",
+   "role": "Software Engineer Intern (Winter 2027)",
+   "location": "Toronto, ON",
+   "link": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3/",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tenstorrent",
+   "role": "AI Software Intern",
+   "location": "Toronto, Canada",
+   "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tenstorrent",
+   "role": "AI Software Intern, Cloud, Infrastructure & Data Centre Deployment",
+   "location": "Toronto, Canada",
+   "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "CAE",
+   "role": "Full Stack Developer Intern, Training Center Operations Experience",
+   "location": "Montreal, Canada",
+   "link": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Dveloppeur-Full-Stack_123907-1",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Pinterest",
+   "role": "Machine Learning Intern",
+   "location": "Toronto, ON",
+   "link": "https://www.pinterestcareers.com/jobs/?gh_jid=8138080",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Pinterest",
+   "role": "Software Engineering Intern",
+   "location": "Toronto, ON",
+   "link": "https://www.pinterestcareers.com/jobs/8138039/software-engineering-intern-2027-toronto/?gh_jid=8138039",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Kinaxis",
+   "role": "Intern Developer, AI Solutions (Winter 2027)",
+   "location": "Ottawa, ON",
+   "link": "https://careers-kinaxis.icims.com/jobs/35343/intern-developer%2c-ai-solutions/job",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Electronic Arts",
+   "role": "Software Engineer Intern",
+   "location": "Vancouver, BC",
+   "link": "https://jobs.ea.com/en_US/careers/JobDetail/Software-Engineer-Intern/216227",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "DotDash Meredith",
+   "role": "Cloud Platform Engineering Intern",
+   "location": "Edmonton, Canada Remote Canada",
+   "link": "https://meredith.wd5.myworkdayjobs.com/EXT/job/Edmonton-AB---10160-103-St-NW/Cloud-Platform-Engineering-Intern_JR15684",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "L3Harris Technologies",
+   "role": "Software Engineer Co-op",
+   "location": "Waterdown, ON",
+   "link": "https://jobs.l3harris.com/job/Waterdown-Software-Engineering-Co-Op-%28Waterdown,-CAN%29-ON-L9H-0C5/1432400300/?ats=successfactors",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Amazon",
+   "role": "\ud83d\udd25 Software Development Engineer Intern",
+   "location": "Vancouver, BC",
+   "link": "https://amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "Low Power AI Software Development Internship",
+   "location": "Markham, ON",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721143440",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Amazon",
+   "role": "Software Development Engineer Intern",
+   "location": "Vancouver, Canada",
+   "link": "https://amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tower Research Capital",
+   "role": "\ud83d\udd25 Software Developer Intern",
+   "location": "Montreal, QC",
+   "link": "https://www.tower-research.com/open-positions/?gh_jid=8212179",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Microsoft",
+   "role": "Software Engineer Intern",
+   "location": "Vancouver, BC",
+   "link": "https://apply.careers.microsoft.com/careers/job/1970393556991773?hl=en",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "Sensors Subsystem Engineering Intern, Low-Power AI, Audio",
+   "location": "Markham, ON",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721109229",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "L3Harris Technologies",
+   "role": "Full Stack Developer Co-op",
+   "location": "Waterdown, ON",
+   "link": "https://jobs.l3harris.com/job/Niagara-on-the-Lake-Full-Stack-Developer-Co-op-1-ON/1430141300/?ats=successfactors",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "DoorDash",
+   "role": "\ud83d\udd25 Software Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://job-boards.greenhouse.io/doordashcanada/jobs/8170944",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "Machine Learning Compiler & Performance Engineering Intern",
+   "location": "Markham, ON",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721064018",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Amazon",
+   "role": "\ud83d\udd25 Machine Learning Systems Software Development Engineer Intern, Annapurna Labs",
+   "location": "Toronto, ON",
+   "link": "https://amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Machine Learning",
+   "location": "Toronto, ON",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Fullstack",
+   "location": "Toronto, ON",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Data Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Data Science Intern, Algorithms",
+   "location": "Toronto, ON",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Data Engineer Intern",
+   "location": "Toronto, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Backend",
+   "location": "Montreal, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft?notFound=8796054002",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Machine Learning",
+   "location": "Toronto, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Backend",
+   "location": "Toronto, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Fullstack",
+   "location": "Toronto, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Amazon",
+   "role": "Machine Learning Systems Software Development Engineer Intern, Annapurna Labs",
+   "location": "Toronto, Canada",
+   "link": "https://amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Intel",
+   "role": "AI and Compiler Engineering Graduate Intern",
+   "location": "Remote, Canada",
+   "link": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Virtual-Canada/AI-and-Compiler-Engineering-Graduate-Intern_JR0286850",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Grass Valley",
+   "role": "Software Development Intern",
+   "location": "Montreal, QC",
+   "link": "https://grassvalley.applytojob.com/apply/r0V942NWEh/Stagiaire-Dveloppement-De-Logiciel-C-Intern-Software-Development-C",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Kinaxis",
+   "role": "Developer Intern, AI Solutions",
+   "location": "Ottawa, ON",
+   "link": "https://careers-kinaxis.icims.com/jobs/35343/job?mobile=true&needsRedirect=false",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Atlassian",
+   "role": "\ud83d\udd25 Software Engineer Intern",
+   "location": "Burnaby, BC / Vancouver, BC / Richmond, BC",
+   "link": "https://campus-globalcareers-atlassian.icims.com/jobs/26275/software-engineer-intern%2c-2027-canada/job",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Stripe",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://stripe.com/jobs/search?gh_jid=8130805",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Zip",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://jobs.ashbyhq.com/zip/2bc7327b-1c06-418a-beeb-bec1dd70480e/",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "DRW",
+   "role": "Software Developer Intern",
+   "location": "Montr\u00e9al",
+   "link": "https://www.drw.com/500",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Georgian Partners Growth",
+   "role": "AI/ML Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab/",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Databricks",
+   "role": "Software Engineering Intern (2027)",
+   "location": "Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada",
+   "link": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "TELUS Digital",
+   "role": "Software Engineering Intern Co-op",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Steel",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c/application?embed=true&utm_source=Simplify&ref=Simplify",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Databricks",
+   "role": "\ud83d\udd25 Software Engineer Intern",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://boards.greenhouse.io/embed/job_app?token=6865687002&utm_source=Simplify&ref=Simplify",
+   "source": "Bobwillrule Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Proofpoint",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON, Canada, Pittsburgh, PA, Draper, UT",
+   "link": "https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Draper-UT/Software-Engineer-Intern_R15093",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Hammond Power Solutions",
+   "role": "Simulation Platform Developer Co-op",
+   "location": "Guelph, ON, Canada",
+   "link": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Hammond Power Solutions",
+   "role": "Software Developer \u2013 AI Co-op",
+   "location": "Guelph, ON, Canada",
+   "link": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=2c69a2b5-1c1a-42cf-8ade-e9c1e0822ab6",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Agentic AI Engineer Intern - Summer 2027",
+   "location": "Canada, Santa Clara, CA, United States",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Agentic-AI-Engineer-Intern---Summer-2027_JR2028524",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "4AG Robotics",
+   "role": "Robotics Software Co-op",
+   "location": "Salmon Arm, BC, Canada",
+   "link": "https://ats.rippling.com/4ag/jobs/216e770d-264b-49bf-a67f-e87130de2077",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Analysis Group",
+   "role": "Data Science Intern",
+   "location": "Montreal, QC, Canada",
+   "link": "https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job?mobile=true&needsRedirect=false",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Helcim",
+   "role": "Software Intern",
+   "location": "Calgary, AB, Canada",
+   "link": "https://helcim.careers.hibob.com/jobs/dceff776-a311-4c0f-80e4-c93f6a5ab314",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Software Engineer Intern - AI Inference Systems",
+   "location": "Canada, Remote in Canada",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Software-Engineering-Intern--AI-Inference-Systems---Summer-2027_JR2030447",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern - Full-Stack Development",
+   "location": "Mississauga, ON, Canada",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Full-Stack-Development--May-2027---12-months-_R10748",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "TMX Group",
+   "role": "Developer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://tmx.wd3.myworkdayjobs.com/TMX_Careers/job/Toronto---100-Adelaide-St-W/Student-Intern--Developer_R-6770",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Magna",
+   "role": "AI Vision & Machine Learning Co-op",
+   "location": "Brampton, ON, Canada",
+   "link": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Deep Learning Software Engineer Intern",
+   "location": "Toronto, ON, Canada, Canada, Remote in Canada",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Canada-Toronto/Deep-Learning-Software-Engineering-Intern---Summer-2027_JR2028999-1",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Wayve",
+   "role": "Spatial AI Intern",
+   "location": "Sunnyvale, CA, Vancouver, BC, Canada",
+   "link": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d/application?embed=true",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "KPMG",
+   "role": "AI Builder Intern/Co-op",
+   "location": "Montreal, QC, Canada, Toronto, ON, Canada, Calgary, AB, Canada +1 more",
+   "link": "https://careers.kpmg.ca/jobs/38679?icims=1&lang=en-us",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "AI and Quant Devtech Engineering Intern",
+   "location": "Canada, Santa Clara, CA, United States",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-and-Quant-DevTech-Engineering-Intern---Summer-2027_JR2030517",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Developer Technology Intern",
+   "location": "Canada, Santa Clara, CA, United States",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Finance AI Engineer Intern",
+   "location": "Canada, Santa Clara, CA, United States",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Software Engineer Intern - Simulation Technology",
+   "location": "Canada, Santa Clara, CA, United States",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern",
+   "location": "Mississauga, ON, Canada",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10735",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Brave",
+   "role": "Software Development Intern - Web3 Core",
+   "location": "Remote in Canada",
+   "link": "https://job-boards.greenhouse.io/brave/jobs/8412532",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern",
+   "location": "Mississauga, ON, Canada",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027-12-Months-_R10703-2",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Dometic",
+   "role": "Product Designer Co-op - Software",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://edometic.rec.pro.ukg.net/DOM1500DOCO/JobBoard/1883c52c-7f1b-4c5d-97a8-113c61f2f7ad/OpportunityDetail?opportunityId=69fda379-1792-4110-8b62-200e8b7e75fe",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Honeywell Aerospace",
+   "role": "Artificial Intelligence Engineer Intern",
+   "location": "Kanata, Ottawa, ON, Canada",
+   "link": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/job/127878",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Meridian Credit Union",
+   "role": "Data and Artificial Intelligence Student Intern",
+   "location": "Etobicoke, ON, Canada, St. Catharines, ON, Canada",
+   "link": "https://recruiting.ultipro.ca/MER5001MCUL/JobBoard/6c1f133f-d0ac-48cd-a17d-bc54fe044ce3/OpportunityDetail?opportunityId=ea375757-76a7-4b9e-81d0-478ed7beb2e1",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Pason Systems",
+   "role": "Software Developer Intern - Datahub",
+   "location": "Calgary, AB, Canada",
+   "link": "https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail?opportunityId=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Canadian Solar",
+   "role": "Data Engineer Intern",
+   "location": "Kitchener, ON, Canada",
+   "link": "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "EUNA Solutions",
+   "role": "Associate AI-Enablement Developer Co-op",
+   "location": "Oakville, ON, Canada",
+   "link": "https://euna.bamboohr.com/careers/822/",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Georgian Partners Growth",
+   "role": "Physical AI and Robotics Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://jobs.ashbyhq.com/georgian/62da47ff-0424-4e28-bffa-cff0de8ca228/application?embed=true",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Horizon Trading Solutions",
+   "role": "Java Developer Intern",
+   "location": "Montreal, QC, Canada, Paris, France, Nantes, France +2 more",
+   "link": "https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011266101",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Horizon Trading Solutions",
+   "role": "Java Developer Intern",
+   "location": "Montreal, QC, Canada",
+   "link": "https://job-boards.eu.greenhouse.io/horizontradingsolutions/jobs/5011271101",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern",
+   "location": "Mississauga, ON, Canada",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10718",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "GPU Compiler Development Intern - Interim Engineering Intern - HW",
+   "location": "Markham, ON, Canada",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446722198182",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Roblox",
+   "role": "Software Engineer Intern - Engine",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SSI",
+   "role": "Software Developer Co-op",
+   "location": "Victoria, BC, Canada",
+   "link": "https://ssicorporate.bamboohr.com/careers/101/",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Angel Host",
+   "role": "AI Product Engineer Intern Co-op",
+   "location": "Montreal, QC, Canada",
+   "link": "https://angelhost.bamboohr.com/careers/123/",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Birdseye Security Solutions",
+   "role": "Software Developer Intern",
+   "location": "Mississauga, ON, Canada",
+   "link": "https://birdseyeaccount.bamboohr.com/careers/286/",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "AI/Machine Learning Intern - Interim Engineering Intern - SW",
+   "location": "Markham, ON, Canada",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446722176432",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Ciena",
+   "role": "AI/ML Layout Engineering Intern",
+   "location": "Ottawa, ON, Canada",
+   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Ottawa/AI-ML-Layout-Engineering-Intern--Winter-2027-_R032102",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Performance Engineering Intern - Platform Performance and Power",
+   "location": "Canada, Santa Clara, CA, United States",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Performance-Engineering-Intern--Platform-Performance-and-Power----Spring-2027_JR2029541",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern",
+   "location": "Mississauga, ON, Canada",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern--May-2027---12-months-_R10677",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Brave",
+   "role": "Software Engineer Intern",
+   "location": "Remote in Canada",
+   "link": "https://job-boards.greenhouse.io/brave/jobs/8360001",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Acumatica",
+   "role": "Developer Intern",
+   "location": "Montreal, QC, Canada",
+   "link": "https://jobs.smartrecruiters.com/Acumatica/744000159911799",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "BiblioCommons",
+   "role": "Junior Full-Stack Engineer Intern",
+   "location": "Ontario, Canada",
+   "link": "https://volarisgroup.wd3.myworkdayjobs.com/BiblioCommons/job/Canada---Ontario/PEY---Junior-Fullstack-Engineer_R72454",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "BiblioCommons",
+   "role": "Junior Full-Stack Engineer Intern",
+   "location": "Ontario, Canada",
+   "link": "https://volarisgroup.wd3.myworkdayjobs.com/BiblioCommons/job/Canada---Ontario/PEY---Junior-Fullstack-Engineer_R72456",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "DataVisor",
+   "role": "Software Engineer Intern",
+   "location": "Remote in Canada",
+   "link": "https://apply.workable.com/datavisor-jobs/j/2FB6A93BF6/apply",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern",
+   "location": "Mississauga, ON, Canada",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---Android--May-2027---12-Months-_R10650",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Deep Learning Scientist Intern - LLM, Multimodal and Agentic AI",
+   "location": "Canada, Santa Clara, CA, United States",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Deep-Learning-Scientist-Intern--LLM--Multimodal-and-Agentic-AI---Summer-2027_JR2027548",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Ciena",
+   "role": "Software Developer Co-op Intern",
+   "location": "Remote in Canada, Qu\u00e9bec City, QC, Canada",
+   "link": "https://ciena.wd5.myworkdayjobs.com/Careers/job/Quebec/Stagiaire-en-dveloppement-logiciel---Software-developer-Intern-Co-op_R032046",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Math Libraries Intern",
+   "location": "Canada, Santa Clara, CA, United States",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Math-Libraries-Intern--cuEST---Summer-2027_JR2028449",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Stripe",
+   "role": "Machine Learning Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://stripe.com/jobs/search?gh_jid=8333122",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Ryan",
+   "role": "Software Engineer Intern",
+   "location": "North York, ON, Canada",
+   "link": "https://ryan.wd1.myworkdayjobs.com/RyanCareers/job/Summer-2027-Intern--Software-Engineering_R0020806-1",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern",
+   "location": "Mississauga, ON, Canada",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-XSight--May-2027-12-Months-_R10611",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Uber",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/304178",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Software Engineer Intern",
+   "location": "Kanata, Ottawa, ON, Canada",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704364",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Software Engineer Intern",
+   "location": "Kanata, Ottawa, ON, Canada",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704365",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Software Engineer Intern",
+   "location": "Kanata, Ottawa, ON, Canada",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704366",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Kinaxis",
+   "role": "Full Stack Developer Intern - C#",
+   "location": "Ottawa, ON, Canada",
+   "link": "https://kinaxis.jibeapply.com/jobs/35343?icims=1",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Software Engineer Intern - Connected Systems",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec/application?embed=true",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "TELUS Digital",
+   "role": "Software Engineering Intern Co-op",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2/application?embed=true",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Linux Engineer Intern",
+   "location": "Kanata, Ottawa, ON, Canada",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Engineering-Intern_J000704371",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Linux Intern",
+   "location": "Kanata, Ottawa, ON, Canada",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Linux-Intern_J000704370",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Intel",
+   "role": "Compiler Engineering Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://intel.wd1.myworkdayjobs.com/en-us/external/job/Canada-Toronto/Compiler-Engineering-Graduate-Intern_JR0287933",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "KRAFTON",
+   "role": "UI Programming Intern",
+   "location": "Montreal, QC, Canada",
+   "link": "https://job-boards.greenhouse.io/studiokraftonboard/jobs/8906470002",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Qualcomm",
+   "role": "AI and DSP Applications Engineer Intern",
+   "location": "Markham, ON, Canada",
+   "link": "https://qualcomm.eightfold.ai/careers/job/446721686396",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Veeda AI",
+   "role": "Software Engineering Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://jobs.ashbyhq.com/veeda-ai/84dfad5c-d790-4c4a-9411-40b676b1abbb/application?embed=true",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Hitachi",
+   "role": "AI Intern Supply Chain",
+   "location": "Toronto, ON, Canada",
+   "link": "https://hitachi.wd1.myworkdayjobs.com/hitachi/job/Toronto-Ontario-Canada/AI-Intern--Supply-Chain--Winter-2027--12months-_R0145043",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Steel",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://jobs.ashbyhq.com/steel/5fbdbebf-ddb2-4264-a941-3ab6d475208c/application?embed=true",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Citco",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18964",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Capital de Recherche Tower",
+   "role": "Machine Learning Intern",
+   "location": "Montreal, QC, Canada",
+   "link": "https://www.tower-research.ca/postes-vacants/?gh_jid=8286965",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "TechInsights",
+   "role": "Software Development Co-op Student",
+   "location": "Ottawa, ON, Canada",
+   "link": "https://techinsights.applytojob.com/apply/3yhis78252/Software-Development-Coop-Student-Winter-2026",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tower Research Capital",
+   "role": "Machine Learning Intern",
+   "location": "Montreal, QC, Canada",
+   "link": "https://www.tower-research.com/open-positions/?gh_jid=7077280",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SOTI",
+   "role": "Software Developer Intern",
+   "location": "Mississauga, ON, Canada",
+   "link": "https://soti.wd3.myworkdayjobs.com/SOTI-Next-Gen/job/Mississauga-Canada--Meadowvale-Office-HQ/Software-Developer-Intern---SOTI-MobiControl-Apple-HQ--January-2027-12-Months-_R10551-2",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Engineer Intern",
+   "location": "Kanata, Ottawa, ON, Canada",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineer-Intern_J000704376",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Engineer Intern",
+   "location": "Kanata, Ottawa, ON, Canada",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineer-Intern_J000704380",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Engineer Intern",
+   "location": "Kanata, Ottawa, ON, Canada",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Engineering-Intern_J000704383",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Software Engineer Intern",
+   "location": "Kanata, Ottawa, ON, Canada",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Cloud-Software-Engineer-Intern_J000704375",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Aptiv",
+   "role": "Cloud Software Engineer Intern",
+   "location": "Kanata, Ottawa, ON, Canada",
+   "link": "https://aptiv.wd5.myworkdayjobs.com/aptiv_careers/job/CAN-Kanata-2-ON---WR/Engineering-Intern_J000704381",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Magnet Forensics",
+   "role": "Software Developer Co-op",
+   "location": "Ontario, Canada, Waterloo, ON, Canada, Ottawa, ON, Canada",
+   "link": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52/apply",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Workday",
+   "role": "Machine Learning Engineer Intern",
+   "location": "Toronto, ON, Canada, Vancouver, BC, Canada",
+   "link": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Machine-Learning-Engineer-Intern_JR-0110806",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Workday",
+   "role": "Software Development Engineer Intern",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://workday.wd5.myworkdayjobs.com/Workday_Early_Career/job/Canada-BC-Vancouver/Software-Development-Engineer-Intern_JR-0110807",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Equitable Bank",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3/apply",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tenstorrent",
+   "role": "AI Software Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "CAE",
+   "role": "Full Stack Developer Intern - Training Center Operations Experience",
+   "location": "Montreal, QC, Canada",
+   "link": "https://cae.wd3.myworkdayjobs.com/career/job/Montreal-St-Laurent/Stagiaire---Dveloppeur-Full-Stack_123907-1",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Pinterest",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://www.pinterestcareers.com/jobs/?gh_jid=8138039",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Stripe",
+   "role": "Data Scientist Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://stripe.com/jobs/search?gh_jid=8194285",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "The Home Depot",
+   "role": "AI Machine Learning Developer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPORT-CENTER---7000/Intern--AI-Machine-Learning-Developer_Req195010",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Electronic Arts",
+   "role": "AI Engineer Intern - AI Platform",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://jobs.ea.com/en_US/careers/JobDetail/AI-Engineer-Intern/216223",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Amazon",
+   "role": "Software Development Engineer Intern - Summer 2027",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Capital de Recherche Tower",
+   "role": "Software Developer Intern",
+   "location": "Montreal, QC, Canada",
+   "link": "https://www.tower-research.ca/postes-vacants/?gh_jid=8212194",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tower Research Capital",
+   "role": "Software Developer Intern",
+   "location": "Montreal, QC, Canada",
+   "link": "https://www.tower-research.com/open-positions/?gh_jid=8212179",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "DoorDash",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://job-boards.greenhouse.io/doordashcanada/jobs/8170944",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "L3Harris Technologies",
+   "role": "Full Stack Developer Co-op",
+   "location": "Waterdown, Hamilton, ON, Canada",
+   "link": "https://jobs.l3harris.com/job/Niagara-on-the-Lake-Full-Stack-Developer-Co-op-1-ON/1430141300/?ats=successfactors",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "BDO Canada",
+   "role": "Full-Stack Developer Co-op Intern",
+   "location": "Toronto, ON, Canada, Oakville, ON, Canada, Ottawa, ON, Canada",
+   "link": "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Full-Stack-Developer--January-2027-_JR7057",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Amazon",
+   "role": "Machine Learning Systems Software Development Engineer Intern - Annapurna Labs",
+   "location": "Toronto, ON, Canada",
+   "link": "https://amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Data Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Data Science Intern - Algorithms",
+   "location": "Toronto, ON, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern - Fullstack",
+   "location": "Toronto, ON, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern - Machine Learning",
+   "location": "Toronto, ON, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Kinaxis",
+   "role": "Developer Intern - AI Solutions",
+   "location": "Ottawa, ON, Canada",
+   "link": "https://careers-kinaxis.icims.com/jobs/35343/job?mobile=true&needsRedirect=false",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Atlassian",
+   "role": "Software Engineer Intern",
+   "location": "Burnaby, BC, Canada, Vancouver, BC, Canada, Richmond, BC, Canada",
+   "link": "https://campus-globalcareers-atlassian.icims.com/jobs/26275/software-engineer-intern%2c-2027-canada/job",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Stripe",
+   "role": "Software Engineer Intern - Summer or Winter",
+   "location": "Toronto, ON, Canada",
+   "link": "https://stripe.com/jobs/search?gh_jid=8130805",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "GIRO",
+   "role": "Software Developer Intern - Algorithms and Operations Research",
+   "location": "Montreal, QC, Canada",
+   "link": "https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-logiciel--Algorithmes-et-recherche-oprationnelle-_R-100000314",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "CCLIM - Quantitative Equity",
+   "role": "Quantitative Equity Developer Intern",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://cclim.cclgroup.com/q/current-openings/posting/?gh_jid=4383943009",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Google",
+   "role": "Software Developer Intern",
+   "location": "Montreal, QC, Canada, Toronto, ON, Canada, Waterloo, ON, Canada",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/112518690523488966",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "NVIDIA",
+   "role": "Software Engineering Intern",
+   "location": "Canada, Santa Clara, CA",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "ResponsiveAds",
+   "role": "Full-Stack Developer Intern - ResponsiveAds - Studio 4",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://apply.workable.com/responsiveads-inc/j/493EAC12D6/apply",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "InstaLILY",
+   "role": "Software Engineer 1 Co-op",
+   "location": "Toronto, ON, Canada",
+   "link": "https://job-boards.greenhouse.io/instalilyai/jobs/4342089009",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Georgian Partners Growth",
+   "role": "AI/ML Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://jobs.ashbyhq.com/georgian/2ae71a4b-dd9d-4068-8ef2-81351ee74cab/application?embed=true",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "ShyftLabs",
+   "role": "AI Engineer Intern",
+   "location": "Toronto, ON, Canada",
+   "link": "https://jobs.lever.co/shyftlabs/4f389ea7-9b98-4ed0-99c2-b25ea8cc2dcd/apply",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Human Computer Lab",
+   "role": "Software/ML Engineering Intern",
+   "location": "Toronto, ON, Canada, SF",
+   "link": "https://jobs.ashbyhq.com/human-computer-lab/7d13ae27-1f02-4d9b-8d39-e3d9d67df705/application",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Huawei",
+   "role": "Engineer Intern - AI",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://huaweicanada.recruitee.com/o/intern-engineer-ai",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Huawei",
+   "role": "Software Engineer Co-op - AI Software Engineering",
+   "location": "Markham, ON, Canada",
+   "link": "https://huaweicanada.recruitee.com/o/co-op-engineer-ai-software-engineering",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "TribalScale",
+   "role": "Agile Software Engineer Co-op",
+   "location": "Toronto, ON, Canada",
+   "link": "https://job-boards.greenhouse.io/tribalscale/jobs/4687337006",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Magna",
+   "role": "Junior Full Stack Developer Co-op",
+   "location": "Oakville, ON, Canada",
+   "link": "https://wd3.myworkdaysite.com/recruiting/magna/Magna/job/Milton-Ontario-CA/Junior-Full-Stack-Developer-Coop_R00244793",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Nuclear Promise X",
+   "role": "Software Developer Intern - Digital Transformation",
+   "location": "Canada",
+   "link": "https://jobs.ashbyhq.com/NPX/048ca8da-bfb9-4454-8147-ac9497629634/application",
+   "source": "frogg Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Brookfield",
+   "role": "Artificial Intelligence Intern - Renewable Power & Transition",
+   "location": "Toronto, ON, Canada, NYC",
+   "link": "https://brookfield.wd5.myworkdayjobs.com/brookfieldprivate/job/New-York-New-York/Artificial-Intelligence-Intern--Renewable-Power---Transition_R2048741",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Corpay",
+   "role": "Software Developer Co-op",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://corpay.wd103.myworkdayjobs.com/en-US/ext_001/job/Vancouver---Parking/Software-Developer--Co-op-_R05866",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Acceldata",
+   "role": "Software Engineering Co-op",
+   "location": "Kitchener, ON, Canada",
+   "link": "https://jobs.lever.co/acceldata/3b6d3dfe-5e49-41c9-98a5-f732fa63fdf4/apply",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Huawei",
+   "role": "Engineer-Mobile AI Co-op",
+   "location": "Markham, ON, Canada",
+   "link": "https://huaweicanada.recruitee.com/o/co-op-engineer-mobile-ai",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Squarepoint Capital",
+   "role": "Software Developer Intern",
+   "location": "Montreal, QC, Canada",
+   "link": "https://boards.greenhouse.io/embed/job_app?token=7905463",
+   "source": "frogg Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Zynga Early Careers",
+   "role": "Software Engineering Intern",
+   "location": "Toronto, Canada",
+   "link": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6261014004?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Zynga Early Careers",
+   "role": "Software Engineering Intern",
+   "location": "Toronto, Canada",
+   "link": "https://job-boards.greenhouse.io/zyngaearlycareers/jobs/6264896004?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Tenstorrent University Jobs",
+   "role": "Systems Intern - Validation, Software, Design, Architecture & Packaging (Canada)",
+   "location": "Toronto, Ontario, Canada Toronto, Ontario, Canada Vancouver, British Columbia, Canada",
+   "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tenstorrent University Jobs",
+   "role": "AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (Canada)",
+   "location": "Toronto, Ontario, Canada",
+   "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tenstorrent University Jobs",
+   "role": "AI Software Intern (Canada)",
+   "location": "Toronto, Ontario, Canada",
+   "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Realmalliance",
+   "role": "Software Engineer - Intern",
+   "location": "Remote, Canada",
+   "link": "https://jobs.ashbyhq.com/realmalliance/a8a2f78e-1c28-4b52-a77a-c2b2ad9b7a8a?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "G-P",
+   "role": "Software Engineering Intern (6-Month Placement: January \u2013 June 2027)",
+   "location": "Ireland (Remote-First), Canada",
+   "link": "https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Cresta",
+   "role": "Software Engineer Intern",
+   "location": "Toronto Canada",
+   "link": "https://job-boards.greenhouse.io/cresta/jobs/4123841008?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Cresta",
+   "role": "Product Design Intern for AI and Human Agents Platform",
+   "location": "Toronto, Canada",
+   "link": "https://job-boards.greenhouse.io/cresta/jobs/4476000008?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Cresta",
+   "role": "Machine Learning Engineering Intern",
+   "location": "Toronto, Canada (Hybrid)",
+   "link": "https://job-boards.greenhouse.io/cresta/jobs/4123863008?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Cresta",
+   "role": "Forward Deployed Engineering Intern (AI Agent)",
+   "location": "Toronto, Canada (Hybrid)",
+   "link": "https://job-boards.greenhouse.io/cresta/jobs/5106468008?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivianvw.tech",
+   "role": "Software Engineering Intern - Vehicle Controls (Summer 2027)",
+   "location": "Vancouver, British Columbia",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivianvw.tech",
+   "role": "Software Engineering Intern - Connected Systems (Summer 2027)",
+   "location": "Vancouver, British Columbia",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivianvw.tech",
+   "role": "Software Engineering Intern - Applications (Summer 2027)",
+   "location": "Vancouver, British Columbia Toronto, Ontario",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivianvw.tech",
+   "role": "Software Engineering Intern - Vehicle Controls (January - August 2027)",
+   "location": "Vancouver, British Columbia",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/e00c49b7-44c1-4f0c-af3c-2c7a7402185b?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivianvw.tech",
+   "role": "Software Engineering Intern - Applications, Infotainment & Mobile (January - August 2027)",
+   "location": "Vancouver, British Columbia Toronto, Ontario",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/bc8e38eb-b68c-4234-a06a-99875df7d600?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)",
+   "location": "Toronto, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8802332002?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Fullstack (Summer 2027 - Toronto)",
+   "location": "Toronto, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8797859002?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Backend (Summer 2027 - Toronto)",
+   "location": "Toronto, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8767710002?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Backend (Summer 2027 - Montreal)",
+   "location": "Montreal, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8796054002?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Data Science Intern, Algorithms (Summer 2027 - Toronto)",
+   "location": "Toronto, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8767697002?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Data Engineer Intern (Summer 2027)",
+   "location": "Toronto, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8797376002?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Khan Academy",
+   "role": "Software Engineer Intern (Summer 2027)",
+   "location": "Remote (US + Canada Only)",
+   "link": "https://job-boards.greenhouse.io/khanacademy/jobs/8250259?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Jobgether",
+   "role": "Software Engineer Co-op, Agents",
+   "location": "Canada",
+   "link": "https://jobs.lever.co/jobgether/07524e6d-3d39-4700-bc0c-62f3aa735ff6?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "BCI",
+   "role": "Software Engineer Co-op",
+   "location": "Victoria, BC",
+   "link": "https://bci.wd10.myworkdayjobs.com/BCI_Careers/job/Victoria-BC/Investment-Tech-Data---Analytics----Software-Engineer-Co-op-Internship--Winter-2027-or-Winter---Summer-2027-_JR101596?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "BCI",
+   "role": "AI and Automation Engineer Co-op",
+   "location": "Victoria, BC",
+   "link": "https://bci.wd10.myworkdayjobs.com/BCI_Careers/job/Victoria-BC/AI-and-Automation-Engineer-Co-op-Internship--Winter---Summer-2027-_JR101597-1?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "TRC",
+   "role": "Software Engineering Intern",
+   "location": "Calgary, AB",
+   "link": "https://careers.trccompanies.com/jobs/26840?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tower Research Capital",
+   "role": "Software Developer Intern",
+   "location": "Montreal, QC",
+   "link": "https://tower-research.com/open-positions/?gh_jid=8212179&utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Superhuman",
+   "role": "Software Engineering Intern",
+   "location": "Toronto, ON",
+   "link": "https://jobs.ashbyhq.com/Superhuman%20Platform%20Inc/5f1f25ee-709d-4ae0-ada4-d1f243bde89c?embed=true&locationId=6fdca225-8fb8-4be9-90df-0e1ab8999c56&ref=Simplify&utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Doordash",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://job-boards.greenhouse.io/doordashcanada/jobs/8170944?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Stripe",
+   "role": "Software Engineer Intern",
+   "location": "Toronto, ON",
+   "link": "https://stripe.com/careers/listing/software-engineer-intern-summer-or-winter/8130805?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "SECURE",
+   "role": "Software Developer Intern",
+   "location": "Calgary, AB",
+   "link": "https://careers-canada-secure.icims.com/jobs/1934/software-developer---intern/job?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Nvidia",
+   "role": "Software Engineering Intern",
+   "location": "Canada",
+   "link": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/NVIDIA-2027-Internships--Software-Engineering_JR2023495?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Atlassian",
+   "role": "Software Engineer Intern",
+   "location": "Canada",
+   "link": "https://campus-globalcareers-atlassian.icims.com/jobs/26275/software-engineer-intern%2c-2027-canada/job?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "AMD",
+   "role": "Software Engineering Intern/ Co-Op",
+   "location": "Calgary, AB Vancouver, BC Markham, ON",
+   "link": "https://careers.amd.com/careers-home/jobs/91366?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "AMD",
+   "role": "Software Engineering Intern/Co-Op",
+   "location": "Markham, ON",
+   "link": "https://careers.amd.com/careers-home/jobs/91359?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Manulife John Hancock",
+   "role": "Summer Intern 2027 - Software Engineering",
+   "location": "Toronto, ON",
+   "link": "https://manulife.wd3.myworkdayjobs.com/en-US/MFCJH_Jobs/job/Toronto-Ontario/Summer-Intern-2027---Software-Engineering_JR26081684?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "KPMG",
+   "role": "Software Developer - Co-op & Intern",
+   "location": "Toronto, ON",
+   "link": "https://careers.kpmg.ca/students/jobs/33306?lang=en-us&utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Google",
+   "role": "Software Developer Intern",
+   "location": "Waterloo, ON Montreal, QC Toronto, ON",
+   "link": "https://www.google.com/about/careers/applications/jobs/results/76982475250639558-software-developer-intern-bs-summer-2027?utm_source=michellesinternshiplist",
+   "source": "michelleokolie Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "BMO",
+   "role": "Data Scientist Intern, Summer 2027 (Co-op/Internship) - 4 months",
+   "location": "Toronto, ON, CAN",
+   "link": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703",
+   "source": "HansonChen06 Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "BMO",
+   "role": "Junior Mainframe Developer, Summer 2027 (Co-op/Internship) - 4 Months",
+   "location": "Toronto, ON, CAN",
+   "link": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620",
+   "source": "HansonChen06 Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "BMO",
+   "role": "Junior Software Developer, Summer 2027 (Co-op/Internship) - 4 Months",
+   "location": "Toronto, ON, CAN",
+   "link": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562",
+   "source": "HansonChen06 Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "BMO",
+   "role": "Junior Software Developer, Summer 2027 (Co-op/Internship) - 8 Months",
+   "location": "Toronto, ON, CAN",
+   "link": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565",
+   "source": "HansonChen06 Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "BMO",
+   "role": "Software Developer, Summer 2027 (Co-op/Internship) - 12 Months",
+   "location": "Toronto, ON, CAN",
+   "link": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----12-Months_R260031602",
+   "source": "HansonChen06 Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "BMO",
+   "role": "Software Developer, Summer 2027 (Co-op/Internship) - 4 Months",
+   "location": "Toronto, ON, CAN",
+   "link": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568",
+   "source": "HansonChen06 Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "BMO",
+   "role": "Software Developer, Summer 2027 (Co-op/Internship) - 8 Months",
+   "location": "Toronto, ON, CAN",
+   "link": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597",
+   "source": "HansonChen06 Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Magnet Forensics",
+   "role": "Software Developer Co-op (Winter 2027)",
+   "location": "Waterloo / Ottawa / Ontario",
+   "link": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52",
+   "source": "HansonChen06 Canada",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Data Engineering Intern - AI & Analytics (May - December 2027)",
+   "location": "Toronto, Ontario",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083",
+   "source": "HansonChen06 Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Software Engineering Intern - Applications, Infotainment & Mobile (May - December 2027)",
+   "location": "Vancouver, British Columbia; Toronto, Ontario",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b",
+   "source": "HansonChen06 Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Software Engineering Intern - Connected Systems (May - December 2027)",
+   "location": "Vancouver, British Columbia",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec",
+   "source": "HansonChen06 Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Software Engineering Intern - Vehicle Controls (May - December 2027)",
+   "location": "Vancouver, British Columbia",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0",
+   "source": "HansonChen06 Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tenstorrent University",
+   "role": "AI Software Intern (Canada)",
+   "location": "Toronto, Ontario, Canada",
+   "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007",
+   "source": "HansonChen06 Canada",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tenstorrent University",
+   "role": "AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (Canada)",
+   "location": "Toronto, Ontario, Canada",
+   "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007",
+   "source": "HansonChen06 Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tenstorrent University",
+   "role": "Systems Intern - Validation, Software, Design, Architecture & Packaging (Canada)",
+   "location": "Toronto, Ontario, Canada; Toronto, Ontario, Canada; Vancouver, British Columbia, Canada",
+   "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007",
+   "source": "HansonChen06 Canada",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Amazon",
+   "role": "Software Development Engineer Intern - Summer 2027 (CAN)",
+   "location": "Vancouver, British Columbia, CAN",
+   "link": "https://www.amazon.jobs/en/jobs/10553947/software-development-engineer-intern-summer-2027-can",
+   "source": "Career page",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Amazon",
+   "role": "ML Systems Software Development Engineer Intern, Annapurna Labs - 2027",
+   "location": "Toronto, Ontario, CAN",
+   "link": "https://www.amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Amazon",
+   "role": "Software Development Engineer Intern, ROBOTICS - 2027",
+   "location": "Toronto, Ontario, CAN",
+   "link": "https://www.amazon.jobs/en/jobs/10535280/software-development-engineer-intern-robotics-2027",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Databricks",
+   "role": "Software Engineering Intern (2027)",
+   "location": "Bellevue, Washington; Mountain View, California; San Francisco, California; Vancouver, Canada",
+   "link": "https://databricks.com/company/careers/open-positions/job?gh_jid=6865687002",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Atlassian",
+   "role": "Software Engineer Intern, 2027 Canada",
+   "location": "Canada -     Canada",
+   "link": "https://campus-globalcareers-atlassian.icims.com/jobs/26275/software-engineer-intern%2c-2027-canada/job",
+   "source": "Career page",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "TELUS",
+   "role": "Software Engineering Intern/Co-op (Canada) - Summer 2027",
+   "location": "Vancouver; Remote",
+   "link": "https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2",
+   "source": "Career page",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "DoorDash",
+   "role": "Software Engineer, Intern (Summer 2027) - TOR",
+   "location": "Toronto, ON",
+   "link": "https://job-boards.greenhouse.io/doordashcanada/jobs/8170944",
+   "source": "Career page",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Data Engineer Intern (Summer 2027)",
+   "location": "Toronto, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8797376002?gh_jid=8797376002",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Data Science Intern, Algorithms (Summer 2027 - Toronto)",
+   "location": "Toronto, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8767697002?gh_jid=8767697002",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "D\u00e9veloppeur Logiciels (Stagiaire), Automatisation des tests (l'\u00e9t\u00e9 2027)",
+   "location": "Montreal, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8767536002?gh_jid=8767536002",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Backend (Summer 2027 - Toronto)",
+   "location": "Toronto, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8767710002?gh_jid=8767710002",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Fullstack (Summer 2027 - Toronto)",
+   "location": "Toronto, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8797859002?gh_jid=8797859002",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Lyft",
+   "role": "Software Engineer Intern, Machine Learning (Summer 2027 - Toronto)",
+   "location": "Toronto, Canada",
+   "link": "https://app.careerpuck.com/job-board/lyft/job/8802332002?gh_jid=8802332002",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Stripe",
+   "role": "Software Engineer, Intern (Summer)",
+   "location": "Toronto",
+   "link": "https://stripe.com/jobs/search?gh_jid=8130805",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tenstorrent",
+   "role": "AI Software Intern (Canada)",
+   "location": "Toronto, Ontario, Canada",
+   "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5259347007",
+   "source": "Career page",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tenstorrent",
+   "role": "AI Software Intern - Cloud, Infrastructure & Data Centre Deployment (Canada)",
+   "location": "Toronto, Ontario, Canada",
+   "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5256579007",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Tenstorrent",
+   "role": "Systems Intern - Validation, Software, Design, Architecture & Packaging (Canada)",
+   "location": "Toronto, Ontario, Canada; Toronto, Ontario, Canada; Vancouver, British Columbia, Canada",
+   "link": "https://job-boards.greenhouse.io/tenstorrentuniversity/jobs/5264407007",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Equitable Bank",
+   "role": "Intern - Software Engineer, Winter 2027",
+   "location": "Toronto",
+   "link": "https://jobs.lever.co/eqbank/c924506b-22ad-4906-aea5-61d9b79163f3",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Magnet Forensics",
+   "role": "Software Developer Co-op (Winter 2027)",
+   "location": "Waterloo / Ottawa / Ontario",
+   "link": "https://jobs.lever.co/magnetforensics/6eba87dc-f110-47b2-8015-31311ca60f52",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": false
+  },
+  {
+   "company": "Roblox",
+   "role": "[Summer 2027 Canada] Software Engineer Intern, Engine",
+   "location": "Vancouver, British Columbia, Canada",
+   "link": "https://careers.roblox.com/jobs/8386080?gh_jid=8386080",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Software Engineering Intern - Applications, Infotainment & Mobile (May - December 2027)",
+   "location": "Vancouver, British Columbia; Toronto, Ontario; Remote",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/b142f138-e300-4e84-8aa5-50ed506d288b",
+   "source": "Career page",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Software Engineering Intern - Connected Systems (May - December 2027)",
+   "location": "Vancouver, British Columbia; Remote",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/eebfb0d2-b4d7-407b-941e-51f53f5412ec",
+   "source": "Career page",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Software Engineering Intern - Vehicle Controls (May - December 2027)",
+   "location": "Vancouver, British Columbia; Remote",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/a4e49f0a-7e3c-40b1-95a1-28fd907526d0",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Rivian and Volkswagen Group Technologies",
+   "role": "Data Engineering Intern - AI & Analytics (May - December 2027)",
+   "location": "Toronto, Ontario; Remote",
+   "link": "https://jobs.ashbyhq.com/rivianvw.tech/324b1009-ee8c-4d29-a347-b92db6795083",
+   "source": "Career page",
+   "in_seen_keys": false,
+   "in_seen_links": true
+  },
+  {
+   "company": "Wayve",
+   "role": "Intern, Spatial AI",
+   "location": "Vancouver, Canada; Sunnyvale, California USA; Remote",
+   "link": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
+   "source": "Career page",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  },
+  {
+   "company": "Miru Smart Technologies Corp.",
+   "role": "Software Developer Co-op",
+   "location": "Vancouver, BC, Canada",
+   "link": "https://secure.collage.co/jobs/mirucareers/67666?origin=indeed",
+   "source": "Indeed",
+   "in_seen_keys": true,
+   "in_seen_links": true
+  }
+ ]
+}
