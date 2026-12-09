@@ -1,0 +1,34 @@
+name: probe-src
+
+# One-off (Dec 9 2026): find feeds for companies seen on csjobs.ca. Runs only when the probe-src
+# branch is pushed; saves to probe-src-result. No phone pushes, never touches main or data/.
+on:
+  push:
+    branches: [probe-src]
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python probe_src.py
+      - name: Save result
+        if: always()
+        run: |
+          git config user.name "job-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mv probe_src_result.json /tmp/r.json || echo '{}' > /tmp/r.json
+          git checkout -q --orphan probe-src-result
+          git rm -rq --cached . && git clean -fdq
+          mv /tmp/r.json probe_src_result.json
+          git add probe_src_result.json
+          git commit -qm "probe-src $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -qf origin probe-src-result
