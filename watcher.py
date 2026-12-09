@@ -225,7 +225,11 @@ ROLE_WORDS = (
     # Application Development).
     r"programming|compiler\w*|linux|forward deployed|gen ?ai|math libraries|application development|"
     # French titles (see INTERN_WORDS): développeur / développeuse / développement, logiciel(s), IA
-    r"d[ée]velopp\w*|logiciels?|intelligence artificielle|apprentissage automatique)\b"
+    r"d[ée]velopp\w*|logiciels?|intelligence artificielle|apprentissage automatique|"
+    # Dec 9 2026, from the Discord comparison: RBC "Data Team Co-op" (Vancouver), LodgeLink "Intern,
+    # Integrations Engineer", Huawei "Co-op Researcher - LLMs Computer Vision", Qualcomm "Deep
+    # Learning Research Internship" all hit no role word.
+    r"data team|integrations? engineer\w*|deep learning|llms?|computer vision|nlp|embodied ai|physical ai)\b"
 )
 # Hard disqualifiers: these kill a title wherever they appear. Wrong level, wrong degree,
 # wrong discipline, or a role I actively don't want (QA/test, IT support, PM).
@@ -262,6 +266,15 @@ SWE_ANCHOR = (
 )
 # "research" drops a title unless it is clearly an engineering role ("Software Engineer Intern, Research Platform")
 RESEARCH_OK = r"\b(software engineer\w*|software developer|developer|swe|sde)\b"
+# Dec 9 2026: undergrad ML/AI research co-ops and internships in Canada are kept (Huawei Canada,
+# Qualcomm Markham). PhD/master's titles still drop through EXCLUDE_WORDS.
+ML_RESEARCH = r"\b(machine learning|ml|ai|deep learning|llms?|computer vision|nlp|embodied|physical ai|speech|reasoning|generative)\b"
+# Dec 9 2026: QA / test-automation co-ops are kept in BC only (Motorola Vancouver, Stryker Burnaby,
+# Delta Controls Surrey). They are real coding co-ops with less competition. Elsewhere they still drop.
+BC_TEST_OK = (r"\b(test automation|automation test\w*|software test\w*|test engineer\w*|software qa|"
+              r"qa (engineer|specialist|analyst|automation|developer)|software developer qa|sdet|"
+              r"(software )?quality assurance)\b")
+BC_TEST_HW = r"\b(hardware|firmware|electrical|mechanical|manufacturing|assembly|electronics|power systems)\b"
 US_STATES = ("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV "
              "NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC").split()
 CA_PROVINCES = "ON BC QC AB MB SK NS NB NL PE YT NT NU".split()
@@ -642,12 +655,19 @@ def clean_link(url):
 
 def is_relevant(role, location):
     r = role.lower()
-    if not re.search(INTERN_WORDS, r) or not re.search(ROLE_WORDS, r) or re.search(EXCLUDE_WORDS, r):
+    if not re.search(INTERN_WORDS, r):
+        return False
+    if re.search(BC_TEST_OK, r) and not re.search(BC_TEST_HW, r) and in_bc(location):
+        # QA/test role in BC: judge the rest of the title with the test words taken out
+        rest = re.sub(r"\b(qa|test\w*|tester|sdet|quality assurance)\b", " ", r)
+        return not re.search(EXCLUDE_WORDS, rest)
+    if not re.search(ROLE_WORDS, r) or re.search(EXCLUDE_WORDS, r):
         return False
     if re.search(SOFT_EXCLUDE_WORDS, r) and not re.search(SWE_ANCHOR, r):
         return False
     if re.search(r"\b(research|recherche|chercheu\w*)", r) and not re.search(RESEARCH_OK, r):
-        return False
+        if not (re.search(ML_RESEARCH, r) and in_canada(location)):
+            return False
     # The chosen repos are US/Canada lists and LinkedIn is searched by region, so a location is
     # kept unless it clearly names somewhere outside North America with no US/Canada mention.
     # (Repo locations are often shorthand like "SF", "MN" or "AZ-TUCSON", so requiring a known
