@@ -1,0 +1,17 @@
+[
+ {
+  "company": "DataVisor",
+  "role": "Software Engineer Internship - Winter 2027",
+  "location": "Toronto (remote OK)",
+  "link": "https://apply.workable.com/j/2FB6A93BF6",
+  "source": "whoshiringtech Canada",
+  "jd": "## Description\n\nDataVisor is the world’s leading AI-powered Fraud and Risk Platform that delivers the best overall detection coverage in the industry. With an open SaaS platform that supports easy consolidation and enrichment of any data, DataVisor's solution scales infinitely and enables organizations to act on fast-evolving fraud and money laundering activities in real time. Its patented unsupervised machine learning technology, advanced device intelligence, powerful decision engine, and investigation tools work together to provide guaranteed performance lift from day one. DataVisor's platform is architected to support multiple use cases across different business units flexibly, dramatically lowering total cost of ownership, compared to legacy point solutions. DataVisor is recognized as an industry leader and has been adopted by many Fortune 500 companies across the globe.\n\nOur award-winning software platform is powered by a team of world-class experts in big data, machine learning, security, and scalable infrastructure. Our culture is open, positive, collaborative, and results-driven. Come join us!\n\n**What You’ll Do**\n\n*   Build and enhance real-time anti-fraud systems processing large-scale data.\n*   Develop and optimize backend services, internal tools, and validation frameworks.\n*   Contribute to distributed system components across multi-region cloud environments.\n*   Use big-data technologies (Spark, Hadoop, ClickHouse, Yugabyte) to build scalable pipelines.\n*   Build real-time data workflows using Kafka, Flink, and related technologies.\n*   Maintain development, testing, and delivery frameworks with a focus on quality and scalability.  \n\n## Requirements\n\n*   Strong CS fundamentals (data structures, algorithms, OS, networking).\n*   Proficiency in Java/Spring for backend development.\n*   Experience with MySQL and SQL optimization.\n*   Basic system design skills (scalability, reliability, performance).\n*   Familiarity with testing, automation, and CI/CD.\n*   Strong communication skills and a collaborative mindset.\n\n**Preferred Qualifications**\n\n*   Experience with messaging systems (Kafka or similar).\n*   Familiarity with analytical/distributed databases (ClickHouse, YugabyteDB).\n*   Exposure to big-data frameworks (Spark, Flink).\n*   Basic understanding of ML concepts and modern AI/LLM tools.\n*   Experience with Kubernetes and cloud platforms (preferably AWS).\n*   Ability to write automation scripts (Bash, Python).  \n\n## Benefits\n\n*   Hands-on experience in a dynamic and collaborative work environment.\n*   Opportunity to work closely with experienced professionals in the field.\n*   Exposure to real-world software testing scenarios.\n*   Competitive hourly rate, range 20-25 CAD per hour.\n",
+  "posted": "",
+  "visa": "",
+  "target": false,
+  "id": "d61f09d864",
+  "found_at": "2026-12-05T14:05-07:00",
+  "fit": 3,
+  "fit_why": "Java/Spring backend, Kafka/Flink/Spark big-data stack, not his core"
+ }
+]

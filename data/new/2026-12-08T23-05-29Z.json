@@ -1,0 +1,47 @@
+[
+ {
+  "company": "ecobee",
+  "role": "Software Engineer co-op",
+  "location": "Toronto, Ontario, Canada",
+  "link": "https://www.linkedin.com/jobs/view/4497486570/",
+  "source": "LinkedIn",
+  "jd": "We believe power is a promise - a shared commitment to be there for others when it matters most.\n\nFor more than 65 years, we've turned big ideas into solutions that help protect homes, strengthen businesses and build a more resilient, efficient, sustainable energy future.\n\nReady to Power a Smarter World with us?\n\nJob Description\n\nHey! Interested in IoT? Yeah, us too.\n\nWe’re ecobee, a proudly Canadian hardware company transforming the way energy is used in the home. As first-to-market pioneers in the connected home space, we introduced the world’s first smart Wi-Fi compatible thermostat. Our beautifully designed devices help reduce energy waste and carbon emissions. So, they aren’t just smart for our users—but for our planet too.\n\nTo keep that creativity and innovation going, we offer a flexible and multidisciplinary environment where designers, hardware engineers, manufacturing engineers, and software professionals collaborate.\n\nWe have the ideas, we have the passion, we have the funding, we just need the people. We are looking for tinkerers and inventors. Are you building a robot in your spare time? Or creating software or tools to simplify the lives of others, or better yet save the planet? We can’t do this alone and we would love your help.\n\nWhat can you expect as a co-op?\n\n\n\n- The chance to meet and work with co-ops across all teams at ecobee\n- An opportunity to grow with a dynamic company with personal and professional growth\n- We have a relaxed view on coding style allowing for individual expression and style.\n- Truly meaningful work that affects our planet\n- A unique field in hardware, in Toronto\n- Ability to work on IoT products using new emerging technologies\n- Small collaborative teams where you can impact both product and culture\n- Learning opportunities supported by an education fund for every employee\n- Bi-monthly all company town halls (with pizza!)\n- Monthly demo days, and the opportunity participate in them\n- Internal hack-a-thon, work on whatever you want!\n- Monthly transit subsidy to help you get to and from the office\n\n\nWhat You Will Do:\n\nOur Backend team is packed with experienced developers who are amazing, and we guarantee that you will grow as a result of working directly with them. We use leading edge technologies to innovate highly-concurrent, Java-based server applications that directly impact ecobee’s success. You may work on deploying applications within ecobee’s infrastructure as well as AWS and Google Cloud Platform.\n\n“Ecobee has a lively atmosphere with a great work/life balance; I got to collaborate with full-times and other co-ops on various projects and had a lot of fun overall!” – Previous Co-op\n\n\n\n- Get hands-on with development of production features along with the rest of your team.\n- Participate in planning, scoping, and creating specification for these production features.\n- Learn about performance testing, unit testing, and debugging of critical high-volume systems.\n- Work with best of breed backend technologies and techniques.\n- Be mentored by senior software developers.\n\n\nWho Are You?\n\n\n\n- A current Computer Science, Software, Computer or Electrical Engineering student.\n- Proficient at writing software in at least one of: Java, Kotlin, Go; and eager to learn more.\n- Good at getting your code to run on Linux-based systems.\n- Eager to improve your software craft.\n- Curious, thoughtful, and practical!\n- Would like to make a difference in an intellectual and planet-positive environment.\n- Just so you know: the hired candidate will be required to complete a background check.\n\n\n“We are an equal opportunity employer and all qualified applicants will receive consideration for employment without regard to race, color, religion, sex, sexual orientation, national origin, disability status, protected veteran status, or any other characteristic protected by law.”",
+  "posted": "2026-12-08",
+  "target": false,
+  "id": "55a6535478",
+  "found_at": "2026-12-08T16:05-07:00",
+  "visa": "",
+  "fit": 3,
+  "fit_why": "Requires Java/Kotlin/Go backend; candidate's Java is only coursework-level"
+ },
+ {
+  "company": "Baxter International",
+  "role": "Intern - Data Science",
+  "location": "Round Lake, Illinois",
+  "link": "https://zapply.jobs/l/d/workday-baxter-baxter-JR-214618",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "check sponsorship",
+  "target": false,
+  "id": "b72b644760",
+  "found_at": "2026-12-08T16:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ },
+ {
+  "company": "Generac",
+  "role": "Software Engineer co-op",
+  "location": "Toronto",
+  "link": "https://zapply.jobs/l/d/workday-generac-external-JR19063",
+  "source": "Zapply Canada",
+  "jd": "",
+  "posted": "",
+  "visa": "",
+  "target": false,
+  "id": "ba788a2c5b",
+  "found_at": "2026-12-08T16:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ }
+]

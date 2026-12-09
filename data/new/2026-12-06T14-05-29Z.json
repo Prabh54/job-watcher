@@ -1,0 +1,62 @@
+[
+ {
+  "company": "Hammond Power Solutions",
+  "role": "Simulation Platform Developer Co-op (Winter 2027)",
+  "location": "Guelph, ON",
+  "link": "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302/OpportunityDetail?opportunityId=9c46ab82-0c7f-409b-82df-c1360984d7d5",
+  "source": "negarprh Canada",
+  "jd": "Hammond Power Solutions Inc. is a global manufacturer headquartered in Guelph, Ontario, Canada. HPS has grown to become the leader in North America in the custom design and manufacture of dry type transformers. For the past century, HPS has grown to deliver electrical power solutions to global markets and provides solutions for complex applications like, mining, rectifier, drives, traction, wind, solar and many other electrical power applications. The world relies on HPS to continually conceive and produce state-of-the-art transformer technology. We currently have an opening for a Simulation Platform Developer Co-op,  come grow with us!\n\n We are seeking a Co-op Simulation Platform Developer to support the development of an internal software platform used to model, simulate, and analyze our engineering products. This role provides hands-on experience in building engineering software under the guidance of experienced engineers, with direct application to real-world product development and R&D activities. The successful candidate will join us for an 8 month term January 2027 to August 2027.\n\n Key Responsibilities Include: \n\n• Design and develop a simulation and modeling software platform for company products.  \n\n• Integrate analytical models and test data into the platform for verification and validation. \n\n• Develop user-friendly interfaces, scripts, or automation tools to improve usability and efficiency. \n\n• Document software architecture, modeling assumptions, and usage guidelines.  \n\n• Collaborate with test and design engineers to continuously improve platform capability and accuracy.  \n\n• Programming Languages:  \n\n• \n\n• Python or equivalent (preferred for platform development, scripting, automation) \n\n• MATLAB / Simulink (modeling, algorithm development, validation) (asset, not required) \n\n• C / C++ or similar (asset, not required) \n\n QUALIFICATIONS: \n\n• Currently enrolled as a student pursuing a degree in Electrical Engineering, Computer Engineering, or Computer Science  \n\n• \n Strong interest in engineering software development\n\n• \n Ability to translate power-system and power-electronics problems into computational models\n\n• \n Understanding of engineering mathematics (linear systems, differential equations, numerical methods – academic level)\n\n• \n Ability to translate engineering requirements into software logic\n\n• \n Structured problem-solving and debugging skills\n\n• \n Ability to write clear, maintainable, and well-documented code\n\n The following would be considered assets:  \n\n• Academic-level understanding of power system harmonics and non-linear loads \n\n• Ability to convert harmonic distortion issues (THD, interharmonics, resonance, filtering) into software models and simulation algorithms \n\n• Implementation of frequency-domain and time-domain harmonic analysis \n\n• Modeling of passive and active harmonic mitigation techniques \n\n• Validation of harmonic simulation results against analytical calculations or test data \n \n BENEFITS: \n\n• Casual dress \n\n• Company events \n\n• Employee assistance program \n\n• On-site parking   \n \n DEADLINE TO APPLY: December 11, 2026 \n\n The hourly rate for this position is $23.00\n\n NOTE: Hammond Power Solutions encourages applications from all qualified candidates. HPS has a great record of accommodating persons with disabilities. Contact People & Culture if you need accommodation at any stage of the application process or want more information on our accommodation policies.",
+  "posted": "",
+  "visa": "",
+  "target": false,
+  "id": "da04d3ec2e",
+  "found_at": "2026-12-06T07:05-07:00",
+  "fit": 3,
+  "fit_why": "Power-systems simulation; requires EE/harmonics academic depth, MATLAB, not web work"
+ },
+ {
+  "company": "Copart",
+  "role": "Data & AI Intern",
+  "location": "Dallas, TX - Headquarters",
+  "link": "https://zapply.jobs/l/d/workday-copart-copart-JR111596",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "check sponsorship",
+  "target": false,
+  "id": "be327b591f",
+  "found_at": "2026-12-06T07:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ },
+ {
+  "company": "Momentive",
+  "role": "Summer 2027 Intern - Enterprise Reporting & Analytics - Data Science",
+  "location": "NY Niskayuna",
+  "link": "https://zapply.jobs/l/d/workday-momentive-mc-R9807",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "check sponsorship",
+  "target": false,
+  "id": "2a0cc7b98c",
+  "found_at": "2026-12-06T07:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ },
+ {
+  "company": "Sedaro",
+  "role": "Compiler Intern, Simulator",
+  "location": "Arlington, Virginia",
+  "link": "https://zapply.jobs/l/d/bamboohr-sedarotech-95",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "check sponsorship",
+  "target": false,
+  "id": "eba0fd3676",
+  "found_at": "2026-12-06T07:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ }
+]

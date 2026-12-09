@@ -1,0 +1,32 @@
+name: fix-test
+# One-off dry run of the Dec 8 2026 fixes (BC mark, backlog rescue, Vancouver WA). fix-test branch
+# only: DRY_RUN=1 (pushes are only logged), no Apify token (no LinkedIn cost), nothing committed.
+on:
+  push:
+    branches: [fix-test]
+permissions:
+  contents: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: DRY_RUN=1 python watcher.py 2>&1 | tee /tmp/run.log
+      - name: Save log
+        if: always()
+        run: |
+          git config user.name "job-watcher-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          ls data/new | tail -3 > /tmp/newfiles.txt; f=$(ls -t data/new/*.json | head -1); cp "$f" /tmp/latest_new.json
+          git checkout -q --orphan fix-test-result
+          git rm -rq --cached . && git clean -fdq
+          cp /tmp/run.log /tmp/latest_new.json /tmp/newfiles.txt .
+          git add run.log latest_new.json newfiles.txt
+          git commit -qm "fix-test $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push -qf origin fix-test-result

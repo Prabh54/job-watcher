@@ -1,0 +1,31 @@
+[17:38:54] LinkedIn: checked 33 min ago, skipped this run
+[17:39:23] Indeed Canada: 14 results (0 pass the filter)
+[17:40:51] Job Bank BC: 111 postings (0 pass the filter)
+[17:40:51] speedyapply USA: 775 listings
+[17:40:51] Zapply 2027: 600 listings
+[17:40:51] Simplify off-season: 210 listings
+[17:40:51] Zapply Canada: 81 listings
+[17:40:51] negarprh Canada: 221 listings
+[17:40:51] Simplify Summer 2027: 1276 listings
+[17:40:51] whoshiringtech Canada: 106 listings
+[17:40:51] Bobwillrule Canada: 324 listings
+[17:40:51] frogg Canada: 309 listings
+[17:40:51] michelleokolie Canada: 53 listings
+[17:40:51] HansonChen06 Canada: 29 listings
+[17:40:57] Career pages: 122/131 companies OK, 4014 US/Canada postings
+[17:40:57]   Workday not checked (Workday cool-down (refused us at 2026-12-08T20:05Z)): RBC, Motorola Solutions, Capital One, Manulife, Autodesk, TD Bank, BMO, Expedia Group, F5
+[17:40:58] Backlog rescue: 9 of 9 never-sent Canadian role(s) still open → sheet
+[17:40:58] 1831 relevant of 8123 total → 12 new (9 Canadian)
+[17:40:58]   no JD (none) for https://geico.wd1.myworkdayjobs.com/External/job/Bethesda-MD/TDP-Software-and-AI
+[17:40:58]   no JD (none) for https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPID
+[17:40:58]   no JD (none) for https://aero.wd5.myworkdayjobs.com/external/job/Chantilly-VA/XMLNAME-2027-Data-E
+[17:41:00]   no JD (none) for https://grassvalley.applytojob.com/apply/r0V942NWEh/Stagiaire-Dveloppement-De-Lo
+[17:41:00]   no JD (closed) for https://jobs.ashbyhq.com/zip/2bc7327b-1c06-418a-beeb-bec1dd70480e/
+[17:41:00]   no JD (none) for https://homedepot.wd5.myworkdayjobs.com/CareerDepotCanada/job/CANADA-STORE-SUPPO
+[17:41:00]   no JD (closed) for https://job-boards.greenhouse.io/khanacademy/jobs/8250259
+[17:41:00] Dropped 2 US role(s) that need citizenship / clearance / no sponsorship:
+[17:41:00]    x RTX — Software Engineer Intern
+[17:41:00]    x Aerospace Corporation — 2027 Data Engineer Undergrad Intern
+[17:41:00] Fit scoring skipped (ANTHROPIC_API_KEY or CANDIDATE_PROFILE secret not set)
+[17:41:01]   [push] 🇨🇦 9 open Canadian roles you never got | Open since before the watcher started (Oct 7), so they were parked in data/backlog.csv instead of your sheet. Still open today. Now added to your sheet.
+[17:41:01]   [push] +1 lower-priority US roles | In the sheet, not worth a push each (US, no description to score yet; the Mac backfill fills it in):

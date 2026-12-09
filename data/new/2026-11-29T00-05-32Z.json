@@ -1,0 +1,17 @@
+[
+ {
+  "company": "Phydata Inc.",
+  "role": "Machine Learning Engineer Intern",
+  "location": "Greater Toronto Area, Canada",
+  "link": "https://www.linkedin.com/jobs/view/4495399100/",
+  "source": "LinkedIn",
+  "jd": "\nCompany Description Phydata Inc. is a physical data foundry serving frontier robotics and AI laboratories. The company solves data bottlenecks in physical AI by capturing real tasks in farms, factories, warehouses, and precision work environments, linking human actions, tool experiences, and task outcomes into rights-cleared, training-ready datasets. Labs can specify tasks, sensor configurations, or failure cases, and Phydata converts these requests into targeted data collection operations that support iterative model development. This collect-train-evaluate-recapture cycle enables customers to continuously improve their models using missing real-world scenarios. Phydata is built in Toronto and led by a team with backgrounds from MIT and the University of Waterloo.\nRole Description This is a full-time, on-site Machine Learning Engineer role based in the Greater Toronto Area, Canada. The Machine Learning Engineer will design, implement, and optimize machine learning models that leverage Phydata’s large-scale, real-world datasets for robotics and AI applications. Responsibilities include developing and testing algorithms for pattern recognition and neural networks, building data pipelines and training workflows, and collaborating with data collection teams to define requirements and evaluate dataset quality. The role involves analyzing performance, identifying failure modes, and iterating on models to capture missing realities and improve robustness in physical environments. The engineer will also contribute to production deployment, documentation, and best practices for reliable, scalable ML systems.\nQualifications\n \n\n- Strong foundation in Computer Science and Algorithms, with experience implementing efficient, scalable model pipelines.\n- Expertise in Pattern Recognition and Neural Networks, including training and evaluating models on complex real-world data.\n- Proficiency in Statistics for model evaluation, experimental design, and performance analysis.\n- Hands-on experience with machine learning frameworks and tools (e.g., PyTorch, TensorFlow, scikit-learn) and programming in Python or similar languages.\n- Experience building end-to-end ML systems, including data preprocessing, model training, validation, and deployment.\n- Background in robotics, computer vision, or sensor data processing is highly beneficial.\n- Bachelor’s or advanced degree in Computer Science, Engineering, Mathematics, or a related field, or equivalent practical experience.\n- Ability to work collaboratively in an on-site team environment and communicate complex technical concepts clearly.",
+  "posted": "2026-11-28",
+  "target": false,
+  "id": "606be294e8",
+  "found_at": "2026-11-28T17:05-07:00",
+  "visa": "",
+  "fit": 2,
+  "fit_why": "Core ML training stack (PyTorch/TF), computer vision and robotics; not his work"
+ }
+]
