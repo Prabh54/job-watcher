@@ -363,6 +363,34 @@ PUSH_FIT_FLOOR_US = 7
 # roles and unscored roles (no description to judge) are never cut by this.
 US_FIT_CUTOFF = 6
 US_LOW_FIT_FILE_NAME = "us_low_fit.csv"
+# Dec 8 2026: a US internship usually needs a J-1 sponsor for a Canadian student, which large US
+# companies and companies with a Canadian office arrange routinely and small US-only companies
+# mostly don't. So a US role reaches the sheet only if the company is a target, the visa column
+# says it sponsors, or the company has posted a Canadian role in the last ~4 months (seen.json /
+# sent.json / this run's listings). The rest go to data/us_no_canada.csv, never deleted.
+US_NO_CANADA_FILE_NAME = "us_no_canada.csv"
+# Large US employers that hire Canadian interns routinely (they have J-1 / visa processes), kept
+# even with no Canadian posting on file. Matched on the company's first word(s).
+BIG_US_EMPLOYERS = [
+    "Meta", "Google", "Alphabet", "Apple", "Amazon", "Microsoft", "Netflix", "NVIDIA", "Tesla", "SpaceX",
+    "Palantir", "Airbnb", "Uber", "Lyft", "Stripe", "Databricks", "Snowflake", "Salesforce", "Oracle",
+    "Adobe", "Intel", "AMD", "Qualcomm", "IBM", "Cisco", "Dell", "HP", "Hewlett Packard", "Intuit", "PayPal",
+    "Visa", "Mastercard", "Capital One", "JPMorgan", "JPMorganChase", "Goldman Sachs", "Morgan Stanley",
+    "Citadel", "Jane Street", "Two Sigma", "Hudson River Trading", "Jump Trading", "DE Shaw", "D E Shaw",
+    "Bloomberg", "Coinbase", "Robinhood", "Affirm", "Plaid", "Ramp", "Brex", "Figma", "Notion", "Datadog",
+    "MongoDB", "Cloudflare", "Twilio", "Okta", "ServiceNow", "Workday", "Atlassian", "Pinterest", "Snap",
+    "Reddit", "Roblox", "Discord", "Dropbox", "DoorDash", "Instacart", "Zillow", "Expedia", "eBay", "Yelp",
+    "LinkedIn", "GitHub", "Twitch", "Electronic Arts", "Blizzard", "Activision", "Epic Games", "Riot Games",
+    "ByteDance", "TikTok", "Applied Materials", "Cadence", "Synopsys", "Arm", "Micron", "Broadcom", "VMware",
+    "Splunk", "Palo Alto Networks", "CrowdStrike", "Zscaler", "Anthropic", "OpenAI", "Scale AI", "Rippling",
+    "Gusto", "Chime", "SoFi", "Duolingo", "Square", "Cash App", "Toast", "HubSpot", "Wayfair", "Rivian",
+    "Lucid Motors", "Waymo", "Zoox", "Aurora Innovation", "Nuro", "Anduril", "Neuralink", "Skydio",
+    "Smartsheet", "Strava", "CarGurus", "Oscar Health", "Match Group", "Tinder", "GoFundMe", "Teradata",
+    "Samsung", "Sony", "Nintendo", "Siemens", "Bosch", "Honeywell", "General Motors", "Ford",
+]
+_CO_NOISE = {"inc", "llc", "ltd", "limited", "corp", "corporation", "co", "company", "technologies",
+             "technology", "group", "holdings", "canada", "usa", "us", "america", "north", "the",
+             "services", "solutions", "plc", "lp", "ulc", "international", "global"}
 JINA_PER_RUN = 15                 # Jina Reader fallback calls per run (free tier: 20/minute)
 JD_MIN_CHARS = 200
 
@@ -432,6 +460,7 @@ BACKLOG_FILE = DATA / "backlog.csv"
 TARGET_BACKLOG_FILE = DATA / TARGET_BACKLOG_FILE_NAME
 REPO_BACKLOG_FILE = DATA / REPO_BACKLOG_FILE_NAME
 US_LOW_FIT_FILE = DATA / US_LOW_FIT_FILE_NAME
+US_NO_CANADA_FILE = DATA / US_NO_CANADA_FILE_NAME
 
 ANTHROPIC_API_KEY = os.environ.get("ANTHROPIC_API_KEY", "").strip()
 CANDIDATE_PROFILE = os.environ.get("CANDIDATE_PROFILE", "").strip()
@@ -496,6 +525,41 @@ def job_key(company, role, location=""):
 def legacy_job_key(company, role):
     """The pre-location key format, still sitting in seen.json. See the note in run()."""
     return f"{norm(company)}|{norm(role)}"
+
+
+def co_tokens(company):
+    """A company's name without Inc / LLC / Canada / Technologies etc. (canonical name for targets)."""
+    t = T.canonical(company)
+    return [w for w in norm(t["name"] if t else company).split() if w not in _CO_NOISE]
+
+
+def canada_presence(keys_sets, jobs):
+    """Name ids of every company with a Canadian posting: from duplicate keys (company|role|ca-..)
+    and from this run's listings."""
+    ids = set()
+
+    def add(company):
+        toks = co_tokens(company)
+        if toks:
+            ids.add(" ".join(toks[:2]))
+            if len(toks) == 1:
+                ids.add(toks[0])
+    for keys in keys_sets:
+        for k in keys:
+            parts = k.split("|")
+            if len(parts) == 3 and parts[2].startswith("ca"):
+                add(parts[0])
+    for j in jobs:
+        if j.get("company") and in_canada(j.get("location", "")):
+            add(j["company"])
+    for name in BIG_US_EMPLOYERS:
+        add(name)
+    return ids
+
+
+def has_canada_presence(company, ids):
+    toks = co_tokens(company)
+    return bool(toks) and (" ".join(toks[:2]) in ids or toks[0] in ids)
 
 
 def job_keys(company, role, location=""):
@@ -1356,6 +1420,8 @@ def summary_text(t):
             f" ({t.get('visa_dropped', 0)} US roles skipped for citizenship/no sponsorship)\n"
             + (f"{t['us_low_fit']} US roles at fit {US_FIT_CUTOFF} or under saved to data/{US_LOW_FIT_FILE_NAME}\n"
                if t.get("us_low_fit") else "")
+            + (f"{t['us_no_canada']} US roles at companies with no Canadian presence saved to data/{US_NO_CANADA_FILE_NAME}\n"
+               if t.get("us_no_canada") else "")
             + f"{TARGET_STAR} Target companies: {t.get('target_new', 0)} new\n"
             f"LinkedIn: {t.get('linkedin_runs', 0)} checks, {t.get('linkedin_results', 0)} results billed\n"
             + (f"🔎 Weekly check ({t['audit']['week']}): {t['audit']['checked']} open Canadian roles, "
@@ -1825,6 +1891,22 @@ def run():
             health["today"]["us_low_fit"] = health["today"].get("us_low_fit", 0) + len(low_us)
             low_ids = {id(j) for j in low_us}
             new = [j for j in new if id(j) not in low_ids]
+        ca_ids = canada_presence([seen["keys"], sent["keys"]], all_jobs)
+        no_ca = [j for j in new if not in_canada(j["location"]) and not j.get("target")
+                 and j.get("visa") != "sponsors ✅" and not has_canada_presence(j["company"], ca_ids)]
+        if no_ca:
+            fresh = not US_NO_CANADA_FILE.exists()
+            with US_NO_CANADA_FILE.open("a", newline="", encoding="utf-8") as f:
+                w = csv.writer(f)
+                if fresh:
+                    w.writerow(["Found", "Fit", "Company", "Role", "Location", "Source", "Link", "Visa"])
+                for j in no_ca:
+                    w.writerow([LOCAL.strftime("%Y-%m-%d"), j.get("fit", ""), j["company"], j["role"],
+                                j["location"], j["source"], j["link"], j.get("visa", "")])
+            log(f"US, no Canadian presence / sponsorship: {len(no_ca)} role(s) saved to data/{US_NO_CANADA_FILE_NAME}, not sent to the sheet")
+            health["today"]["us_no_canada"] = health["today"].get("us_no_canada", 0) + len(no_ca)
+            ids_ = {id(j) for j in no_ca}
+            new = [j for j in new if id(j) not in ids_]
     upgrades = [] if first_run else zapply_upgrades(seen, all_jobs, new, wd_cache, wd_index)
     if T.workday_blocked() and not T.workday_blocked().startswith("Workday cool-down"):
         health["workday_blocked_at"] = health.get("workday_blocked_at") or NOW.isoformat()

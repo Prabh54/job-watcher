@@ -60,6 +60,7 @@ Hourly cloud check for new SWE / data **intern and co-op** postings in Canada an
 - **Push rules (Dec 8 2026):** an immediate push only for 🏔️ BC, 🇨🇦 the rest of Canada and ⭐ target companies. Other US roles go to the sheet without a push.
 - ☀️ **8am short list:** one push with the 10 best roles found in the last 48 hours (BC, then Canada at fit 6+ or unscored, then target companies at fit 7+, then US fit 8+). 🆕 = found in the last 24 hours.
 - 🔎 **Weekly check (Sunday 9am):** every open Canadian intern/co-op role the sources list is checked against `data/sent.json` (everything ever sent to the sheet). Anything seen but never sent is sent now with one push; the 9pm summary reports the result.
+- **US filter (Dec 8 2026):** a US role reaches the sheet only if the company is a ⭐ target, the visa column says it sponsors ✅, it's on `BIG_US_EMPLOYERS` (large US firms that hire Canadian interns routinely), or it has posted a Canadian role in the last ~4 months. Everything else goes to `data/us_no_canada.csv` (never deleted). Reason: Canadian students usually need a J-1 sponsor for a US internship, which small US-only companies rarely arrange. Simulated on the last 3 weeks: 757 US rows → 322 kept, 435 moved to the CSV.
 - 📋 a daily summary at 9pm. **If it doesn't arrive, something is broken: check the Actions tab and LinkedIn manually.**
 
 ## Secrets
