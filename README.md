@@ -57,6 +57,9 @@ Hourly cloud check for new SWE / data **intern and co-op** postings in Canada an
 - 🚨 when LinkedIn fails on both Apify and JobSpy, or the run crashes.
 - ⚠️ when Apify fails but JobSpy covered it, LinkedIn returns 0 for 3 daytime runs, a repo fails 3 runs in a row, a target company's careers feed fails 6 runs in a row (once a day at most), LinkedIn hits the per-run cap, or GitHub skips runs.
 - 🏔️ instead of 🇨🇦 for jobs in BC (Dec 8 2026), in single pushes and in summary lists. The daily summary counts BC jobs separately.
+- **Push rules (Dec 8 2026):** an immediate push only for 🏔️ BC, 🇨🇦 the rest of Canada and ⭐ target companies. Other US roles go to the sheet without a push.
+- ☀️ **8am short list:** one push with the 10 best roles found in the last 48 hours (BC, then Canada at fit 6+ or unscored, then target companies at fit 7+, then US fit 8+). 🆕 = found in the last 24 hours.
+- 🔎 **Weekly check (Sunday 9am):** every open Canadian intern/co-op role the sources list is checked against `data/sent.json` (everything ever sent to the sheet). Anything seen but never sent is sent now with one push; the 9pm summary reports the result.
 - 📋 a daily summary at 9pm. **If it doesn't arrive, something is broken: check the Actions tab and LinkedIn manually.**
 
 ## Secrets

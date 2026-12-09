@@ -405,6 +405,18 @@ TARGET_BACKLOG_FILE_NAME = "target_backlog.csv"   # US roles found on a company'
 REPO_BACKLOG_FILE_NAME = "repo_backlog.csv"       # US roles found on a newly added repo's first load
 DAYTIME_HOURS = range(7, 23)
 HEARTBEAT_HOUR = 21               # daily summary at/after 9pm Vancouver
+# Dec 8 2026: one morning push with the best roles of the last 48 hours, so the phone isn't the
+# place to triage US roles one by one. Canada/BC first, then target companies, then US fit 8+.
+SHORTLIST_HOUR = 8
+SHORTLIST_SIZE = 10
+SHORTLIST_WINDOW_HOURS = 48
+# Dec 8 2026: weekly self-check. Every open Canadian intern/co-op role the sources list must have
+# been sent to the sheet at some point (data/sent.json). One that was marked seen but never sent
+# (how the Oct 7 backlog hid 9 roles for two months) is sent now, with one push.
+AUDIT_WEEKDAY = 6                 # Sunday
+AUDIT_HOUR = 9
+SENT_LINK_DAYS = 180
+SENT_KEY_DAYS = 120
 GAP_ALERT_HOURS = 3               # (kept for reference; the gap check now counts missed runs)
 GAP_MISSED_RUNS = 2               # alert when 2+ daytime hourly runs were skipped
 
@@ -414,6 +426,7 @@ HERE = Path(__file__).resolve().parent
 DATA = HERE / "data"
 NEW_DIR = DATA / "new"
 SEEN_FILE = DATA / "seen.json"
+SENT_FILE = DATA / "sent.json"     # every job ever written to data/new (Dec 8 2026; for the weekly check)
 HEALTH_FILE = DATA / "health.json"
 BACKLOG_FILE = DATA / "backlog.csv"
 TARGET_BACKLOG_FILE = DATA / TARGET_BACKLOG_FILE_NAME
@@ -1345,6 +1358,9 @@ def summary_text(t):
                if t.get("us_low_fit") else "")
             + f"{TARGET_STAR} Target companies: {t.get('target_new', 0)} new\n"
             f"LinkedIn: {t.get('linkedin_runs', 0)} checks, {t.get('linkedin_results', 0)} results billed\n"
+            + (f"🔎 Weekly check ({t['audit']['week']}): {t['audit']['checked']} open Canadian roles, "
+               + ("all reached your sheet ✓\n" if not t['audit']['missing'] else f"{t['audit']['missing']} were missing and have been added\n")
+               if t.get("audit") else "")
             + ("Problems: " + "; ".join(problems) if problems else "All sources OK"))
     return text, problems
 
@@ -1357,6 +1373,58 @@ def daily_summary(health):
         push("📋 Job watcher daily check", text,
              tags=["white_check_mark"] if not problems else ["warning"])
         health["heartbeat_sent"] = t["date"]
+
+
+def morning_shortlist(health):
+    """8am push (Dec 8 2026): the best roles found in the last 48 hours, from data/new. One push a
+    day, so the important ones aren't buried among single pushes. 🆕 = found in the last 24 hours."""
+    today = LOCAL.strftime("%Y-%m-%d")
+    if LOCAL.hour < SHORTLIST_HOUR or LOCAL.hour in QUIET_HOURS or health.get("shortlist_sent") == today:
+        return
+    since = NOW - timedelta(hours=SHORTLIST_WINDOW_HOURS)
+    jobs, links = [], set()
+    for f in sorted(NEW_DIR.glob("*.json")):
+        try:
+            stamp = datetime.strptime(f.stem, "%Y-%m-%dT%H-%M-%SZ").replace(tzinfo=timezone.utc)
+        except ValueError:
+            continue
+        if stamp < since:
+            continue
+        for j in load_json(f, []):
+            if j.get("replaces") or not j.get("link") or j["link"] in links:
+                continue
+            links.add(j["link"])
+            j["_age_h"] = (NOW - stamp).total_seconds() / 3600
+            jobs.append(j)
+
+    def tier(j):
+        fit = j.get("fit") or 0
+        if in_bc(j.get("location", "")) and (not fit or fit >= 6):
+            return 0
+        if in_canada(j.get("location", "")) and (not fit or fit >= 6):
+            return 1
+        if T.is_target(j.get("company", "")) and fit >= 7:
+            return 2
+        if not in_canada(j.get("location", "")) and fit >= 8:
+            return 3
+        return None
+    picks = sorted((j for j in jobs if tier(j) is not None),
+                   key=lambda j: (tier(j), -(j.get("fit") or 6.5), j["_age_h"]))
+    health["shortlist_sent"] = today
+    if not picks:
+        log("Short list: nothing at fit 6+ (Canada) / 8+ (US) in the last 48h, no push")
+        return
+    lines = []
+    for j in picks[:SHORTLIST_SIZE]:
+        star = f"{TARGET_STAR} " if T.is_target(j.get("company", "")) else ""
+        fit = f" · fit {j['fit']}" if j.get("fit") else ""
+        fresh = " 🆕" if j["_age_h"] <= 24 else ""
+        lines.append(f"• {place_mark(j.get('location', ''))}{star}{j.get('company')} — {j.get('role')}{fit}{fresh}")
+    more = len(picks) - SHORTLIST_SIZE
+    log(f"Short list: {len(picks)} candidate(s), top {min(len(picks), SHORTLIST_SIZE)} pushed")
+    push(f"☀️ Today's top {min(len(picks), SHORTLIST_SIZE)} to apply to",
+         "\n".join(lines) + (f"\n+{more} more good ones in the sheet" if more > 0 else ""),
+         priority=4, tags=["sunny"])
 
 
 def missed_summary_check(health):
@@ -1636,6 +1704,37 @@ def run():
         if rescued:
             health["backlog_rescue_1208"] = NOW.isoformat()
 
+    # Weekly self-check (Dec 8 2026). data/sent.json is seeded from seen.json the first time: the
+    # Dec 8 audit showed every open Canadian role in seen.json had reached the sheet (after the
+    # Oct 7 rescue), so from then on "seen but never sent" means something went wrong.
+    sent = load_json(SENT_FILE, None)
+    if sent is None:
+        sent = {"links": dict(seen.get("links", {})), "keys": dict(seen.get("keys", {})), "seeded": NOW.isoformat()}
+    week = LOCAL.strftime("%G-W%V")
+    if (not first_run and LOCAL.weekday() == AUDIT_WEEKDAY and LOCAL.hour >= AUDIT_HOUR
+            and health.get("audit_week") != week):
+        checked, missing, taken = 0, [], set()
+        in_new = {id(j) for j in new}
+        for j in all_jobs:
+            if id(j) in in_new or not j.get("role") or not j.get("link") or "go.vansh.nyc/" in j["link"]:
+                continue
+            if not in_canada(j["location"]) or not is_relevant(j["role"], j["location"]):
+                continue
+            checked += 1
+            link = clean_link(j["link"])
+            ks = job_keys(j["company"], j["role"], j["location"])
+            if (link in sent["links"] or any(k in sent["keys"] for k in ks)
+                    or link in taken or any(k in taken for k in ks)):
+                continue
+            taken.update(ks | {link})
+            j["first_sweep"] = "audit"
+            missing.append(j)
+        new += missing
+        health["audit_week"] = week
+        health["audit_result"] = {"week": week, "checked": checked, "missing": len(missing)}
+        health["today"]["audit"] = health["audit_result"]
+        log(f"Weekly check: {checked} open Canadian role(s) listed; {len(missing)} had never been sent → sheet")
+
     new_ca = sum(in_canada(j["location"]) for j in new)
     log(f"{relevant} relevant of {len(all_jobs)} total → {len(new)} new ({new_ca} Canadian)")
     health["today"]["new_canada"] = health["today"].get("new_canada", 0) + new_ca
@@ -1736,6 +1835,10 @@ def run():
         out = NEW_DIR / f"{NOW:%Y-%m-%dT%H-%M-%SZ}.json"
         out.write_text(json.dumps(new + upgrades, indent=1, ensure_ascii=False))
         health["today"]["new_jobs"] += len(new)
+        for j in new + [u for u in upgrades if u.get("link")]:
+            sent["links"][clean_link(j["link"])] = NOW.isoformat()[:10]
+            for k in job_keys(j.get("company", ""), j.get("role", ""), j.get("location", "")):
+                sent["keys"][k] = NOW.isoformat()
 
         health["today"]["target_new"] = health["today"].get("target_new", 0) + sum(j["target"] for j in new)
 
@@ -1748,6 +1851,7 @@ def run():
         sweep = [j for j in new if j.get("first_sweep") == "target"]
         repo_sweep = [j for j in new if j.get("first_sweep") == "repo"]
         rescue = [j for j in new if j.get("first_sweep") == "rescue"]
+        audit = [j for j in new if j.get("first_sweep") == "audit"]
         new_live = [j for j in new if not j.get("first_sweep")]
 
         def sweep_lines(jobs):
@@ -1783,8 +1887,16 @@ def run():
                  + sweep_lines(sorted(rescue, key=lambda j: (not in_bc(j["location"]), -(j.get("fit") or 0)))),
                  priority=4, tags=["briefcase"])
 
+        if audit:
+            push(f"🔎 Weekly check: {len(audit)} open Canadian role{'s' if len(audit) != 1 else ''} never reached your sheet",
+                 "They were marked seen but never sent (a bug somewhere). Added to your sheet now.\n"
+                 + sweep_lines(sorted(audit, key=lambda j: (not in_bc(j["location"]), -(j.get("fit") or 0)))),
+                 priority=4, tags=["mag"])
+
+        # Dec 8 2026: an immediate push only for BC, the rest of Canada and target companies.
+        # Other US roles still go to the sheet, and the good ones come in the 8am short list.
         def worth_a_push(j):
-            return in_canada(j["location"]) or j.get("target") or (j.get("fit") or 0) >= PUSH_FIT_FLOOR_US
+            return in_canada(j["location"]) or j.get("target")
         loud = [j for j in new_live if worth_a_push(j)]
         quiet = [j for j in new_live if not worth_a_push(j)]
         for j in loud[:MAX_INDIVIDUAL_PUSHES]:
@@ -1803,12 +1915,7 @@ def run():
                  "\n".join(f"• {place_mark(j['location'])}{star(j)}{j['company']} — {j['role']}" for j in rest[:40]),
                  tags=["briefcase"])
         if quiet:
-            push(f"+{len(quiet)} lower-priority US roles",
-                 "In the sheet, not worth a push each (US, no description to score yet; "
-                 "the Mac backfill fills it in):\n"
-                 + "\n".join(f"• {j['company']} — {j['role']}"
-                              + (f" ({j['fit']}/10)" if j.get("fit") else "") for j in quiet[:40]),
-                 priority=2, tags=["briefcase"])
+            log(f"{len(quiet)} US role(s) added without a push (they're in the sheet; the best come in the 8am short list)")
 
     # prune old new-job files
     for f in NEW_DIR.glob("*.json"):
@@ -1819,7 +1926,13 @@ def run():
         except ValueError:
             pass
 
+    morning_shortlist(health)
     daily_summary(health)
+    cutoff_l = (NOW - timedelta(days=SENT_LINK_DAYS)).isoformat()[:10]
+    cutoff_k = (NOW - timedelta(days=SENT_KEY_DAYS)).isoformat()
+    sent["links"] = {k: v for k, v in sent["links"].items() if v >= cutoff_l}
+    sent["keys"] = {k: v for k, v in sent["keys"].items() if v >= cutoff_k}
+    save_json(SENT_FILE, sent)
 
     save_json(SEEN_FILE, seen)
     save_json(HEALTH_FILE, health)
