@@ -388,6 +388,19 @@ TARGET_WORKERS = 8                # careers feeds polled in parallel
 WORKDAY_RETRY_HOURS = 6           # after Workday refuses us (HTTP 429), leave it alone this long
 WORKDAY_ALERT_EVERY_HOURS = 48    # one low-priority reminder while Workday stays blocked
 TARGET_STAR = "⭐"                # shown in the push title for jobs at a target company
+# Dec 8 2026: Canadian roles open since before Oct 7 that never reached the sheet (see run()).
+RESCUE_1208 = [
+    "campus-globalcareers-atlassian.icims.com/jobs/26275",   # Atlassian SWE Intern, Burnaby/Vancouver/Richmond
+    "responsiveads-inc/j/493EAC12D6",                        # ResponsiveAds Full-Stack Intern, Vancouver
+    "doordashcanada/jobs/8170944",                           # DoorDash SWE Intern, Toronto
+    "zip/2bc7327b",                                          # Zip SWE Intern, Toronto
+    "grassvalley.applytojob.com/apply/r0V942NWEh",           # Grass Valley Software Development Intern, Montreal
+    "eightfold.ai/careers/job/446721109229",                 # Qualcomm Sensors Subsystem Intern, Markham
+    "khanacademy/jobs/8250259",                              # Khan Academy SWE Intern, remote US + Canada
+    "realmalliance/a8a2f78e",                                # Realm SWE Intern, remote Canada
+    "Intern--AI-Machine-Learning-Developer_Req195010",       # Home Depot Canada AI/ML Developer Intern, Toronto
+]
+BC_MARK = "🏔️"                    # Dec 8 2026: BC jobs get a mountain instead of the 🇨🇦, so they stand out
 TARGET_BACKLOG_FILE_NAME = "target_backlog.csv"   # US roles found on a company's first sweep
 REPO_BACKLOG_FILE_NAME = "repo_backlog.csv"       # US roles found on a newly added repo's first load
 DAYTIME_HOURS = range(7, 23)
@@ -568,9 +581,35 @@ def is_relevant(role, location):
     return True
 
 
-def in_canada(location):
+BC_LOC = re.compile(
+    r"\b(british columbia|vancouver|burnaby|richmond|surrey|victoria|kelowna|coquitlam|new westminster|"
+    r"port moody|port coquitlam|langley|abbotsford|chilliwack|delta|squamish|whistler|nanaimo|kamloops|"
+    r"prince george|north vancouver|west vancouver|maple ridge|white rock|saanich|esquimalt|courtenay|"
+    r"penticton|vernon|cranbrook|nelson|campbell river|lower mainland|metro vancouver|fraser valley)\b"
+    r"|,\s*bc\b|\(bc\)", re.I)
+
+
+def in_bc(location):
+    """Dec 8 2026. A Canadian location in British Columbia ("Richmond, VA" and "Surrey, UK" stay out
+    because the location must pass in_canada() too, and "Remote, Canada" is not BC)."""
     loc = location or ""
-    return bool(re.search(CANADA_LOC, loc.lower()) or re.search(CANADA_CODES, loc))
+    return in_canada(loc) and bool(BC_LOC.search(loc))
+
+
+def place_mark(location):
+    """🏔️ for BC, 🇨🇦 for the rest of Canada, nothing for the US."""
+    return f"{BC_MARK} " if in_bc(location) else ("🇨🇦 " if in_canada(location) else "")
+
+
+US_VANCOUVER = re.compile(r"\bvancouver\s*,?\s*(wa|washington)\b", re.I)
+PAREN_PROV = re.compile(r"\((ON|BC|QC|AB|MB|SK|NS|NB|NL|PE|YT|NT|NU)\)")
+
+
+def in_canada(location):
+    # Dec 8 2026: "Vancouver, WA" is in the US (it was matching "vancouver"), and Job Bank style
+    # "Kelowna (BC)" now counts like "Kelowna, BC".
+    loc = US_VANCOUVER.sub(" ", location or "")
+    return bool(re.search(CANADA_LOC, loc.lower()) or re.search(CANADA_CODES, loc) or PAREN_PROV.search(loc))
 
 
 def careers_location_ok(location):
@@ -1299,7 +1338,8 @@ def new_day(health):
 
 def summary_text(t):
     problems = sorted(set(t.get("problems", [])))
-    text = (f"{t.get('runs', 0)} runs · {t.get('new_jobs', 0)} new jobs ({t.get('new_canada', 0)} 🇨🇦)"
+    text = (f"{t.get('runs', 0)} runs · {t.get('new_jobs', 0)} new jobs ({t.get('new_canada', 0)} 🇨🇦, "
+            f"{t.get('new_bc', 0)} of them {BC_MARK} BC)"
             f" ({t.get('visa_dropped', 0)} US roles skipped for citizenship/no sponsorship)\n"
             + (f"{t['us_low_fit']} US roles at fit {US_FIT_CUTOFF} or under saved to data/{US_LOW_FIT_FILE_NAME}\n"
                if t.get("us_low_fit") else "")
@@ -1574,9 +1614,32 @@ def run():
         new.append(j)
     if len(vansh) > 3000:
         seen["vansh"] = dict(list(vansh.items())[-3000:])
+    # One-time rescue (Dec 8 2026). On the very first run (Oct 7) every posting already open went
+    # to data/backlog.csv and was marked seen, Canadian ones included, so they never reached the
+    # sheet. A Dec 8 audit (every Canadian intern/co-op role the sources list, checked against
+    # job_queue.xlsx) found these still open and never in the sheet. Each is sent once, from
+    # whichever source still lists it, with one summary push. The flag is set after the first run
+    # that finds them, so they never come back.
+    if not first_run and not health.get("backlog_rescue_1208"):
+        rescued, taken = [], set()
+        for j in all_jobs:
+            link = j.get("link") or ""
+            hit = next((m for m in RESCUE_1208 if m in link), None)
+            if (hit and hit not in taken and j.get("role") and in_canada(j["location"])
+                    and is_relevant(j["role"], j["location"])):
+                taken.add(hit)
+                j["first_sweep"] = "rescue"
+                batch.update(job_keys(j["company"], j["role"], j["location"]) | {j["link"]})
+                rescued.append(j)
+        new += rescued
+        log(f"Backlog rescue: {len(rescued)} of {len(RESCUE_1208)} never-sent Canadian role(s) still open → sheet")
+        if rescued:
+            health["backlog_rescue_1208"] = NOW.isoformat()
+
     new_ca = sum(in_canada(j["location"]) for j in new)
     log(f"{relevant} relevant of {len(all_jobs)} total → {len(new)} new ({new_ca} Canadian)")
     health["today"]["new_canada"] = health["today"].get("new_canada", 0) + new_ca
+    health["today"]["new_bc"] = health["today"].get("new_bc", 0) + sum(in_bc(j["location"]) for j in new)
 
     for j in new:
         seen["links"][j["link"]] = NOW.isoformat()[:10]
@@ -1684,10 +1747,11 @@ def run():
                                 j["source"] != "LinkedIn", -(j.get("fit") or 0)))
         sweep = [j for j in new if j.get("first_sweep") == "target"]
         repo_sweep = [j for j in new if j.get("first_sweep") == "repo"]
+        rescue = [j for j in new if j.get("first_sweep") == "rescue"]
         new_live = [j for j in new if not j.get("first_sweep")]
 
         def sweep_lines(jobs):
-            return "\n".join(f"• {star(j)}{j['company']} — {j['role']}"
+            return "\n".join(f"• {BC_MARK + ' ' if in_bc(j['location']) else ''}{star(j)}{j['company']} — {j['role']}"
                              + (f" ({j['fit']}/10)" if j.get("fit") else "") for j in jobs[:40])
         sweep_t = [j for j in sweep if j.get("target")]
         sweep_ca = [j for j in sweep if not j.get("target")]
@@ -1712,6 +1776,13 @@ def run():
                  + sweep_lines(sorted(repo_sweep, key=lambda j: -(j.get("fit") or 0))),
                  priority=4, tags=["briefcase"])
 
+        if rescue:
+            push(f"🇨🇦 {len(rescue)} open Canadian role{'s' if len(rescue) != 1 else ''} you never got",
+                 "Open since before the watcher started (Oct 7), so they were parked in "
+                 "data/backlog.csv instead of your sheet. Still open today. Now added to your sheet.\n"
+                 + sweep_lines(sorted(rescue, key=lambda j: (not in_bc(j["location"]), -(j.get("fit") or 0)))),
+                 priority=4, tags=["briefcase"])
+
         def worth_a_push(j):
             return in_canada(j["location"]) or j.get("target") or (j.get("fit") or 0) >= PUSH_FIT_FLOOR_US
         loud = [j for j in new_live if worth_a_push(j)]
@@ -1720,7 +1791,7 @@ def run():
             jd_note = "JD ✓" if len(j["jd"]) >= JD_MIN_CHARS else "needs JD"
             fit_note = f"fit {j['fit']}/10 · " if j.get("fit") else ""
             visa_note = f" · visa: {j['visa']}" if j["visa"] else ""
-            flag = "🇨🇦 " if in_canada(j["location"]) else ""
+            flag = place_mark(j["location"])
             push(f"{flag}{star(j)}{j['company']}",
                  f"{j['role']}\n{fit_note}{j['location'] or '—'} · {j['source']} · {jd_note}{visa_note}",
                  click=j["link"],
@@ -1729,7 +1800,8 @@ def run():
         if len(loud) > MAX_INDIVIDUAL_PUSHES:
             rest = loud[MAX_INDIVIDUAL_PUSHES:]
             push(f"+{len(rest)} more new jobs",
-                 "\n".join(f"• {star(j)}{j['company']} — {j['role']}" for j in rest[:40]), tags=["briefcase"])
+                 "\n".join(f"• {place_mark(j['location'])}{star(j)}{j['company']} — {j['role']}" for j in rest[:40]),
+                 tags=["briefcase"])
         if quiet:
             push(f"+{len(quiet)} lower-priority US roles",
                  "In the sheet, not worth a push each (US, no description to score yet; "

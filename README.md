@@ -25,7 +25,8 @@ Hourly cloud check for new SWE / data **intern and co-op** postings in Canada an
 - **Roles (SWE first):** intern or co-op titles in software, full-stack, backend, frontend, mobile, cloud/devops, ML/AI engineering, data engineering or data science. Senior, PhD/master's, QA/test, IT support, PM, hardware/embedded, research-only and French-required titles are dropped outright (`EXCLUDE_WORDS`).
   - Analyst, business intelligence, verification, architect, consultant and solutions-engineer titles, plus team/domain words (manufacturing, marketing, sales, recruiting, HR, accounting, legal, clinical, supplier), are *soft* drops (`SOFT_EXCLUDE_WORDS`): they only disqualify a title with no real engineering anchor in it. "Technical Analyst Intern" still goes; "Software Development Intern - Identity Verification" and "Software Engineering Intern - AI, Automation and Business Intelligence" are kept.
 - **US fit cutoff (Dec 4 2026):** a US role that scores 6/10 or lower is not sent to the sheet; it goes to `data/us_low_fit.csv` instead (`US_FIT_CUTOFF`). Canadian roles, target-company (⭐) roles and roles with no description to score are never cut.
-- **Locations:** all of Canada and all of the US from the repos. LinkedIn searches Canada and BC.
+- **Locations:** all of Canada and all of the US from the repos. LinkedIn searches Canada and BC. "Vancouver, WA" counts as US (it used to be read as Canada).
+- **Workday from the Mac (Dec 8 2026):** Workday refuses GitHub, so `sync.py` on the Mac reads ~70 Workday boards (RBC, TD, BMO, CIBC, Manulife, Autodesk, BCI, Corpay, Trimble, NVIDIA, SOTI, ...) from the home connection every 2 hours (half the boards per pass) and adds new Canadian intern/co-op roles straight to the sheet, with its own ntfy pushes when `NTFY_TOPIC` is in the Mac's `.env`.
 - **US eligibility** (I need sponsorship for the US; Canadian roles are never filtered on this). A US role is dropped if:
   - Simplify marks it 🛂 or 🇺🇸, or
   - its job description asks for US citizenship, a security clearance or ITAR "U.S. person" status, or says it won't sponsor.
@@ -55,6 +56,7 @@ Hourly cloud check for new SWE / data **intern and co-op** postings in Canada an
 - Everything else — US roles under 7/10 or with no score — arrives as one quiet digest push per run. Those jobs are still written to `data/new` and still reach `job_queue.xlsx`; they just don't each ring the phone.
 - 🚨 when LinkedIn fails on both Apify and JobSpy, or the run crashes.
 - ⚠️ when Apify fails but JobSpy covered it, LinkedIn returns 0 for 3 daytime runs, a repo fails 3 runs in a row, a target company's careers feed fails 6 runs in a row (once a day at most), LinkedIn hits the per-run cap, or GitHub skips runs.
+- 🏔️ instead of 🇨🇦 for jobs in BC (Dec 8 2026), in single pushes and in summary lists. The daily summary counts BC jobs separately.
 - 📋 a daily summary at 9pm. **If it doesn't arrive, something is broken: check the Actions tab and LinkedIn manually.**
 
 ## Secrets
