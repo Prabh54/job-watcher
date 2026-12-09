@@ -229,7 +229,7 @@ ROLE_WORDS = (
     # Dec 9 2026, from the Discord comparison: RBC "Data Team Co-op" (Vancouver), LodgeLink "Intern,
     # Integrations Engineer", Huawei "Co-op Researcher - LLMs Computer Vision", Qualcomm "Deep
     # Learning Research Internship" all hit no role word.
-    r"data team|integrations? engineer\w*|deep learning|llms?|computer vision|nlp|embodied ai|physical ai)\b"
+    r"data team|integrations engineer\w*|deep learning|llms?|computer vision|nlp|embodied ai|physical ai)\b"
 )
 # Hard disqualifiers: these kill a title wherever they appear. Wrong level, wrong degree,
 # wrong discipline, or a role I actively don't want (QA/test, IT support, PM).
