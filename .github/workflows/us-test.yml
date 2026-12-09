@@ -1,0 +1,24 @@
+name: us-test
+# One-off dry run (Dec 8 2026) of the US filter; us-filter branch only. DRY_RUN=1, no Apify token,
+# nothing committed.
+on:
+  push:
+    branches: [us-filter]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - run: |
+          DRY_RUN=1 python -c "
+          import json, watcher as W
+          h = json.load(open('data/health.json')); h['last_linkedin_ok'] = W.NOW.isoformat(); json.dump(h, open('data/health.json','w'))
+          W.run()
+          "
+          ls -la data/us_no_canada.csv 2>/dev/null && tail -5 data/us_no_canada.csv || echo "no us_no_canada.csv this run"
