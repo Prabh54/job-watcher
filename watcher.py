@@ -388,6 +388,18 @@ TARGET_WORKERS = 8                # careers feeds polled in parallel
 WORKDAY_RETRY_HOURS = 6           # after Workday refuses us (HTTP 429), leave it alone this long
 WORKDAY_ALERT_EVERY_HOURS = 48    # one low-priority reminder while Workday stays blocked
 TARGET_STAR = "⭐"                # shown in the push title for jobs at a target company
+# Dec 8 2026: Canadian roles open since before Oct 7 that never reached the sheet (see run()).
+RESCUE_1208 = [
+    "campus-globalcareers-atlassian.icims.com/jobs/26275",   # Atlassian SWE Intern, Burnaby/Vancouver/Richmond
+    "responsiveads-inc/j/493EAC12D6",                        # ResponsiveAds Full-Stack Intern, Vancouver
+    "doordashcanada/jobs/8170944",                           # DoorDash SWE Intern, Toronto
+    "zip/2bc7327b",                                          # Zip SWE Intern, Toronto
+    "grassvalley.applytojob.com/apply/r0V942NWEh",           # Grass Valley Software Development Intern, Montreal
+    "eightfold.ai/careers/job/446721109229",                 # Qualcomm Sensors Subsystem Intern, Markham
+    "khanacademy/jobs/8250259",                              # Khan Academy SWE Intern, remote US + Canada
+    "realmalliance/a8a2f78e",                                # Realm SWE Intern, remote Canada
+    "Intern--AI-Machine-Learning-Developer_Req195010",       # Home Depot Canada AI/ML Developer Intern, Toronto
+]
 BC_MARK = "🏔️"                    # Dec 8 2026: BC jobs get a mountain instead of the 🇨🇦, so they stand out
 TARGET_BACKLOG_FILE_NAME = "target_backlog.csv"   # US roles found on a company's first sweep
 REPO_BACKLOG_FILE_NAME = "repo_backlog.csv"       # US roles found on a newly added repo's first load
@@ -1604,28 +1616,25 @@ def run():
         seen["vansh"] = dict(list(vansh.items())[-3000:])
     # One-time rescue (Dec 8 2026). On the very first run (Oct 7) every posting already open went
     # to data/backlog.csv and was marked seen, Canadian ones included, so they never reached the
-    # sheet. An audit on Dec 8 found Canadian roles from that backlog STILL open (Atlassian's BC
-    # SWE intern, DoorDash Toronto, Zip, Home Depot Canada, ResponsiveAds Vancouver, ...). Any
-    # Canadian, relevant backlog row that a source still lists this run goes to the sheet now,
-    # with one summary push. Runs once; the flag is set only after a successful run.
-    rescue_done = health.get("backlog_rescue_1208")
-    if not first_run and not rescue_done and BACKLOG_FILE.exists():
-        parked = set()
-        with BACKLOG_FILE.open(newline="", encoding="utf-8") as f:
-            for row in csv.reader(f):
-                if len(row) >= 6 and in_canada(row[3]):
-                    parked.add(clean_link(row[5]))
-        rescued = []
+    # sheet. A Dec 8 audit (every Canadian intern/co-op role the sources list, checked against
+    # job_queue.xlsx) found these still open and never in the sheet. Each is sent once, from
+    # whichever source still lists it, with one summary push. The flag is set after the first run
+    # that finds them, so they never come back.
+    if not first_run and not health.get("backlog_rescue_1208"):
+        rescued, taken = [], set()
         for j in all_jobs:
-            if (j.get("link") and clean_link(j["link"]) in parked and j.get("role")
-                    and is_relevant(j["role"], j["location"]) and in_canada(j["location"])
-                    and j["link"] not in batch and not any(k in batch for k in job_keys(j["company"], j["role"], j["location"]))):
-                batch.update(job_keys(j["company"], j["role"], j["location"]) | {j["link"]})
+            link = j.get("link") or ""
+            hit = next((m for m in RESCUE_1208 if m in link), None)
+            if (hit and hit not in taken and j.get("role") and in_canada(j["location"])
+                    and is_relevant(j["role"], j["location"])):
+                taken.add(hit)
                 j["first_sweep"] = "rescue"
+                batch.update(job_keys(j["company"], j["role"], j["location"]) | {j["link"]})
                 rescued.append(j)
         new += rescued
-        log(f"Backlog rescue: {len(rescued)} Canadian role(s) from the Oct 7 backlog are still open → sheet")
-        health["backlog_rescue_1208"] = NOW.isoformat()
+        log(f"Backlog rescue: {len(rescued)} of {len(RESCUE_1208)} never-sent Canadian role(s) still open → sheet")
+        if rescued:
+            health["backlog_rescue_1208"] = NOW.isoformat()
 
     new_ca = sum(in_canada(j["location"]) for j in new)
     log(f"{relevant} relevant of {len(all_jobs)} total → {len(new)} new ({new_ca} Canadian)")
