@@ -1,0 +1,47 @@
+[
+ {
+  "role": "Robotics - Software Development Engineer Intern",
+  "location": "Toronto, Ontario, CAN",
+  "link": "https://www.amazon.jobs/en/jobs/10489593/robotics-software-development-engineer-intern",
+  "jd": "Are you passionate about innovation? Do you want to solve real customer problems through innovative technology? Do you enjoy working on scalable projects in a collaborative team environment? Do you want to see your solutions directly impact millions of customers worldwide?\n\nAt Amazon, we hire the best minds in technology to innovate and build on behalf of our customers. Customer obsession is part of our company DNA, which has made us one of the world's most beloved brands.\n\nWe're looking for curious minds who think big and want to define tomorrow's technology. At Amazon, you'll grow into the high-impact contributor you know you can be, supported by a culture of learning and mentorship. Every day brings exciting new challenges and opportunities for personal growth.\n\nKey job responsibilities\n- Collaborate and communicate effectively with experienced cross-disciplinary Amazonians to design, build, and operate innovative products and services that delight our customers, while participating in technical discussions to drive solutions forward\n- Design and develop scalable solutions using cloud-native architectures and microservices in a large distributed computing environment\n- Participate in code reviews and contribute to technical documentation\n- Build and maintain resilient distributed systems that are scalable, fault-tolerant, and cost-effective\n- Leverage and contribute to the development of GenAI and AI-powered tools to enhance development productivity while staying current with emerging technologies\n- Write clean, maintainable code following best practices and design patterns\n- Work in an agile environment practicing CI/CD principles while participating in operational responsibilities including on-call duties\n- Demonstrate operational excellence through monitoring, troubleshooting, and resolving production issues\n- Design, develop and test software components that interact with fulfillment center technologies, such as robotics, material handling equipment, computer vision, and cloud services\n\nA day in the life\nAs an intern, you will be matched to a manager and a mentor, and will have the opportunity to influence the evolution of Amazon technology early in your career. \n\nIn addition to working on an impactful project, you will have the opportunity to engage with Amazonians for both personal and professional development, expand your network, and participate in activities with other interns throughout your internship. No matter the location of your internship, we give you the tools to own your project and learn in a real-world setting.\n\n- Must be 18 years of age or older \n- Currently enrolled in Bachelor's degree or above in Computer Science, Computer Engineering, Data Science, Information Systems, or related STEM fields \n- Demonstrated experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript \n- Demonstrated experience one or more of the following: Data structures implementation, Basic algorithm development, Object-oriented design principles",
+  "company": "Amazon",
+  "source": "Career page",
+  "posted": "",
+  "visa": "",
+  "target": true,
+  "id": "04bb9ce534",
+  "found_at": "2026-12-09T14:05-07:00",
+  "fit": 7,
+  "fit_why": "Robotics fulfillment-center software; distributed systems, but hardware-adjacent domain"
+ },
+ {
+  "company": "Motorola Solutions",
+  "role": "Audio Software Engineering Intern (Summer 2027)",
+  "location": "Plantation, FL",
+  "link": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71567",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "sponsors ✅",
+  "target": true,
+  "id": "2040d3ad3a",
+  "found_at": "2026-12-09T14:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ },
+ {
+  "company": "Motorola Solutions",
+  "role": "Edge AI Engineering Intern (Summer 2027)",
+  "location": "Plantation, FL",
+  "link": "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R71568",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "sponsors ✅",
+  "target": true,
+  "id": "820d99d225",
+  "found_at": "2026-12-09T14:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ }
+]
