@@ -263,6 +263,15 @@ CANADA_EMPLOYERS = [
     dict(name="WildBrain", aliases=["wildbrain"], prefix=["wildbrain"], feeds=[["smartrecruiters", "wildbrain"]]),
     dict(name="ThoughtExchange", aliases=["thoughtexchange", "thought exchange"], prefix=["thoughtexchange"],
          feeds=[["greenhouse", "thoughtexchange"]]),
+    # Dec 9 2026: companies csjobs.ca posted that no watcher source covered (TechInsights Ottawa
+    # software co-ops, Citco Toronto SWE intern, Hammond Power Solutions Guelph software/AI co-ops).
+    dict(name="TechInsights", aliases=["techinsights", "tech insights"], prefix=["techinsights"],
+         feeds=[["jazzhr", "techinsights"]]),
+    dict(name="Citco", aliases=["citco", "the citco group", "citco group"], prefix=["citco"],
+         feeds=[["oracle", "fa-euxc-saasfaprod1.fa.ocs.oraclecloud.com", "CX_1"]]),
+    dict(name="Hammond Power Solutions", aliases=["hammond power solutions", "hammond power", "hps"],
+         prefix=["hammond power"],
+         feeds=[["ultipro", "https://recruiting.ultipro.ca/HAM5000HAMM/JobBoard/d886e470-2a21-498f-9532-54d7b09cb302"]]),
 ]
 for _c in CANADA_EMPLOYERS:
     _c.update(band="Canadian employer", canada_only=True)
@@ -717,12 +726,66 @@ def f_smartrecruiters(company):
     return out
 
 
+def f_jazzhr(sub):
+    """JazzHR boards ({sub}.applytojob.com/apply), e.g. TechInsights. Added Dec 9 2026."""
+    page = _get(f"https://{sub}.applytojob.com/apply").text
+    out, seen = [], set()
+    for li in re.split(r'(?i)<li[^>]*class="[^"]*list-group-item', page)[1:]:
+        a = re.search(r'(?is)<a[^>]+href="(https://[^"]+/apply/[A-Za-z0-9]+/[^"]+)"[^>]*>(.*?)</a>', li)
+        if not a or a.group(1) in seen:
+            continue
+        seen.add(a.group(1))
+        loc = re.search(r"(?is)fa-map-marker[^>]*>\s*</i>(.*?)</li>", li)
+        out.append(dict(role=_text(a.group(2)), location=_text(loc.group(1)) if loc else "", link=a.group(1), jd=""))
+    return out
+
+
+def f_oracle(host, site):
+    """Oracle Recruiting Cloud (CandidateExperience) public job search, e.g. Citco. Added Dec 9 2026."""
+    out, seen = [], set()
+    for term in SEARCH_TERMS:
+        d = _get(f"https://{host}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true"
+                 f"&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber={site},"
+                 f"keyword={quote(term)},limit=200,sortBy=POSTING_DATES_DESC").json()
+        for it in d.get("items", []):
+            for r in it.get("requisitionList", []):
+                link = f"https://{host}/hcmUI/CandidateExperience/en/sites/{site}/job/{r.get('Id')}"
+                if link in seen:
+                    continue
+                seen.add(link)
+                out.append(dict(role=r.get("Title", ""), location=r.get("PrimaryLocation", ""), link=link, jd=""))
+    return out
+
+
+def f_ultipro(base):
+    """UKG / UltiPro job boards (recruiting.ultipro.ca/.../JobBoard/<id>), e.g. Hammond Power
+    Solutions. Added Dec 9 2026."""
+    base = base.rstrip("/")
+    body = {"opportunitySearch": {"Top": 200, "Skip": 0, "QueryString": "",
+                                  "OrderBy": [{"Value": "postedDateDesc", "PropertyName": "PostedDate", "Ascending": False}],
+                                  "Filters": [{"t": "TermsSearchFilterDto", "fieldName": n, "extra": None, "values": []}
+                                              for n in (4, 5, 6)]},
+            "matchCriteria": {"PreferredJobs": [], "Educations": [], "LicenseAndCertifications": [], "Skills": [],
+                              "hasNoLicenses": False, "SkippedSkills": []}}
+    r = HTTP.post(f"{base}/JobBoardView/LoadSearchResults", json=body, timeout=TIMEOUT)
+    r.raise_for_status()
+    out = []
+    for o in r.json().get("opportunities", []):
+        locs = o.get("Locations") or []
+        a = (locs[0].get("Address") or {}) if locs else {}
+        place = ", ".join(x for x in (a.get("City"), (a.get("State") or {}).get("Code"), (a.get("Country") or {}).get("Code")) if x)
+        out.append(dict(role=o.get("Title", ""), location=place,
+                        link=f"{base}/OpportunityDetail?opportunityId={o.get('Id')}", jd=""))
+    return out
+
+
 READERS = {
     "greenhouse": f_greenhouse, "lever": f_lever, "ashby": f_ashby, "workday": f_workday,
     "rmk": f_rmk, "amazon": f_amazon, "microsoft": f_microsoft, "atlassian": f_atlassian,
     "jobvite": f_jobvite, "icims": f_icims, "rippling": f_rippling, "radancy": f_radancy,
     "avature": f_avature, "google": f_google, "bamboohr": f_bamboohr,
     "workable": f_workable, "recruitee": f_recruitee, "breezy": f_breezy, "smartrecruiters": f_smartrecruiters,
+    "jazzhr": f_jazzhr, "oracle": f_oracle, "ultipro": f_ultipro,
 }
 
 
