@@ -1,0 +1,209 @@
+{
+ "a": {
+  "status": 200,
+  "total": 474,
+  "keyword": "intern",
+  "titles": [
+   [
+    "Senior Specialist, Private Assets Reporting",
+    "Telangana, India"
+   ],
+   [
+    "Assistant Vice President, Private Assets Reporting \u2013 Client & Product Transformation",
+    "Telangana, India"
+   ],
+   [
+    "Fund Services.Supervisor",
+    "Makati City, Manila, Philippines"
+   ],
+   [
+    "Fund Services.Supervisor",
+    "Philippines"
+   ],
+   [
+    "VP - Loan Operations",
+    "Co. Dublin, Ireland"
+   ],
+   [
+    "VP - Loan Operations",
+    "Dublin, Co. Dublin, Ireland"
+   ],
+   [
+    "Vice President, Fund Accounting - Private Assets",
+    "Dallas, TX, United States"
+   ],
+   [
+    "AVP - Fund Accounting (Hedge Funds)",
+    "Dublin, Co. Dublin, Ireland"
+   ],
+   [
+    "Senior Vice President, Fund Accounting \u2013 Private Assets",
+    "Toronto, ON, Canada"
+   ],
+   [
+    "Supervisor, Fund Accounting - Private Assets",
+    "Dallas, TX, United States"
+   ],
+   [
+    "Senior Vice President, Client Services \u2013 Hedge Funds",
+    "Miami, FL, United States"
+   ],
+   [
+    "AEOI Senior Specialist",
+    "Dublin, Co. Dublin, Ireland"
+   ],
+   [
+    "Vice President - Fund Accounting, Real Assets",
+    "Toronto, ON, Canada"
+   ],
+   [
+    "Assistant Vice President, Data Transformation",
+    "NS, Canada"
+   ],
+   [
+    "Fund Services.Assistant Vice President",
+    "Changi, Tanah Merah, Singapore"
+   ]
+  ]
+ },
+ "b": {
+  "status": 200,
+  "total": 474,
+  "keyword": "intern",
+  "titles": [
+   [
+    "Investor Relations Intern",
+    "Co. Dublin, Ireland"
+   ],
+   [
+    "Senior Auditor (Internal Audit)",
+    "Dublin, Co. Dublin, Ireland"
+   ],
+   [
+    "Software Engineering Intern",
+    "Toronto, ON, Canada"
+   ],
+   [
+    "Citco Vilnius Internship Program Winter 2026/2027 - RA Client Services",
+    "Lithuania"
+   ],
+   [
+    "Citco Vilnius Internship Program Autumn/Winter 2026 - Business Analyst",
+    "Lithuania"
+   ],
+   [
+    "Citco Vilnius Internship Program Winter 2026/2027 - UAT Testing",
+    "Vilniaus Apskritis, Lithuania"
+   ],
+   [
+    "Citco Vilnius Internship Program Autumn/Winter 2026 - CoSec Department (Corporate Team)",
+    "Vilniaus Apskritis, Lithuania"
+   ],
+   [
+    "Associate Data Analyst",
+    "Telangana, India"
+   ],
+   [
+    "AEOI Supervisor",
+    "Dublin, Co. Dublin, Ireland"
+   ],
+   [
+    "IT.Intern",
+    "Pampanga, Manila, Philippines"
+   ],
+   [
+    "IT.Intern",
+    "Pampanga, Manila, Philippines"
+   ],
+   [
+    "IT.Intern",
+    "Pampanga, Manila, Philippines"
+   ],
+   [
+    "IT.Intern",
+    "Pampanga, Manila, Philippines"
+   ],
+   [
+    "IT.Intern",
+    "Pampanga, Manila, Philippines"
+   ],
+   [
+    "IT.Intern",
+    "Pampanga, Manila, Philippines"
+   ]
+  ]
+ },
+ "c": {
+  "status": 200,
+  "total": 474,
+  "keyword": "intern",
+  "titles": []
+ },
+ "d": {
+  "status": 200,
+  "total": 94,
+  "keyword": "software engineering intern",
+  "titles": [
+   [
+    "Software Engineering Intern",
+    "Toronto, ON, Canada"
+   ],
+   [
+    "Full Stack Developer (Python, React)",
+    "Makati City, Manila, Philippines"
+   ],
+   [
+    "Team Lead, AI Engineering",
+    "Halifax, NS, Canada"
+   ],
+   [
+    "IT Principal Engineer, Development",
+    "Toronto, ON, Canada"
+   ],
+   [
+    "Senior AI Engineer",
+    "Halifax, NS, Canada"
+   ],
+   [
+    "AI Security Architect",
+    "Toronto, ON, Canada"
+   ],
+   [
+    "IT.Team Lead - Full Stack (Java, React)",
+    "Makati City, Manila, Philippines"
+   ],
+   [
+    "Senior Full Stack Developer",
+    "Toronto, ON, Canada"
+   ],
+   [
+    "IT Team Lead - Full Stack Development",
+    "Toronto, ON, Canada"
+   ],
+   [
+    "Python Developer - Intelligence Automation",
+    "Mumbai, Maharashtra, India"
+   ],
+   [
+    "AI DevOps Engineer",
+    "Dublin, Co. Dublin, Ireland"
+   ],
+   [
+    "Senior Enterprise Architect",
+    "Charlotte, NC, United States"
+   ],
+   [
+    "Senior Enterprise Architect",
+    "Jersey City, NJ, United States"
+   ],
+   [
+    "Procurement Coordinator",
+    "Fort Lauderdale, FL, United States"
+   ],
+   [
+    "IT.Intern",
+    "Pampanga, Manila, Philippines"
+   ]
+  ]
+ }
+}
