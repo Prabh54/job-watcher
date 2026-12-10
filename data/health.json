@@ -20,10 +20,10 @@
  "heartbeat_sent": "2026-12-08",
  "indeed_fail_streak": 0,
  "jobbank_fail_streak": 0,
- "last_active_run": "2026-12-10T00:05:39.686090+00:00",
- "last_indeed_ok": "2026-12-10T00:05:39.686090+00:00",
- "last_linkedin_ok": "2026-12-10T00:05:39.686090+00:00",
- "last_run": "2026-12-10T00:05:39.686090+00:00",
+ "last_active_run": "2026-12-10T01:05:31.583849+00:00",
+ "last_indeed_ok": "2026-12-10T01:05:31.583849+00:00",
+ "last_linkedin_ok": "2026-12-10T01:05:31.583849+00:00",
+ "last_run": "2026-12-10T01:05:31.583849+00:00",
  "linkedin_zero_streak": 0,
  "missed_summary_reported": "2026-10-16",
  "repo_fail_streak": {
@@ -137,7 +137,7 @@
   "Nexii": 0,
   "Nexthop.ai": 0,
   "Nintendo": 0,
-  "Novarc Technologies": 11,
+  "Novarc Technologies": 12,
   "Nutanix": 0,
   "OpusClip": 0,
   "PayByPhone": 0,
@@ -327,20 +327,20 @@
  ],
  "today": {
   "date": "2026-12-09",
-  "linkedin_results": 1174,
-  "linkedin_runs": 11,
+  "linkedin_results": 1260,
+  "linkedin_runs": 12,
   "new_bc": 8,
-  "new_canada": 55,
-  "new_jobs": 67,
+  "new_canada": 58,
+  "new_jobs": 71,
   "problems": [
    "⚠️ Apify failed, used JobSpy backup",
    "⚠️ Novarc Technologies careers feed failing"
   ],
-  "runs": 11,
+  "runs": 12,
   "target_new": 12,
-  "us_low_fit": 8,
+  "us_low_fit": 9,
   "us_no_canada": 9,
-  "visa_dropped": 9
+  "visa_dropped": 10
  },
  "workday_blocked_at": "2026-12-09T20:05:38.612666+00:00",
  "yesterday": {
