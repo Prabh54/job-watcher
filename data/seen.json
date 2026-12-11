@@ -146,6 +146,7 @@
   "asml|internship data scientist|us": "2026-11-13T01:05:31.846846+00:00",
   "asml|internship devops ai engineer|us": "2026-12-09T19:05:34.792333+00:00",
   "asml|internship euv data science and analytics|us": "2026-11-13T19:59:24.211667+00:00",
+  "asml|internship euv software engineer|us": "2026-12-11T22:05:32.158311+00:00",
   "asml|internship generative ai developer|us": "2026-11-16T18:05:26.455535+00:00",
   "asml|internship software engineer|us": "2026-11-25T21:05:36.235183+00:00",
   "asml|internship timing and energy software|us": "2026-11-25T21:05:36.235183+00:00",
@@ -258,7 +259,6 @@
   "bosch group|creative intern ai automation summer 2027 diablo tools|us": "2026-11-30T17:05:27.729158+00:00",
   "bosch group|digital design intern ai automation summer 2027 diablo tools|us": "2026-11-30T17:05:27.729158+00:00",
   "bosch group|video production intern ai automation summer 2027 diablo tools|us": "2026-11-30T17:05:27.729158+00:00",
-  "bose|agentic ai engineering co op active noise cancellation fall 2027|us": "2026-11-11T22:05:29.394151+00:00",
   "bose|agentic ai engineering co op active noise cancellation|us": "2026-11-12T00:05:31.251848+00:00",
   "bose|audio machine learning co op|us": "2026-11-12T20:21:43.858093+00:00",
   "bose|data engineer co op|us": "2026-11-12T00:05:31.251848+00:00",
@@ -593,6 +593,7 @@
   "genentech|2027 summer intern ai for drug discovery aidd|us": "2026-11-20T14:05:39.252302+00:00",
   "genentech|2027 summer intern ai for drug discovery|us": "2026-11-23T22:05:29.275381+00:00",
   "genentech|2027 summer intern computational biology and medicine ai for drug response modeling|us": "2026-12-10T23:05:27.258680+00:00",
+  "genentech|2027 summer intern generative ai scientific reasoning ai for biology translation aibt|us": "2026-12-11T22:05:32.158311+00:00",
   "genentech|2027 summer intern multimodal ai lab automation|other": "2026-12-11T01:05:39.714109+00:00",
   "genentech|2027 summer intern multimodal ai lab automation|us": "2026-12-10T17:05:30.484154+00:00",
   "genentech|2027 summer intern software engineer robotics lab automation|us": "2026-11-23T19:05:25.019680+00:00",
@@ -1065,7 +1066,6 @@
   "motorola solutions|software engineer cybersecurity services 2027 summer internship|us": "2026-12-11T19:05:42.156105+00:00",
   "motorola solutions|software engineer intern|us": "2026-11-12T00:05:31.251848+00:00",
   "motorola solutions|software engineering intern 2027 internship program|us": "2026-11-24T18:05:36.510622+00:00",
-  "motorola solutions|software engineering intern 2027 summer internship|us": "2026-11-11T22:05:29.394151+00:00",
   "motorola solutions|software system technologist intern summer 2027 internship|us": "2026-12-10T20:05:31.546488+00:00",
   "multiverse computing|machine learning engineer intern|ca-on": "2026-12-03T17:05:31.592634+00:00",
   "muon space|software engineer intern information systems|us": "2026-11-13T00:05:32.619506+00:00",
@@ -1247,7 +1247,6 @@
   "proofpoint|software engineer intern|ca-on": "2026-12-08T00:05:26.935777+00:00",
   "proofpoint|software engineer intern|us": "2026-12-01T23:05:42.548099+00:00",
   "proofpoint|software engineering intern agentic security|us": "2026-12-02T00:05:26.928080+00:00",
-  "prox shopping|software engineering cloud computing intern unpaid|us": "2026-11-11T22:05:29.394151+00:00",
   "psp investments investissements psp|intern genai and digital workplace january april 2027|ca-qc": "2026-11-20T16:05:32.053166+00:00",
   "psp investments|genai and digital workplace intern|ca-qc": "2026-11-15T18:05:28.136835+00:00",
   "ptc|creo software engineering intern summer 2027|us": "2026-11-19T14:05:32.581968+00:00",
@@ -1905,6 +1904,7 @@
   "york space systems|ground software engineering intern|us": "2026-11-26T21:52:13.240807+00:00",
   "yotta labs|research engineer intern ai systems|ca": "2026-12-09T14:05:29.601179+00:00",
   "zebra technologies|machine learning engineer intern wlan engineer mobile computing|us": "2026-12-04T00:05:36.396451+00:00",
+  "zebra|2027 summer internship us software engineer|us": "2026-12-11T22:05:32.158311+00:00",
   "zebra|2027 summer internship us wlan engineer mobile computing|us": "2026-12-03T22:05:28.128335+00:00",
   "zeek|web design intern|us": "2026-12-01T00:05:30.400836+00:00",
   "zenithon ai|stagiaire apprentissage automatique pour la conception machine learning for design intern|ca-qc": "2026-12-10T17:05:30.484154+00:00",
@@ -7842,6 +7842,7 @@
   "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00358893": "2026-12-11",
   "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359008": "2026-11-30",
   "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359297": "2026-12-09",
+  "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359439": "2026-12-11",
   "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00360239": "2026-12-07",
   "https://zapply.jobs/l/d/workday-aspentech-aspentech-R9459": "2026-12-06",
   "https://zapply.jobs/l/d/workday-astrazeneca-careers-R-263260": "2026-11-03",
@@ -8402,6 +8403,7 @@
   "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-130830": "2026-12-10",
   "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131035": "2026-12-10",
   "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131178": "2026-12-10",
+  "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131185": "2026-12-11",
   "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131324": "2026-12-11",
   "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131522": "2026-12-11",
   "https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-5010": "2026-11-20",
@@ -8528,6 +8530,7 @@
   "https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR103632": "2026-11-02",
   "https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR103636": "2026-11-04",
   "https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR103639": "2026-11-02",
+  "https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR103651": "2026-12-11",
   "https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR103933": "2026-12-03",
   "https://zapply.jobs/l/d/workday-zillow-zillow-group-external-P751630": "2026-10-21",
   "https://zapply.jobs/l/d/workday-zillow-zillow-group-external-P751677": "2026-10-27",
@@ -8739,6 +8742,7 @@
   "warnerbros/global": "warnerbros.wd5.myworkdayjobs.com",
   "wexinc/wexinc": "wexinc.wd5.myworkdayjobs.com",
   "workiva/careers": "workiva.wd503.myworkdayjobs.com",
+  "zebra": "zebra.wd501.myworkdayjobs.com",
   "zebra/zebra-careers": "zebra.wd501.myworkdayjobs.com",
   "zillow/zillow-group-external": "zillow.wd5.myworkdayjobs.com",
   "zoetis/zoetis": "zoetis.wd5.myworkdayjobs.com"
@@ -8923,6 +8927,12 @@
    "location": "San Jose, CA, USA",
    "role": "Internship-Algorithm/Deep Learning",
    "since": "2026-12-09"
+  },
+  "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359439": {
+   "company": "ASML",
+   "location": "San Diego, CA, USA",
+   "role": "Internship-EUV Software Engineer",
+   "since": "2026-12-11"
   },
   "https://zapply.jobs/l/d/workday-aspentech-aspentech-R9459": {
    "company": "AspenTech",
@@ -9194,6 +9204,12 @@
    "role": "2027 Summer Intern - Systems Biology AI for Biology Translation (AIBT)",
    "since": "2026-12-03"
   },
+  "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-131185": {
+   "company": "Genentech",
+   "location": "South San Francisco",
+   "role": "2027 Summer Intern - Generative AI & Scientific Reasoning AI for Biology Translation (AIBT)",
+   "since": "2026-12-11"
+  },
   "https://zapply.jobs/l/d/workday-rockwellautomation-external-rockwell-aut-R26-5010": {
    "company": "Rockwell Automation",
    "location": "Mayfield Heights, Ohio, United...",
@@ -9247,6 +9263,12 @@
    "location": "Malvern, PA",
    "role": "College to Corporate IT Internship - Data Science (PA)",
    "since": "2026-12-07"
+  },
+  "https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR103651": {
+   "company": "Zebra",
+   "location": "Lincolnshire, Illinois",
+   "role": "2027 Summer Internship (US) - Software Engineer",
+   "since": "2026-12-11"
   }
  }
 }
