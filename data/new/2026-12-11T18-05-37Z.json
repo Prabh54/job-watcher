@@ -1,0 +1,47 @@
+[
+ {
+  "company": "Huawei Canada",
+  "role": "Intern Engineer - ML Infrastructure",
+  "location": "Waterloo, Ontario, Canada",
+  "link": "https://www.linkedin.com/jobs/view/4501501484/",
+  "source": "LinkedIn",
+  "jd": "Huawei Canada has an immediate 4-8 month internship opening for an Engineer.\n\nAbout the team:\n\nThe Technology Planning and Cooperation Department promotes strategic innovation across all of Huawei Canada. Working with fellow experts, the focus is researching new and upcoming areas of technology as well as strategic planning to help achieve long term vision of Huawei. This department offers a unique opportunity to leverage both technical and business skills.\n\nAbout the job:\n\n\n\n- Develop Lab Agent tools to build, deploy, run, and clean up inference experiments on target hardware.\n- Automate benchmark workloads and define consistent collection of time to first token, decode throughput, and memory usage.\n- Record code revisions, model and configuration identifiers, environment details, raw measurements, and failure logs for each run.\n- Implement timeouts, process cleanup, resource coordination, and explicit handling of failed or incomplete experiments.\n- Build CI checks and regression workflows that connect unit tests, integration tests, and selected hardware experiments.\n- Provide structured results and replay instructions to the Scheduler and evaluation contributors; make failed runs easy to diagnose.\n- Build shared automation with the Scheduler contributor, support engine contributors with repeatable experiments, and implement agreed measurement and reporting protocols with the evaluation contributor. AI coding tools can support the work. You should be able to explain the code you submit, check its behavior, and document the evidence behind your conclusions.\n\nThe total target annual compensation (based on 2,080 hours per year) ranges from $58,000 to $104,000 depending on education, experience, and demonstrated expertise.\n\nJob requirements\n\nAbout the ideal candidate:\n\n\n\n- Currently studying in Computer Science, Software Engineering, Computer Engineering, or a related field.\n- Strong Python fundamentals and practical experience with Linux, shell scripting, and Git.\n- Experience developing automated tests and maintaining a software project beyond a single notebook or demonstration.\n- Familiarity with containers or reproducible environment setup, plus basic CI concepts.\n- Understanding of processes, timeouts, logs, structured data, and debugging across component boundaries.\n- Care with measurement definitions, failure reporting, documentation, and making work reproducible for others.\n- Experience with Docker, pytest, GitHub Actions, or comparable build and test tools is an asset.\n- Exposure to GPU servers, remote execution, system telemetry, databases, or artifact storage is an asset.\n- A project involving benchmark automation, experiment tracking, infrastructure tooling, or reliability improvements is an asset.\n\nAdditional Information:\n\nHuawei Canada is committed to a fair, inclusive, and accessible recruitment process. If you require accommodation during any stage of the hiring process, please let us know and we will work with you to meet your needs.\n\nAll applications for this position are reviewed directly by our hiring team, we do not use artificial intelligence tools to screen or select candidates.",
+  "posted": "2026-12-11",
+  "target": false,
+  "id": "00a5748810",
+  "found_at": "2026-12-11T11:05-07:00",
+  "visa": "",
+  "fit": 7,
+  "fit_why": "Strong Python/CI/testing overlap; ML infra tooling is adjacent, not core ML"
+ },
+ {
+  "company": "Huawei Canada",
+  "role": "Intern Engineer - AI Evaluation",
+  "location": "Waterloo, Ontario, Canada",
+  "link": "https://www.linkedin.com/jobs/view/4501389736/",
+  "source": "LinkedIn",
+  "jd": "Huawei Canada has an immediate 4-8 month internship opening for an Engineer.\n\nAbout the team:\n\nThe Technology Planning and Cooperation Department promotes strategic innovation across all of Huawei Canada. Working with fellow experts, the focus is researching new and upcoming areas of technology as well as strategic planning to help achieve long term vision of Huawei. This department offers a unique opportunity to leverage both technical and business skills.\n\nAbout the job:\n\n\n\n- Turn task and CC requirements into measurable acceptance criteria for workflows, generated artifacts, and inference engines.\n- Build evaluation datasets and test harnesses covering successful executions, known failures, and ambiguous or insufficient evidence.\n- Evaluate Verifier decisions, including false acceptance, false rejection, and appropriate use of an inconclusive result.\n- Analyze execution traces, classify failure causes, and propose targeted changes to CC instructions, workflow choices, or evaluation logic.\n- Design controlled RSI comparisons with held-out tasks, fixed acceptance rules, and checks for regressions or evaluation leakage.\n- Work with the Lab contributor to automate evaluation and version results; prepare promotion or rollback recommendations for review.\n\nThe total target annual compensation (based on 2,080 hours per year) ranges from $58,000 to $104,000 depending on education, experience, and demonstrated expertise.\n\nJob requirements\n\nAbout the ideal candidate:\n\n\n\n- Study in computer science, data science, statistics, engineering, or a related field; equivalent practical project experience is welcome.\n- Working proficiency in Python, data analysis, Git, and building repeatable evaluation scripts.\n- Foundations in machine learning, statistics, and experimental design, including baselines, data splits, and measurement uncertainty.\n- Familiarity with LLM outputs, structured data, and common errors in AI-generated content or code.\n- Ability to distinguish a supported conclusion from an unsupported claim and to investigate contradictory evidence.\n- Clear technical writing and the ability to connect individual failure cases with actionable engineering changes.\n- Experience evaluating LLMs or agents, checking code execution results, or designing benchmark datasets.\n- Exposure to prompt optimization, model routing, error analysis, or supervised fine-tuning.\n- Familiarity with inference metrics such as latency, token throughput, memory use, and output quality.\n\nAdditional Information:\n\nHuawei Canada is committed to a fair, inclusive, and accessible recruitment process. If you require accommodation during any stage of the hiring process, please let us know and we will work with you to meet your needs.\n\nAll applications for this position are reviewed directly by our hiring team, we do not use artificial intelligence tools to screen or select candidates.",
+  "posted": "2026-12-11",
+  "target": false,
+  "id": "a19be45005",
+  "found_at": "2026-12-11T11:05-07:00",
+  "visa": "",
+  "fit": 5,
+  "fit_why": "Evaluation/ML-experimentation role, not software engineering; little LLM-eval overlap"
+ },
+ {
+  "company": "Rockwell Automation",
+  "role": "Intern - Software Developer/Engineering",
+  "location": "Mequon, WI",
+  "link": "https://rockwellautomation.wd1.myworkdayjobs.com/external-rockwell-automation-early-careers/job/Mequon-Wisconsin-United-States/Intern--Software-Developer-Engineering_R26-8666-1",
+  "source": "speedyapply USA",
+  "jd": "",
+  "posted": "",
+  "visa": "check sponsorship",
+  "target": false,
+  "id": "91fa679318",
+  "found_at": "2026-12-11T11:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ }
+]
