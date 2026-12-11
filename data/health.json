@@ -326,6 +326,16 @@
   "Xradar"
  ],
  "today": {
+  "date": "2026-12-11",
+  "linkedin_results": 0,
+  "linkedin_runs": 0,
+  "new_jobs": 0,
+  "problems": [],
+  "runs": 0,
+  "visa_dropped": 0
+ },
+ "workday_blocked_at": "2026-12-11T02:05:40.524892+00:00",
+ "yesterday": {
   "date": "2026-12-10",
   "linkedin_results": 1714,
   "linkedin_runs": 16,
@@ -341,23 +351,5 @@
   "us_low_fit": 5,
   "us_no_canada": 21,
   "visa_dropped": 11
- },
- "workday_blocked_at": "2026-12-11T02:05:40.524892+00:00",
- "yesterday": {
-  "date": "2026-12-09",
-  "linkedin_results": 1461,
-  "linkedin_runs": 16,
-  "new_bc": 8,
-  "new_canada": 59,
-  "new_jobs": 74,
-  "problems": [
-   "⚠️ Apify failed, used JobSpy backup",
-   "⚠️ Novarc Technologies careers feed failing"
-  ],
-  "runs": 17,
-  "target_new": 12,
-  "us_low_fit": 11,
-  "us_no_canada": 14,
-  "visa_dropped": 15
  }
 }
