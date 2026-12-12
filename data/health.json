@@ -20,10 +20,10 @@
  "heartbeat_sent": "2026-12-11",
  "indeed_fail_streak": 0,
  "jobbank_fail_streak": 0,
- "last_active_run": "2026-12-12T21:05:25.587540+00:00",
- "last_indeed_ok": "2026-12-12T21:05:25.587540+00:00",
- "last_linkedin_ok": "2026-12-12T21:05:25.587540+00:00",
- "last_run": "2026-12-12T21:05:25.587540+00:00",
+ "last_active_run": "2026-12-12T22:05:26.264692+00:00",
+ "last_indeed_ok": "2026-12-12T22:05:26.264692+00:00",
+ "last_linkedin_ok": "2026-12-12T22:05:26.264692+00:00",
+ "last_run": "2026-12-12T22:05:26.264692+00:00",
  "linkedin_zero_streak": 0,
  "missed_summary_reported": "2026-10-16",
  "repo_fail_streak": {
@@ -137,7 +137,7 @@
   "Nexii": 0,
   "Nexthop.ai": 0,
   "Nintendo": 0,
-  "Novarc Technologies": 59,
+  "Novarc Technologies": 60,
   "Nutanix": 0,
   "OpusClip": 0,
   "PayByPhone": 0,
@@ -327,8 +327,8 @@
  ],
  "today": {
   "date": "2026-12-12",
-  "linkedin_results": 702,
-  "linkedin_runs": 8,
+  "linkedin_results": 703,
+  "linkedin_runs": 9,
   "new_bc": 0,
   "new_canada": 4,
   "new_jobs": 5,
@@ -336,7 +336,7 @@
    "⚠️ Novarc Technologies careers feed failing",
    "ℹ️ Workday careers pages paused"
   ],
-  "runs": 8,
+  "runs": 9,
   "target_new": 2,
   "us_no_canada": 5,
   "visa_dropped": 0
