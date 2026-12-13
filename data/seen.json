@@ -207,6 +207,7 @@
   "bdo canada|co op or intern full stack developer january 2027|ca-on": "2026-11-20T05:05:29.278267+00:00",
   "bdo canada|full stack developer co op intern|ca-on": "2026-12-05T02:05:28.494116+00:00",
   "bejite|backend development intern|ca-on": "2026-11-23T00:05:32.433489+00:00",
+  "beli|software engineer intern summer 2027|us": "2026-12-13T04:50:37.251056+00:00",
   "benchling|software engineer intern summer 2027|us": "2026-11-23T15:05:29.675230+00:00",
   "best egg|software engineering summer intern|us": "2026-11-26T21:52:13.240807+00:00",
   "betanxt|intern cloud technology infrastructure|us": "2026-11-28T20:05:30.150370+00:00",
@@ -1823,6 +1824,7 @@
   "xradar|software engineer co op|ca-bc": "2026-11-17T14:05:40.562673+00:00",
   "york space systems|ground software engineering intern|us": "2026-11-26T21:52:13.240807+00:00",
   "yotta labs|research engineer intern ai systems|ca": "2026-12-09T14:05:29.601179+00:00",
+  "zebra technologies|2027 summer internship us software engineer|us": "2026-12-13T04:50:37.251056+00:00",
   "zebra technologies|machine learning engineer intern wlan engineer mobile computing|us": "2026-12-04T00:05:36.396451+00:00",
   "zebra technologies|software engineer intern|us": "2026-12-12T00:05:30.797410+00:00",
   "zebra|2027 summer internship us software engineer|us": "2026-12-11T22:05:32.158311+00:00",
@@ -2128,6 +2130,7 @@
   "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship--Business-Systems-AI_J-00355737": "2026-11-03",
   "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-Op--AI-Engineer_J-00355629": "2026-11-09",
   "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Co-Op--Data-Engineer_J-00355626": "2026-10-28",
+  "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-EUV-Software-Engineer_J-00359439": "2026-12-13",
   "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Diego-CA-USA/Internship-Timing-and-Energy-Software_J-00358478": "2026-12-04",
   "https://asml.wd3.myworkdayjobs.com/asmlext1/job/San-Jose-CA-USA/Internship---Frontend-Developer_J-00354852": "2026-10-27",
   "https://asml.wd3.myworkdayjobs.com/asmlext1/job/Wilton-CT-USA/Internship---Data-Scientist_J-00356462": "2026-11-13",
@@ -2245,6 +2248,7 @@
   "https://bci.wd10.myworkdayjobs.com/BCI_Careers/job/Victoria-BC/Investment-Tech-Data---Analytics----Software-Engineer-Co-op-Internship--Winter-2027-or-Winter---Summer-2027-_JR101596": "2026-12-05",
   "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Data---Analytics--January-2027-_JR7061": "2026-10-07",
   "https://bdo.wd3.myworkdayjobs.com/BDO/job/Toronto---Bay-St/Co-op-or-Intern--Full-Stack-Developer--January-2027-_JR7057": "2026-12-05",
+  "https://beli.breezy.hr/p/2fc40eefdc15-software-engineer-intern-summer-2027": "2026-12-13",
   "https://benchmark-space-systems-inc.breezy.hr/p/da54fac87273-software-engineering-intern": "2026-10-27",
   "https://berkshiregrey.bamboohr.com/careers/763/": "2026-10-07",
   "https://biibhr.wd3.myworkdayjobs.com/external/job/Remote-USA/Co-op--Data-Science---AI-Innovation_REQ24209": "2026-10-15",
@@ -8507,6 +8511,7 @@
   "https://zebra.wd501.myworkdayjobs.com/zebra_careers/job/Kennesaw-Georgia/XMLNAME-2027-Summer-Internship--US----Software-Engineer--AI-Features---Product-Convergence--Zebra-Task-Manager_JR103636": "2026-11-04",
   "https://zebra.wd501.myworkdayjobs.com/zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----AI_JR103639": "2026-11-02",
   "https://zebra.wd501.myworkdayjobs.com/zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Data-Scientist_JR103610": "2026-11-02",
+  "https://zebra.wd501.myworkdayjobs.com/zebra_careers/job/Lincolnshire-Illinois/XMLNAME-2027-Summer-Internship--US----Software-Engineer_JR103651": "2026-12-13",
   "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Data-Science-Intern_P751677-1": "2026-11-28",
   "https://zillow.wd5.myworkdayjobs.com/Zillow_Group_External/job/Seattle-WA-2nd-Ave/Software-Development-Engineer---Intern_P751630": "2026-11-28",
   "https://zillow.wd5.myworkdayjobs.com/zillow_group_external/job/Seattle-WA-2nd-Ave/Data-Science-Intern_P751677-1": "2026-10-27",
@@ -8880,12 +8885,6 @@
    "location": "San Jose, CA, USA",
    "role": "Internship-Algorithm/Deep Learning",
    "since": "2026-12-09"
-  },
-  "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359439": {
-   "company": "ASML",
-   "location": "San Diego, CA, USA",
-   "role": "Internship-EUV Software Engineer",
-   "since": "2026-12-11"
   },
   "https://zapply.jobs/l/d/workday-aspentech-aspentech-R9459": {
    "company": "AspenTech",
