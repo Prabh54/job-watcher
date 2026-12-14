@@ -27,10 +27,10 @@
  "heartbeat_sent": "2026-12-13",
  "indeed_fail_streak": 0,
  "jobbank_fail_streak": 0,
- "last_active_run": "2026-12-14T18:05:29.975204+00:00",
- "last_indeed_ok": "2026-12-14T18:05:29.975204+00:00",
- "last_linkedin_ok": "2026-12-14T18:05:29.975204+00:00",
- "last_run": "2026-12-14T18:05:29.975204+00:00",
+ "last_active_run": "2026-12-14T19:05:29.854013+00:00",
+ "last_indeed_ok": "2026-12-14T19:05:29.854013+00:00",
+ "last_linkedin_ok": "2026-12-14T19:05:29.854013+00:00",
+ "last_run": "2026-12-14T19:05:29.854013+00:00",
  "linkedin_zero_streak": 0,
  "missed_summary_reported": "2026-10-16",
  "repo_fail_streak": {
@@ -144,7 +144,7 @@
   "Nexii": 0,
   "Nexthop.ai": 0,
   "Nintendo": 0,
-  "Novarc Technologies": 91,
+  "Novarc Technologies": 92,
   "Nutanix": 0,
   "OpusClip": 0,
   "PayByPhone": 0,
@@ -192,7 +192,7 @@
   "Wealthsimple": 0,
   "WildBrain": 0,
   "Wishpond": 0,
-  "Workstream": 6,
+  "Workstream": 7,
   "Xenon Pharmaceuticals": 0,
   "Xradar": 0
  },
@@ -334,19 +334,19 @@
  ],
  "today": {
   "date": "2026-12-14",
-  "linkedin_results": 711,
-  "linkedin_runs": 5,
+  "linkedin_results": 824,
+  "linkedin_runs": 6,
   "new_bc": 6,
-  "new_canada": 28,
-  "new_jobs": 30,
+  "new_canada": 30,
+  "new_jobs": 35,
   "problems": [
    "⚠️ Workstream careers feed failing"
   ],
-  "runs": 6,
+  "runs": 7,
   "target_new": 20,
-  "us_low_fit": 2,
-  "us_no_canada": 13,
-  "visa_dropped": 2
+  "us_low_fit": 3,
+  "us_no_canada": 15,
+  "visa_dropped": 5
  },
  "workday_blocked_at": "2026-12-14T14:05:29.289381+00:00",
  "yesterday": {
