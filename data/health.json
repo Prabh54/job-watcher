@@ -332,6 +332,16 @@
   "Xradar"
  ],
  "today": {
+  "date": "2026-12-14",
+  "linkedin_results": 0,
+  "linkedin_runs": 0,
+  "new_jobs": 0,
+  "problems": [],
+  "runs": 0,
+  "visa_dropped": 0
+ },
+ "workday_blocked_at": "2026-12-14T03:05:34.046590+00:00",
+ "yesterday": {
   "audit": {
    "checked": 689,
    "missing": 0,
@@ -351,22 +361,5 @@
   "us_low_fit": 4,
   "us_no_canada": 10,
   "visa_dropped": 1
- },
- "workday_blocked_at": "2026-12-14T03:05:34.046590+00:00",
- "yesterday": {
-  "date": "2026-12-12",
-  "linkedin_results": 778,
-  "linkedin_runs": 16,
-  "new_bc": 0,
-  "new_canada": 6,
-  "new_jobs": 7,
-  "problems": [
-   "⚠️ Novarc Technologies careers feed failing",
-   "ℹ️ Workday careers pages paused"
-  ],
-  "runs": 17,
-  "target_new": 2,
-  "us_no_canada": 8,
-  "visa_dropped": 0
  }
 }
