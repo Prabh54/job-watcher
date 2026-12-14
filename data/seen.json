@@ -458,7 +458,7 @@
   "ebay|2027 data science analytics internship|us": "2026-11-20T20:05:29.129827+00:00",
   "ecobee technologies ulc|software engineer co op|ca-on": "2026-12-09T02:05:27.233641+00:00",
   "ecobee|software engineer co op|ca-on": "2026-12-08T23:05:29.840130+00:00",
-  "electric power engineers|software power systems engineering intern|us": "2026-11-13T23:05:29.244148+00:00",
+  "electric power engineers|software power systems engineering intern|us": "2026-12-14T00:05:28.767820+00:00",
   "electronic arts|ai engineer intern ai platform|ca-bc": "2026-12-05T02:05:28.494116+00:00",
   "electronic arts|c software engineer intern ufc vancouver summer 2027 8 months|ca-bc": "2026-11-20T19:05:29.766066+00:00",
   "element fleet management|forward deployed engineer intern|ca-on": "2026-11-15T18:05:28.136835+00:00",
@@ -499,7 +499,6 @@
   "falcomm|ai ml software engineer graduate intern ai cad integration|us": "2026-11-18T00:05:27.098235+00:00",
   "falcomm|ai ml software engineer undergraduate intern ai cad integration|us": "2026-11-18T00:05:27.098235+00:00",
   "federal express corporation|intern finance data science|us": "2026-12-08T01:05:29.675548+00:00",
-  "fieldpulse|ai intern|us": "2026-11-13T23:05:29.244148+00:00",
   "figma|software engineer intern summer 2027|us": "2026-11-19T14:05:32.581968+00:00",
   "firefly aerospace|internship software engineering summer 2027|us": "2026-12-07T21:05:31.229242+00:00",
   "firefly aerospace|software engineering intern|us": "2026-11-18T03:05:25.485181+00:00",
@@ -684,6 +683,7 @@
   "hpe university|cloud developer intern|us": "2026-12-11T02:05:40.524892+00:00",
   "hpe university|cloud security engagement intern|us": "2026-11-24T19:05:28.507827+00:00",
   "hpe university|hpe labs ai enablement intern|us": "2026-11-17T22:05:31.370193+00:00",
+  "hpe|software development intern ai assisted development summer 2027 stagiaire en|other": "2026-12-14T00:05:28.767820+00:00",
   "huawei canada|intern engineer ai evaluation|ca-on": "2026-12-11T18:05:37.462451+00:00",
   "huawei canada|intern engineer ml infrastructure|ca-on": "2026-12-11T18:05:37.462451+00:00",
   "huawei|embodied ai researcher intern embodied ai|ca-on": "2026-12-09T14:05:29.601179+00:00",
@@ -720,7 +720,6 @@
   "ia financial group|ai specialist intern|ca-on": "2026-11-30T04:05:29.880971+00:00",
   "ia|software data engineer intern|us": "2026-11-20T14:05:39.252302+00:00",
   "ia|software development engineer intern|us": "2026-11-20T14:05:39.252302+00:00",
-  "ibm|ai software engineer intern 2027|us": "2026-11-13T23:05:29.244148+00:00",
   "ibm|confluent software engineering intern 2027 toronto|ca-on": "2026-12-07T18:05:28.863818+00:00",
   "ibm|confluent software engineering intern 2027|us": "2026-12-02T18:05:34.970322+00:00",
   "ibm|intern data scientist 2027 ai data analytics|us": "2026-11-20T23:05:32.013799+00:00",
@@ -1249,7 +1248,6 @@
   "red bull|2027 internship spring data science|us": "2026-11-23T14:05:28.690009+00:00",
   "redapt|artificial intelligence intern ai|us": "2026-12-10T00:05:39.686090+00:00",
   "reinvestwealth|software developer full time internship|ca": "2026-11-17T14:05:40.562673+00:00",
-  "reliable robotics corporation|flight software engineer intern summer 2027|us": "2026-11-13T23:05:29.244148+00:00",
   "reliable robotics|displays software engineer intern|us": "2026-11-17T00:05:30.029803+00:00",
   "reliable robotics|flight software engineer intern|us": "2026-11-14T00:05:29.675992+00:00",
   "rescale|agentic ai solutions intern|us": "2026-12-05T00:05:35.364102+00:00",
@@ -1371,7 +1369,6 @@
   "schnucks|data science generative ai intern|us": "2026-11-22T04:05:29.809625+00:00",
   "schweitzer engineering laboratories|software engineer intern|us": "2026-11-17T01:05:36.373508+00:00",
   "scot forge|it software development intern summer 2027|us": "2026-11-17T21:05:35.608498+00:00",
-  "seaspan ulc|intern data engineering 4 months|ca-bc": "2026-11-13T23:05:29.244148+00:00",
   "seaspan|data engineering intern|ca-bc": "2026-11-14T00:05:29.675992+00:00",
   "secure|software developer intern|ca-ab": "2026-12-05T02:05:28.494116+00:00",
   "securitymetrics|intern software engineer|us": "2026-11-17T21:05:35.608498+00:00",
@@ -1391,7 +1388,6 @@
   "shield ai|software engineer intern co op|us": "2026-12-06T01:05:38.206530+00:00",
   "shield ai|software engineer intern|us": "2026-11-27T17:05:30.489487+00:00",
   "shield|2027 summer intern software engineering 5815|us": "2026-11-23T23:05:31.206745+00:00",
-  "shield|summer 2027 software engineer intern|us": "2026-11-13T23:05:29.244148+00:00",
   "shive hattery|internship software development|us": "2026-11-18T20:51:35.296677+00:00",
   "shopify|applied machine learning engineer intern|ca-on-qc": "2026-11-16T16:05:30.128614+00:00",
   "shopify|software engineer intern|ca-on-qc": "2026-11-16T16:05:30.128614+00:00",
@@ -1439,6 +1435,7 @@
   "space dynamics laboratory|applied scientific ai and machine learning intern|us": "2026-12-03T16:05:46.385408+00:00",
   "space kinetic|software engineering development program intern 3 months path to hire|us": "2026-12-12T00:05:30.797410+00:00",
   "spacex super intelligence|summer 2027 software engineering internship co op|us": "2026-11-30T19:05:26.905438+00:00",
+  "squarepoint capital|intern software developer montreal 2027|ca-qc": "2026-12-14T00:05:28.767820+00:00",
   "squarepoint capital|software developer intern|ca-qc": "2026-12-05T02:05:28.494116+00:00",
   "sri international|drexel university co op software engineering full stack development|us": "2026-11-17T21:05:35.608498+00:00",
   "sri international|drexel university co op software engineering|us": "2026-11-18T20:51:35.296677+00:00",
@@ -2110,6 +2107,8 @@
   "https://ats.rippling.com/tive-careers/jobs/c88ab3d3-a8e7-4639-b95b-d6c9b5290dd0": "2026-10-28",
   "https://ats.rippling.com/tombrascareers/jobs/fe7d5efc-78ca-4e57-8f46-2b9a1c9e8cf9": "2026-11-26",
   "https://ats.rippling.com/uplinq/jobs/db54b553-b172-4569-ac5f-933a5f8a8d8c": "2026-11-20",
+  "https://autodesk.eightfold.ai/careers/job/1443154510155": "2026-12-14",
+  "https://autodesk.eightfold.ai/careers/job/1443154567435": "2026-12-14",
   "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Birmingham-GBR/Intern--Software-Engineer_26WD101472-1": "2026-10-19",
   "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Boston-MA-USA/Phd-Researcher--Machine-Learning-for-Construction_26WD101430-1": "2026-10-07",
   "https://autodesk.wd1.myworkdayjobs.com/Ext/job/Montreal-QC-CAN/Intern--AI-Developer--Stagiaire-en-dveloppement-IA_26WD100523-2": "2026-10-07",
@@ -2370,6 +2369,7 @@
   "https://careers-cotiviti.icims.com/jobs/20183/job?mobile=true&needsRedirect=false": "2026-10-07",
   "https://careers-daytonfreight.icims.com/jobs/18249/job?mobile=true&needsRedirect=false": "2026-10-07",
   "https://careers-daytonfreight.icims.com/jobs/18249/software-developer-intern/job": "2026-10-07",
+  "https://careers-epeconsulting.icims.com/jobs/2448/software-power-systems-engineering-intern/job": "2026-12-14",
   "https://careers-framatome.icims.com/jobs/3294/job?mobile=true&needsRedirect=false": "2026-10-07",
   "https://careers-framatome.icims.com/jobs/3295/job?mobile=true&needsRedirect=false": "2026-10-07",
   "https://careers-garmin.icims.com/jobs/20081/job": "2026-11-18",
@@ -2575,7 +2575,7 @@
   "https://careers.qualcomm.com/careers/job/446722003454": "2026-12-05",
   "https://careers.qualcomm.com/careers/job/446722176432": "2026-12-05",
   "https://careers.qualcomm.com/careers/job/446722198182": "2026-12-05",
-  "https://careers.qualcomm.com/careers/job/446722470696": "2026-12-09",
+  "https://careers.qualcomm.com/careers/job/446722470696": "2026-12-14",
   "https://careers.risepeople.com/aryze-developments-inc/en/18132": "2026-12-02",
   "https://careers.rivian.com/jobs/33745?icims=1": "2026-10-07",
   "https://careers.rivian.com/jobs/33746?icims=1": "2026-10-07",
@@ -3212,6 +3212,7 @@
   "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Fort-Collins-Colorado/HPC---AI-Networking-Intern---Network-Transport_1213416": "2026-10-13",
   "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/AI---HPC-Performance-Engineering-Intern_1213397": "2026-10-16",
   "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/AI-Performance-Engineering-Intern_1213417": "2026-10-07",
+  "https://hpe.wd5.myworkdayjobs.com/acjobsite/job/St-Laurent-Quebec-Canada/Software-Development-Intern--AI-Assisted-Development--Summer-2027------Stagiaire-en-dveloppement-de--logiciel--dveloppement-assist-par-l-IA--t-2027-_1214294": "2026-12-14",
   "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/Bloomington-Minnesota-United-States-of-America/Systems-Software-Engineer-Intern_1213401": "2026-10-07",
   "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/San-Jose-California-United-States-of-America/Cloud-Developer-Intern_1214950": "2026-10-07",
   "https://hpe.wd5.myworkdayjobs.com/jobsathpe/job/San-Jose-California/AI-ML-Developer-Intern_1217413": "2026-11-25",
@@ -4617,6 +4618,8 @@
   "https://lucidmotors.com/careers/search/5290921007?gh_jid=5290921007": "2026-11-20",
   "https://lucidmotors.com/careers/search/5290923007?gh_jid=5290923007": "2026-11-21",
   "https://lunaroutpost.bamboohr.com/careers/398/": "2026-10-28",
+  "https://magna.wd3.myworkdayjobs.com/Magna/job/Brampton-Ontario-CA/AI-Vision---Machine-Learning-Co-op-Student_R00272147": "2026-12-14",
+  "https://magna.wd3.myworkdayjobs.com/Magna/job/Milton-Ontario-CA/Junior-Full-Stack-Developer-Coop_R00244793": "2026-12-14",
   "https://magna.wd3.myworkdayjobs.com/magna/job/Southfield-Michigan-US/Intern---Engineering-Software_R00258617": "2026-11-06",
   "https://magna.wd3.myworkdayjobs.com/magna/job/Southfield-Michigan-US/Intern---Engineering-Software_R00260232": "2026-12-08",
   "https://manh.wd5.myworkdayjobs.com/campus/job/Atlanta-GA/Cloud-Intern_16992": "2026-10-26",
@@ -5217,6 +5220,7 @@
   "https://stripe.com/jobs/search?gh_jid=8328662": "2026-10-31",
   "https://stripe.com/jobs/search?gh_jid=8333074": "2026-11-30",
   "https://stripe.com/jobs/search?gh_jid=8333122": "2026-10-31",
+  "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Burnaby-Canada/Software-Test-Engineer--Co-op_R576931": "2026-12-14",
   "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Cary-Illinois/Customer-One-Intern--Data-Analyst----Cary--IL_R572734": "2026-10-07",
   "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Florida-Virtual-Address/Data-Science-Intern_R572731": "2026-10-07",
   "https://stryker.wd1.myworkdayjobs.com/StrykerCareers/job/Flower-Mound-Texas/Commercial-Operations-Software-Engineering-Intern---Flower-Mound--TX_R572941": "2026-10-07",
@@ -7153,6 +7157,7 @@
   "https://www.samsara.com/company/careers/roles/8082091?gh_jid=8082091": "2026-10-07",
   "https://www.shopify.com/careers/applied-machine-learning-engineering-internships-summer-2027_1d6b9bb9-a132-4ad9-b33f-3e55d2cfc536": "2026-11-16",
   "https://www.shopify.com/careers/can-software-engineering-internships-summer-2027_7ebb28da-0f4a-40ae-b41f-f5de60f3ca2a": "2026-11-16",
+  "https://www.squarepoint-capital.com/open-opportunities?id=7905463&gh_jid=7905463": "2026-12-14",
   "https://www.tesla.com/careers/search/job/277009": "2026-10-07",
   "https://www.tesla.com/careers/search/job/279600": "2026-10-07",
   "https://www.tesla.com/careers/search/job/279763": "2026-10-07",
@@ -8674,18 +8679,6 @@
    "role": "Intern - Software/ Computer Engineering, Computer Science",
    "since": "2026-11-30"
   },
-  "https://zapply.jobs/l/d/eightfold-autodesk-1443154510155": {
-   "company": "Autodesk",
-   "location": "AMER - Canada - Quebec - Montreal",
-   "role": "Stagiaire en Développement Cloud/ Intern, Cloud Developer",
-   "since": "2026-12-12"
-  },
-  "https://zapply.jobs/l/d/eightfold-autodesk-1443154567435": {
-   "company": "Autodesk",
-   "location": "AMER - Canada - Quebec - Montreal",
-   "role": "Intern, Software Developer, Stagiaire en Développement Logiciel",
-   "since": "2026-12-12"
-  },
   "https://zapply.jobs/l/d/eightfold-bostonscientific-563602813900562": {
    "company": "Boston Scientific",
    "location": "United States US-MN-Maple Grove",
@@ -8764,12 +8757,6 @@
    "role": "Software or Computer Engineer Intern - Summer 2027",
    "since": "2026-11-24"
   },
-  "https://zapply.jobs/l/d/qualcomm-3100296": {
-   "company": "Qualcomm",
-   "location": "Markham",
-   "role": "FY27 Intern - AI/ML Research - Autonomous Agents - Canada (4 Months)",
-   "since": "2026-12-09"
-  },
   "https://zapply.jobs/l/d/radancy-sanofi-47201167552": {
    "company": "Sanofi",
    "location": "Cambridge, Massachusetts",
@@ -8799,12 +8786,6 @@
    "location": "Columbus, OH",
    "role": "Intern - Talent Development AI Strategy",
    "since": "2026-11-25"
-  },
-  "https://zapply.jobs/l/d/workday-altera-altera-R03414": {
-   "company": "Altera",
-   "location": "Toronto",
-   "role": "Software Engineer - Intern",
-   "since": "2026-11-22"
   },
   "https://zapply.jobs/l/d/workday-altera-altera-R03487": {
    "company": "Altera",
@@ -8980,18 +8961,6 @@
    "role": "Intern 2027 - Data Engineer",
    "since": "2026-12-06"
   },
-  "https://zapply.jobs/l/d/workday-magna-magna-R00244793": {
-   "company": "Magna",
-   "location": "Milton, ON",
-   "role": "Junior Full Stack Developer Coop",
-   "since": "2026-12-08"
-  },
-  "https://zapply.jobs/l/d/workday-magna-magna-R00272147": {
-   "company": "Magna",
-   "location": "Brampton, CA",
-   "role": "AI Vision & Machine Learning Co-op Student",
-   "since": "2026-12-01"
-  },
   "https://zapply.jobs/l/d/workday-magna-magna-R00273270": {
    "company": "Magna",
    "location": "Highland Park, Michigan, US",
@@ -9075,12 +9044,6 @@
    "location": "Waltham MA",
    "role": "Investment Banking & AI Product Intern",
    "since": "2026-12-08"
-  },
-  "https://zapply.jobs/l/d/workday-stryker-strykercareers-R576931": {
-   "company": "Stryker",
-   "location": "Burnaby",
-   "role": "Software Test Engineer, Co-op",
-   "since": "2026-12-09"
   },
   "https://zapply.jobs/l/d/workday-talentmanagementsolution-jonassoftwareus-R55584": {
    "company": "Member Solutions",
