@@ -26,10 +26,10 @@
  "heartbeat_sent": "2026-12-13",
  "indeed_fail_streak": 0,
  "jobbank_fail_streak": 0,
- "last_active_run": "2026-12-14T14:05:29.289381+00:00",
- "last_indeed_ok": "2026-12-14T14:05:29.289381+00:00",
+ "last_active_run": "2026-12-14T14:49:08.328717+00:00",
+ "last_indeed_ok": "2026-12-14T14:49:08.328717+00:00",
  "last_linkedin_ok": "2026-12-14T14:05:29.289381+00:00",
- "last_run": "2026-12-14T14:05:29.289381+00:00",
+ "last_run": "2026-12-14T14:49:08.328717+00:00",
  "linkedin_zero_streak": 0,
  "missed_summary_reported": "2026-10-16",
  "repo_fail_streak": {
@@ -143,7 +143,7 @@
   "Nexii": 0,
   "Nexthop.ai": 0,
   "Nintendo": 0,
-  "Novarc Technologies": 86,
+  "Novarc Technologies": 87,
   "Nutanix": 0,
   "OpusClip": 0,
   "PayByPhone": 0,
@@ -191,7 +191,7 @@
   "Wealthsimple": 0,
   "WildBrain": 0,
   "Wishpond": 0,
-  "Workstream": 1,
+  "Workstream": 2,
   "Xenon Pharmaceuticals": 0,
   "Xradar": 0
  },
@@ -339,10 +339,10 @@
   "new_canada": 23,
   "new_jobs": 23,
   "problems": [],
-  "runs": 1,
+  "runs": 2,
   "target_new": 17,
   "us_no_canada": 5,
-  "visa_dropped": 1
+  "visa_dropped": 2
  },
  "workday_blocked_at": "2026-12-14T14:05:29.289381+00:00",
  "yesterday": {
