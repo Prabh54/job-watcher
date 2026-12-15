@@ -1136,6 +1136,7 @@
   "nvidia|deep learning applied research intern summer 2027|ca-on": "2026-12-09T14:05:29.601179+00:00",
   "nvidia|deep learning software engineering intern summer 2027|ca": "2026-12-03T14:05:33.037115+00:00",
   "nvidia|deep learning software engineering intern summer 2027|ca-on": "2026-12-02T14:05:29.430803+00:00",
+  "nvidia|developer relations intern physical ai summer 2027|us": "2026-12-15T23:05:31.854876+00:00",
   "nvidia|developer relationship management intern nvidia drive automotive summer 2027|us": "2026-12-01T14:05:31.098221+00:00",
   "nvidia|developer technology intern ai summer 2027|us": "2026-11-24T19:05:28.507827+00:00",
   "nvidia|developer technology intern|ca": "2026-11-28T01:05:26.044077+00:00",
@@ -1281,6 +1282,7 @@
   "quest analytics|data engineer intern summer 2027|us": "2026-12-14T16:05:28.008563+00:00",
   "quest analytics|software engineer intern c asp net summer 2027 in kansas city|us": "2026-11-17T21:05:35.608498+00:00",
   "quest analytics|software engineer intern c asp net|us": "2026-11-17T00:05:30.029803+00:00",
+  "raas infotek|artificial intelligence intern|ca": "2026-12-15T23:05:31.854876+00:00",
   "racetrac|data science intern|other": "2026-12-14T03:05:34.046590+00:00",
   "racetrac|data science intern|us": "2026-12-02T00:05:26.928080+00:00",
   "racetrac|fuels and energy data and ai intern|us": "2026-12-02T00:05:26.928080+00:00",
@@ -7353,6 +7355,7 @@
   "https://www.linkedin.com/jobs/view/4502704508/": "2026-12-15",
   "https://www.linkedin.com/jobs/view/4502722459/": "2026-12-15",
   "https://www.linkedin.com/jobs/view/4502742239/": "2026-12-15",
+  "https://www.linkedin.com/jobs/view/4502766972/": "2026-12-15",
   "https://www.linkedin.com/jobs/view/4502768178/": "2026-12-15",
   "https://www.mastercontrol.com/careers/job-listings/role/?role=4738478005&gh_jid=4738478005": "2026-10-07",
   "https://www.mastercontrol.com/careers/job-listings/role/?role=4738483005&gh_jid=4738483005": "2026-10-07",
@@ -8535,6 +8538,7 @@
   "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030178": "2026-11-24",
   "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030447": "2026-12-02",
   "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2030517": "2026-11-25",
+  "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031603": "2026-12-15",
   "https://zapply.jobs/l/d/workday-nxp-careers-R-10065037": "2026-10-27",
   "https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49501": "2026-11-06",
   "https://zapply.jobs/l/d/workday-oshkoshcorporation-oshkosh-R49545": "2026-10-07",
@@ -8929,6 +8933,7 @@
   "mosaic/mosaic": "mosaic.wd5.myworkdayjobs.com",
   "motorolasolutions": "motorolasolutions.wd5.myworkdayjobs.com",
   "ngc": "ngc.wd1.myworkdayjobs.com",
+  "nvidia": "nvidia.wd5.myworkdayjobs.com",
   "nxp/careers": "nxp.wd3.myworkdayjobs.com",
   "oshkoshcorporation/oshkosh": "oshkoshcorporation.wd5.myworkdayjobs.com",
   "philips": "philips.wd3.myworkdayjobs.com",
@@ -9332,6 +9337,12 @@
    "location": "Denver",
    "role": "Data Engineering Intern - 2027 Summer Internship",
    "since": "2026-11-24"
+  },
+  "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031603": {
+   "company": "NVIDIA",
+   "location": "US, CA, Santa Clara",
+   "role": "Developer Relations Intern, Physical AI - Summer 2027",
+   "since": "2026-12-15"
   },
   "https://zapply.jobs/l/d/workday-philips-jobs-and-careers-587486": {
    "company": "Philips",
