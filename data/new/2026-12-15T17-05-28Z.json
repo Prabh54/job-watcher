@@ -1,0 +1,62 @@
+[
+ {
+  "company": "Mackenzie Investments",
+  "role": "Summer Intern 2027 – Investment Management – AI Fixed Income",
+  "location": "Montreal, Quebec, Canada",
+  "link": "https://www.linkedin.com/jobs/view/4502704508/",
+  "source": "LinkedIn",
+  "jd": "Job Description\n\nLocation: Montreal\n\nIGM Financial Inc. is a leading wealth and asset management company in Canada, approximately $271 billion in assets. It offers financial planning and investment services to over two million Canadians through IG Wealth Management and Mackenzie Investments.\n\nMackenzie Investments, founded in 1967, is a key part of IGM's business model, serving as a comprehensive asset-management partner for Canadian financial advisors and their clients.\n\nAt Mackenzie Investments You Can Build Your Career with Confidence. We are proud to be recognized as one of Canada’s Top 100 Employers for the fourth consecutive years and one of Canada’s Best Diversity Employers. Our vision and strategy aim to innovate the industry and support Canadians in achieving their financial goals.\n\nJoin our team to engage in continuous learning and skill development in a supportive environment. Experience the best of both worlds with our hybrid work environment, where you spend three days a week in the office, connecting, collaborating, and enjoying quality time with your amazing colleagues! Our Values: Be better; we strive for improvement in everything we do. Be accountable; we foster clarity and are empowered to act responsibly. Be a team; we are united to drive collective impact to achieve our goals.\n\nPosition\n\nThe Fixed Income GenAI team at Mackenzie Investments is hiring an intern for summer 2027 in our Montreal office. We sit inside the Fixed Income investment team and work with Portfolio Engineering on the AI systems, data connectors and databases that portfolio managers, analysts and traders use every day. You will own real work, with the team behind you, and present the results to senior investment leaders. Open to undergraduate students in second, third or fourth year, and to Master's students..\n\nResponsibilities\n\n\n\n-  Work on real AI and automation projects for the Fixed Income investment team \n-  Build Python services and data pipelines using AI coding tools such as Claude Code \n-  Help design databases and prepare data in PostgreSQL alongside Portfolio Engineering \n-  Take a business problem apart and turn it into an AI use case or an agent that does the job \n-  Follow our AI SDLC process so that what you deliver is secure, efficient and scalable \n-  Test and document AI tools, and improve them as you go \n-  Demo your work and report progress to senior leaders \n\nRequirements\n\n\n\n-  Enrolled in the second, third or fourth year of an undergraduate program such as Computer Science, Engineering, Data, Business or Commerce \n-  Have built AI systems, agents or automations, and can show them \n-  Python experience you can demonstrate. SQL and PostgreSQL are an asset. \n-  Proficient with Claude Code or a similar AI coding agent \n-  Have used Git and GitHub \n-  Can explain an idea clearly to technical and non-technical people \n-  Interested in financial services and financial markets \n-  Curious and proactive. Works well alone and with a team. \n\nKnowledge of French and English is required to support clients and Team members within and/ or outside the province of Quebec.\n\nTo apply, please include a resume and transcripts (full unofficial version) by January 24, 2027, at 11:59 pm EST.\n\nThe expected annual base salary range (prorated for the term) for this role is  $68,250 and $78,000 , which is determined based on year of study, IGM program, geographic location and candidate’s skills, knowledge and experience. In addition to base salary, this role is eligible for paid time off.\n\nIGM Financial is a diverse workplace committed to doing business inclusively - this starts with having a representative workforce! We encourage applications from all qualified candidates that represent the diversity present across Canada – including racialized persons, women, Indigenous persons, persons with disabilities, 2SLGBTQIA+ community, gender diverse and neurodiverse individuals, as well as all who may contribute to the further diversification of ideas.\n\nIGM Financial is an accessible employer committed to providing a barrier-free recruitment experience. If you require an accommodation or this information in an alternate format at any stage of the recruitment process, please reach out to the Talent Acquisition team who will work with you to meet your needs.\n\nWe thank all applicants for their interest in IGM Financial; however, only those candidates selected for an interview will be contacted.\n\nArtificial Intelligence in Recruitment: As part of our Talent Acquisition process, we may use artificial intelligence and automated tools to support activities such as candidate sourcing, application review, and interview scheduling. These tools support the recruitment process; all hiring decisions are made by people.\n\nHow to Apply: Interested candidates are invited to submit their resume and a cover letter detailing their qualifications and experience to https://www.mackenzieinvestments.com/en/careers .",
+  "posted": "2026-12-15",
+  "target": false,
+  "id": "bae3e11697",
+  "found_at": "2026-12-15T10:05-07:00",
+  "visa": "",
+  "fit": 6,
+  "fit_why": "Requires French fluency; otherwise strong AI/Python/Postgres agent match"
+ },
+ {
+  "company": "McGill University - Desautels Faculty of Management",
+  "role": "Student Research Assistant – Back-End Software Developer & Data Migration Engineer",
+  "location": "Montreal, Quebec, Canada",
+  "link": "https://www.linkedin.com/jobs/view/4501493551/",
+  "source": "LinkedIn",
+  "jd": "\nPrerequisite: Applicant must be a current McGill University student only\n\n\nRole overview&nbsp;\nWe are seeking a detail-oriented Back-End &amp; Data Engineering Research Intern to join an applied university–industry R&amp;D team modernizing an enterprise Simulator Testing Solution in the aviation sector. This role combines back-end development and database optimization on a C# / ASP.NET Core and Microsoft SQL Server platform with high-integrity legacy data migration.&nbsp;\n\n\nYou will take ownership of finalizing the relational database schema and Entity Framework Core configuration that support a real-time simulation testing workflow tool in production, while designing and validating zero-leakage data migration pipelines from the legacy system to the modernized platform.&nbsp;\n\n\nTech stack&nbsp;\nArea&nbsp;\n-Tools&nbsp;\n\n\nBack end&nbsp;\n-C#, ASP.NET Core Web API, REST, OpenAPI / Swagger&nbsp;\n\n\nDatabase&nbsp;\n-Microsoft SQL Server, Entity Framework Core (code-first migrations)&nbsp;\n\n\nIdentity and security&nbsp;\n-Keycloak (OpenID Connect / JWT), Microsoft Entra ID, HashiCorp Vault&nbsp;\n\n\nInfrastructure&nbsp;\n-Docker, Docker Compose, OpenShift&nbsp;\n\n\nTooling&nbsp;\n-Git, .NET test tooling, Bash / PowerShell&nbsp;\n\n\n\n\nKey responsibilities&nbsp;\n\n- API &amp; front-end collaboration. Partner closely with the Front-End &amp; Workflow Optimization interns to expose clean, well-documented ASP.NET Core API endpoints (OpenAPI / Swagger) and ensure seamless data flow between the database layer and the user interface.&nbsp;\n- Back-end database architecture &amp; SQL optimization. Finalize, maintain and augment the existing SQL Server schema and Entity Framework Core model, including indexing strategies, migrations and query configuration, to support low-latency processing and live simulator testing operations.&nbsp;\n- Zero-leakage data migration &amp; schema mapping. Design, test and run automated extract-transform-load (ETL) mapping rules to migrate fragmented historical testing logs and subject-matter-expert (SME) engineering notes from the legacy environment into the modernized schema.&nbsp;\n- Data integrity &amp; leakage prevention. Implement strict validation checks, referential integrity constraints and temporal splits to prevent data leakage, so that future test outcomes or duplicate records do not contaminate downstream processes.&nbsp;\n- Regulatory documentation &amp; handover. Produce comprehensive schema mapping logs, data lineage documentation and database administration guides to meet aviation Validation &amp; Verification (V&amp;V) audit standards and support a smooth partner handover.&nbsp;\n\n\nRequired qualifications&nbsp;\n\n- Mitacs eligibility. Enrolled full-time at McGill University in an eligible degree program (Master's, Ph.D., or eligible upper-year undergraduate) for the whole internship, January 1 to June 30, 2027.&nbsp;\n- Back-end development in C# / .NET. Solid understanding of RESTful API design with ASP.NET Core, and of data security best practices. Strong experience in a comparable typed back-end framework (for example Java / Spring Boot or Kotlin) is also considered if you can ramp up on .NET quickly.&nbsp;\n- Database &amp; SQL mastery. Strong proficiency in relational database design, normalization, complex SQL querying, indexing and performance tuning, ideally on Microsoft SQL Server (T-SQL).&nbsp;\n- ORM experience. Practical use of Entity Framework Core or a similar ORM, including schema migrations.&nbsp;\n- Data migration / ETL. Hands-on experience building data migration or ETL pipelines to reconcile, clean and transform messy or heterogeneous legacy datasets.&nbsp;\n- Data rigor. Strong attention to detail, with a methodical approach to data validation, edge-case testing and preventing data contamination in workflows.&nbsp;\n\n\nPreferred qualifications (strong assets)&nbsp;\n\n- Containers &amp; deployment. Familiarity with Docker and Docker Compose, and with deploying or managing services and databases on OpenShift, Kubernetes or other enterprise server environments.&nbsp;\n- Identity &amp; security. Exposure to OAuth 2.0 / OpenID Connect and JWT authentication (e.g., Keycloak, Microsoft Entra ID) and secrets management (e.g., HashiCorp Vault).&nbsp;\n- Version control &amp; CI/CD. Proficiency with Git and database migration versioning (Entity Framework Core migrations or similar).&nbsp;\n- Enterprise data governance. Experience with audit trails, data lineage tracking or compliance-heavy domains (e.g., aviation, healthcare, finance).&nbsp;\n- ML/NLP pipeline integration (stretch). Structure high-dimensional simulation logs and unstructured text records so automated failure-pattern recognition and entity extraction pipelines can retrieve and surface insights reliably during active testing cycles.&nbsp;\n\n\nResearch &amp; career value&nbsp;\n\n- Applied data &amp; systems engineering. Gain practical experience solving real-world schema reconciliation, query optimization and data leakage challenges on a production .NET and SQL Server platform within a safety-critical aviation R&amp;D environment.&nbsp;\n- Bridge between data engineering &amp; applied AI. Directly enable live multi-sourced workflows by architecting the underlying data foundation.&nbsp;\n- End-to-end ownership. Lead and own the back-end and data migration lifecycle, from legacy mapping through User Acceptance Testing (UAT) and production handover, alongside faculty Principal Investigators and aviation industry engineers.\n\n",
+  "posted": "2026-12-15",
+  "target": false,
+  "id": "7ba58c2145",
+  "found_at": "2026-12-15T10:05-07:00",
+  "visa": "",
+  "fit": 3,
+  "fit_why": "Core stack is C#/.NET and SQL Server; candidate's strongest is TypeScript/Python"
+ },
+ {
+  "company": "Motorola Solutions",
+  "role": "Software Development Intern - Summer 2027 Internship",
+  "location": "Utah Remote Work",
+  "link": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Utah-Remote-Work/Software-Development-Intern---Summer-2027-Internship_R70446",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "sponsors ✅",
+  "target": true,
+  "id": "63bc8b79be",
+  "found_at": "2026-12-15T10:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ },
+ {
+  "company": "Daimler Truck",
+  "role": "Supply Chain Artificial Intelligence & Digital Transformation Intern",
+  "location": "Portland, OR US",
+  "link": "https://zapply.jobs/l/d/workday-dtna-dtna-external-DT-21054",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "sponsors ✅",
+  "target": false,
+  "id": "775a6ea0dd",
+  "found_at": "2026-12-15T10:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ }
+]
