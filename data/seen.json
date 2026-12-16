@@ -103,6 +103,7 @@
   "anduril|machine learning engineer intern|us": "2026-11-18T00:05:27.098235+00:00",
   "angel host|ai product engineer intern co op|ca-qc": "2026-11-17T14:05:40.562673+00:00",
   "angel host|ai product engineer internship co op work placement|ca-qc": "2026-12-05T02:05:28.494116+00:00",
+  "angi|ai data engineering intern|us": "2026-12-16T00:05:29.106273+00:00",
   "anyware robotics|robotics infrastructure software intern|us": "2026-12-02T14:05:29.430803+00:00",
   "aon3d|software developer intern|ca-qc": "2026-11-20T16:05:32.053166+00:00",
   "aon3d|stagiaire en d veloppement logiciel|ca-qc": "2026-11-20T17:05:33.363836+00:00",
@@ -380,7 +381,6 @@
   "clearedge|software engineer intern artificial intelligence machine learning|us": "2026-12-10T16:05:31.150025+00:00",
   "clearwater analytics|quant developer intern|us": "2026-12-06T20:51:55.401461+00:00",
   "clearwater analytics|software development intern|us": "2026-12-06T18:05:31.895310+00:00",
-  "cloudaihub llc|cloud engineering intern cloudaihub llc|us": "2026-11-15T23:05:33.904342+00:00",
   "cloudflare|ai automation intern communications winter 2027|us": "2026-11-17T22:05:31.370193+00:00",
   "cloudflare|software engineer intern 2027 austin tx|us": "2026-11-19T14:05:32.581968+00:00",
   "cme group|quantitative data ai analytics intern year round|us": "2026-11-18T17:05:28.708559+00:00",
@@ -1288,6 +1288,7 @@
   "racetrac|fuels and energy data and ai intern|us": "2026-12-02T00:05:26.928080+00:00",
   "racetrac|software developer intern|us": "2026-12-01T14:05:31.098221+00:00",
   "ralliant|ai product quality innovation intern summer 2027|us": "2026-12-15T21:05:35.336554+00:00",
+  "ralliant|ai product quality innovation intern|us": "2026-12-16T00:05:29.106273+00:00",
   "ralliant|software architecture intern|us": "2026-12-02T00:05:26.928080+00:00",
   "ralliant|software design engineer intern|us": "2026-11-21T00:05:28.238528+00:00",
   "ralliant|software engineer intern|us": "2026-11-20T00:05:43.129678+00:00",
@@ -3416,6 +3417,7 @@
   "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11154": "2026-11-21",
   "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321": "2026-12-01",
   "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11324": "2026-11-21",
+  "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333": "2026-12-16",
   "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6605": "2026-10-28",
   "https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardProfessionalCareers/job/6650": "2026-10-28",
   "https://ice.jibeapply.com/jobs/14070?icims=1": "2026-10-31",
@@ -3985,6 +3987,7 @@
   "https://jobs.ashbyhq.com/american-housing/b74655eb-0ac4-4603-8fbc-557b14247c9b": "2026-12-09",
   "https://jobs.ashbyhq.com/amplify/855d22a3-f15e-49f6-854c-29e505653efa": "2026-10-20",
   "https://jobs.ashbyhq.com/amplify/bb45b7f6-dd7e-40e5-84e6-52e21650a7b8": "2026-10-28",
+  "https://jobs.ashbyhq.com/angi/e8e186ed-5d32-4783-9c6a-7d5ad706a531": "2026-12-16",
   "https://jobs.ashbyhq.com/antares/419ef2df-f0aa-4b68-994a-077e08a959e3": "2026-10-07",
   "https://jobs.ashbyhq.com/antares/922a527d-9826-446d-9aba-ffc611995830": "2026-10-07",
   "https://jobs.ashbyhq.com/anthelioncap/5e2ea37b-2369-474e-b717-c24c60976e96": "2026-10-07",
@@ -9050,18 +9053,6 @@
    "role": "Web Developer Intern – January 2027",
    "since": "2026-12-03"
   },
-  "https://zapply.jobs/l/d/phenom-illinois-tool-works-JR11356": {
-   "company": "Illinois Tool Works",
-   "location": "Fairmont, Minnesota",
-   "role": "Software or Computer Engineer Intern - Summer 2027",
-   "since": "2026-11-24"
-  },
-  "https://zapply.jobs/l/d/radancy-sanofi-47201167552": {
-   "company": "Sanofi",
-   "location": "Cambridge, Massachusetts",
-   "role": "2027 Summer Intern NCES statistician expert in AI Cambridge MA",
-   "since": "2026-11-24"
-  },
   "https://zapply.jobs/l/d/radancy-sanofi-47578250688": {
    "company": "Sanofi",
    "location": "Cambridge, Massachusetts",
@@ -9115,12 +9106,6 @@
    "location": "Columbus, OH",
    "role": "Intern - Talent Development AI Strategy",
    "since": "2026-11-25"
-  },
-  "https://zapply.jobs/l/d/workday-altera-altera-R03487": {
-   "company": "Altera",
-   "location": "Toronto",
-   "role": "AI Software Development Engineer Intern",
-   "since": "2026-11-24"
   },
   "https://zapply.jobs/l/d/workday-asml-asmlext1-J-00359297": {
    "company": "ASML",
@@ -9325,18 +9310,6 @@
    "location": "NY Niskayuna",
    "role": "Summer 2027 Intern - Enterprise Reporting & Analytics - Data Science",
    "since": "2026-12-06"
-  },
-  "https://zapply.jobs/l/d/workday-motorolasolutions-careers-R70950": {
-   "company": "Motorola Solutions",
-   "location": "Salt Lake City, UT",
-   "role": "Software Engineering Intern - 2027 Internship Program",
-   "since": "2026-11-24"
-  },
-  "https://zapply.jobs/l/d/workday-nasdaq-global-external-site-R0027379": {
-   "company": "Nasdaq",
-   "location": "Denver",
-   "role": "Data Engineering Intern - 2027 Summer Internship",
-   "since": "2026-11-24"
   },
   "https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031603": {
    "company": "NVIDIA",
