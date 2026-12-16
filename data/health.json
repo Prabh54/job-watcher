@@ -334,6 +334,16 @@
   "Xradar"
  ],
  "today": {
+  "date": "2026-12-16",
+  "linkedin_results": 0,
+  "linkedin_runs": 0,
+  "new_jobs": 0,
+  "problems": [],
+  "runs": 0,
+  "visa_dropped": 0
+ },
+ "workday_blocked_at": "2026-12-16T03:05:35.816470+00:00",
+ "yesterday": {
   "date": "2026-12-15",
   "linkedin_results": 1500,
   "linkedin_runs": 16,
@@ -349,24 +359,5 @@
   "us_low_fit": 15,
   "us_no_canada": 13,
   "visa_dropped": 6
- },
- "workday_blocked_at": "2026-12-16T03:05:35.816470+00:00",
- "yesterday": {
-  "date": "2026-12-14",
-  "linkedin_results": 1603,
-  "linkedin_runs": 16,
-  "new_bc": 7,
-  "new_canada": 44,
-  "new_jobs": 56,
-  "problems": [
-   "⚠️ Workstream careers feed failing",
-   "⚠️ Novarc Technologies careers feed failing",
-   "ℹ️ Workday careers pages paused"
-  ],
-  "runs": 17,
-  "target_new": 29,
-  "us_low_fit": 11,
-  "us_no_canada": 27,
-  "visa_dropped": 10
  }
 }
