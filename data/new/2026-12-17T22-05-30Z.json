@@ -1,0 +1,47 @@
+[
+ {
+  "company": "RBC",
+  "role": "2027 CFO, Summer AI & Data Scientist Intern (12 Months)",
+  "location": "Toronto, Ontario, Canada",
+  "link": "https://www.linkedin.com/jobs/view/4503781203/",
+  "source": "LinkedIn",
+  "jd": "Job Description\n\nWhat is the Opportunity?\n\nJoin RBC Corporate Treasury’s AI team—a small group tasked with AI enablement, designing AI architecture, and working with senior leadership to set AI strategy for the department. You'll work on bringing Treasury use cases to life with frontier models while building the internal AI tooling necessary to empower Treasury professionals. This is a unique opportunity to tackle difficult analytical challenges facing the Bank’s bank with new technology alongside experienced quants.\n\nWhat will you do?\n\n\n\n- Work directly with Treasury teams to understand and improve their workflows\n- Prototype AI use cases and help turn the promising ones into production tools\n- Build internal AI tooling (agent skills, data connectors) that makes it easier for Treasury professionals to use AI day to day\n- Develop analytics/dashboards to assist senior leadership in monitoring key metrics\n- Test and evaluate AI tools and models against real Treasury tasks, and document what works, what doesn't, and why\n- Contribute to AI architecture decisions: how tools connect to data, where models run, and how outputs are checked\n- Help create training material so Treasury teams can adopt AI safely and effectively\n\nWhat do you need to succeed?\n\nMust-have\n\n\n\n- Currently pursuing a Bachelor's or Master’s degree in Computer Science, Data Science, Mathematics, Statistics, Engineering, Economics, or a related quantitative field\n- Demonstrated track record of building and testing with AI (apps, tools, automations, or analyses created primarily through prompting)\n- Ability to read, review, debug, and optimize AI-generated code (Python, SQL, Django)\n- Strong interest in the AI landscape, demonstrating familiarity with current best practices and emerging patterns\n- Strong attention to detail, with the discipline to validate results, trace numbers to source, and clearly explain assumptions\n- Strong communication skills, including the ability to understand non-technical users' workflows and translate them into solutions\n\nNice-to-have\n\n\n\n- Knowledge of banking and treasury fundamentals, liquidity management, funds transfer pricing, or regulatory frameworks (Basel III/IV, LCR, NSFR)\n- Experience working with structured and unstructured data, including SQL databases\n- Familiarity with agentic or retrieval-based AI systems (tool use, MCP, RAG, vector databases)\n- Familiarity with cloud platforms (Azure, AWS, Databricks) and MLOps practices\n\nPlease note:\n\nIn order to be eligible for these student positions, you must either:\n\n\n\n- Be returning back to school after the work term end-date; or \n- If you are not returning back to school (i.e. are graduating immediately after the work term), you must require the full work term as a mandatory component in order to graduate successfully\n\nWhat’s in it for you?\n\nWe thrive on the challenge to be our best, progressive thinking to keep growing, and working together to deliver trusted advice to help our clients thrive and communities prosper. We care about each other, reaching our potential, making a difference to our communities, and achieving success that is mutual. At RBC, you will have opportunities to:\n\n\n\n- Interact with leaders who support your development through coaching and managing\n- Network and build lasting relationships with students from diverse backgrounds from across Canada\n- Make a difference and lasting impact through meaningful work\n- Work in a dynamic, collaborative, progressive, and high-performing team\n\nJob Skills\n\nCommunication, Computer Literacy, Detail-Oriented, Interpersonal Relationships, Listening Effectively, Personal Development, Personal Initiative\n\nAdditional Job Details\n\nAddress:\n\nRBC CENTRE, 155 WELLINGTON ST W:TORONTO\n\nCity:\n\nToronto\n\nCountry:\n\nCanada\n\nWork hours/week:\n\n37.5\n\nEmployment Type:\n\nFull time\n\nPlatform:\n\nOFFICE OF THE CFO\n\nJob Type:\n\nStudent/Coop (Fixed Term)\n\nPay Type:\n\nSalaried\n\nPosted Date:\n\n2026-12-17\n\nApplication Deadline:\n\n2027-01-18\n\nNote: Applications will be accepted until 11:59 PM on the day prior to the application deadline date above\n\nOur Employment Opportunities\n\nAt RBC, we are guided by living shared values of Client First, Integrity, Collaboration, Respect and Excellence and winning together as One RBC. We believe an inclusive workplace that has diverse perspectives is core to our continued growth as one of the largest and most successful banks in the world. Maintaining a workplace where our employees feel supported to perform at their best, effectively collaborate, drive innovation, and grow professionally helps to bring our Purpose to life and create value for our clients and communities. RBC strives to deliver this through policies and programs intended to foster a workplace based on respect, belonging and opportunity for all.\n\nJoin our Talent Community\n\nStay in-the-know about great career opportunities at RBC. Sign up and get customized info on our latest jobs, career tips and Recruitment events that matter to you.\n\nExpand your limits and create a new future together at RBC. Find out how we use our passion and drive to enhance the well-being of our clients and communities at jobs.rbc.com&lt;/a/span&gt;\n\nRBC is presently inviting candidates to apply for this existing vacancy. Applying to this posting allows you to express your interest in this current career opportunity at RBC. Qualified applicants may be contacted to review their resume in more detail.",
+  "posted": "2026-12-17",
+  "target": true,
+  "id": "c156f0a1fb",
+  "found_at": "2026-12-17T15:05-07:00",
+  "visa": "",
+  "fit": 7,
+  "fit_why": "Treasury AI intern; strong AI tooling and Python/SQL fit, banking domain gap"
+ },
+ {
+  "company": "Rocket Companies",
+  "role": "Marketing Application Developer Intern - Summer 2027",
+  "location": "Detroit, MI",
+  "link": "https://zapply.jobs/l/d/workday-quickenloans-rocket-careers-R-084398",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "check sponsorship",
+  "target": false,
+  "id": "630e480297",
+  "found_at": "2026-12-17T15:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ },
+ {
+  "company": "Honeywell",
+  "role": "Cybersecurity Data Engineering & AI/Analytics Intern",
+  "location": "Charlotte, NC, United States",
+  "link": "https://zapply.jobs/l/d/oracle-honeywell-156200",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "sponsors ✅",
+  "target": false,
+  "id": "a75a98c4d3",
+  "found_at": "2026-12-17T15:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ }
+]
