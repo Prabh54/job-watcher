@@ -1392,7 +1392,6 @@
   "rivian|software engineering intern applied ai spring 2027 co op|us": "2026-11-21T15:05:38.554518+00:00",
   "rivian|software engineering intern enterprise applications spring 2027 co op|us": "2026-12-11T20:05:44.812528+00:00",
   "rli|data scientist intern|us": "2026-12-17T00:05:38.486794+00:00",
-  "robert bosch venture capital|ai application intern|us": "2026-11-17T16:05:27.104225+00:00",
   "robinhood|software engineer intern ios|us": "2026-12-01T14:05:31.098221+00:00",
   "robinhood|software engineering intern ios summer 2027|us": "2026-12-01T14:05:31.098221+00:00",
   "roblox|software engineer intern engine|ca-bc": "2026-11-19T00:05:33.611330+00:00",
@@ -1836,6 +1835,7 @@
   "vertex pharmaceuticals|statistical programming intern statistical programming|us": "2026-12-08T00:05:26.935777+00:00",
   "vertex pharmaceuticals|summer 2027 intern statistical programming|us": "2026-12-07T20:05:30.895021+00:00",
   "vertex pharmaceuticals|summer intern 2027 digital pathology and ai validation|us": "2026-11-25T19:05:35.897794+00:00",
+  "vertiv|ai intern january 2027|us": "2026-12-17T16:05:29.300015+00:00",
   "vertiv|ai intern summer 2027|us": "2026-11-20T14:05:39.252302+00:00",
   "vertiv|ai intern|us": "2026-11-20T00:05:43.129678+00:00",
   "vertiv|software engineering intern summer 2027|us": "2026-12-03T21:05:27.310003+00:00",
@@ -7919,6 +7919,7 @@
   "https://zapply.jobs/l/d/oracle-vertiv-20284817": "2026-11-11",
   "https://zapply.jobs/l/d/oracle-vertiv-20286620": "2026-11-20",
   "https://zapply.jobs/l/d/oracle-vertiv-20290087": "2026-12-03",
+  "https://zapply.jobs/l/d/oracle-vertiv-20293061": "2026-12-17",
   "https://zapply.jobs/l/d/oracle-wsp-100625": "2026-12-03",
   "https://zapply.jobs/l/d/phenom-bae-systems-127189BR": "2026-11-13",
   "https://zapply.jobs/l/d/phenom-bae-systems-128054BR": "2026-12-09",
@@ -9150,6 +9151,12 @@
    "location": "Dallas, TX, United States",
    "role": "Systems Engineering Intern - Edge AI",
    "since": "2026-11-30"
+  },
+  "https://zapply.jobs/l/d/oracle-vertiv-20293061": {
+   "company": "Vertiv",
+   "location": "Huntsville, AL, United States",
+   "role": "AI Intern (January 2027)",
+   "since": "2026-12-17"
   },
   "https://zapply.jobs/l/d/oracle-wsp-100625": {
    "company": "WSP",
