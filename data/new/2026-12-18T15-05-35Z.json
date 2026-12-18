@@ -1,0 +1,31 @@
+[
+ {
+  "company": "Copart",
+  "role": "Software Engineer Intern",
+  "location": "Dallas, TX - Headquarters",
+  "link": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Software-Engineer-Intern_JR113397",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "sponsors ✅",
+  "target": false,
+  "id": "f42cd265e0",
+  "found_at": "2026-12-18T08:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ },
+ {
+  "company": "Nokia",
+  "role": "Bell Labs AI-RAN Systems Intern",
+  "location": "United States",
+  "link": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42891",
+  "replaces": "https://zapply.jobs/l/d/oracle-nokia-42891",
+  "jd": "Position: Bell Labs AI-RAN Systems Intern\n Number of Position(s):  1\n Duration: 10 weeks\n Dates:  June 7 – August 13, 2027\n Location: On-site (New Jersey, USA)\n  \n EDUCATIONAL RECOMMENDATIONS \n Currently pursuing a PhD or Master’s degree in Electrical Engineering, Computer Engineering, Computer Science, Systems Engineering, or a related field at an accredited U.S. school.\n\n• Research, develop, and test real-time AI-RAN software, including agentic AI or wireless sensing applications \n• Apply generative AI and deep learning to develop and improve wireless systems software \n• Design, analyze, and simulate algorithms for signal processing, detection, and optimization \n• Build digital and physical twins, then troubleshoot, test, and collect and analyze data\n\n• Solid background in wireless systems software (gNB, Core, UE) and signal processing (e.g., 5G NR, MIMO, array processing) \n• Proficient in Python and C++; familiar with MATLAB \n• Expertise in at least one of: LLMs, AI agents, MCP, deep learning, and related frameworks (e.g., PyTorch, TensorRT, LangChain, LangGraph) \n• Experience with AI-assisted software development using agentic coding tools (e.g., Cursor, Claude Code) \n• Experience working with wireless testbeds, digital twins, and/or simulators (e.g., Sionna, AODT) \n• Experience with Linux and shell scripting  \n It would be nice if you also had:\n \n• Relevant industry experience and/or peer-reviewed publications \n• Experience with and working knowledge of OCUDU, NVIDIA Aerial, or OpenAirInterface \n• Familiarity with O-RAN architecture and interfaces (e.g., dApps, E3)  \n• Expertise with algorithms for passive radar or bistatic sensing \n• Experience with GPU (CUDA) programming and shared-memory architectures \n• Experience with virtualization, Docker, and/or Kubernetes",
+  "id": "f12993c2a2",
+  "source": "Zapply 2027",
+  "posted": "",
+  "found_at": "2026-12-18T08:05-07:00",
+  "upgrade": true,
+  "visa": "no restriction found"
+ }
+]
