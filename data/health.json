@@ -336,6 +336,16 @@
   "Xradar"
  ],
  "today": {
+  "date": "2026-12-18",
+  "linkedin_results": 0,
+  "linkedin_runs": 0,
+  "new_jobs": 0,
+  "problems": [],
+  "runs": 0,
+  "visa_dropped": 0
+ },
+ "workday_blocked_at": "2026-12-18T02:05:31.944551+00:00",
+ "yesterday": {
   "date": "2026-12-17",
   "linkedin_results": 1482,
   "linkedin_runs": 16,
@@ -353,24 +363,5 @@
   "us_low_fit": 6,
   "us_no_canada": 17,
   "visa_dropped": 10
- },
- "workday_blocked_at": "2026-12-18T02:05:31.944551+00:00",
- "yesterday": {
-  "date": "2026-12-16",
-  "linkedin_results": 1437,
-  "linkedin_runs": 16,
-  "new_bc": 0,
-  "new_canada": 19,
-  "new_jobs": 33,
-  "problems": [
-   "⚠️ LayerZero Labs careers feed failing",
-   "⚠️ Novarc Technologies careers feed failing",
-   "ℹ️ Workday careers pages paused"
-  ],
-  "runs": 17,
-  "target_new": 6,
-  "us_low_fit": 8,
-  "us_no_canada": 16,
-  "visa_dropped": 8
  }
 }
