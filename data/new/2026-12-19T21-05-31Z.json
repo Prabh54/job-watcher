@@ -1,0 +1,17 @@
+[
+ {
+  "company": "Bright Network Consulting",
+  "role": "Data Science Intern",
+  "location": "Canada",
+  "link": "https://www.linkedin.com/jobs/view/4502591860/",
+  "source": "LinkedIn",
+  "jd": "\nHiring: Data Scientist | Remote – Canada\nWe are hiring a skilled and motivated Data Scientist on behalf of one of our clients for a fully remote opportunity.\nThe ideal candidate will have strong analytical and problem-solving skills, hands-on experience with data science tools, and the ability to transform complex datasets into actionable business insights.\nJob Title: Data Scientist\nLocation: Canada\nWork Mode: 100% Remote\n\n\nKey Responsibilities\n\n- Source, transform, and analyse large datasets to uncover meaningful patterns and translate data into actionable business insights.\n- Conduct exploratory data analysis (EDA), statistical modelling, and hypothesis testing to identify trends, correlations, and business opportunities.\n- Design, build, train, and optimise machine learning models to support predictive analytics and forecasting.\n- Apply feature engineering, model evaluation, and hyperparameter tuning to improve model performance and solve real-world business challenges.\n- Develop insightful dashboards and compelling data visualisations using Power BI, Tableau, Matplotlib, and Seaborn.\n- Leverage Python and SQL to streamline data processing, automate analytical workflows, and extract meaningful insights.\n- Maintain high standards of data accuracy, integrity, quality, security, and regulatory compliance.\n- Partner with cross-functional teams to translate business requirements into analytical solutions and present findings to stakeholders.\n- Document analytical processes, modelling approaches, methodologies, and project outcomes to ensure clarity and knowledge sharing.\n\n\n\n\nRequired Skills &amp; Qualifications\n\n- Strong proficiency in Python and SQL.\n- Knowledge of statistics, probability, and machine learning algorithms.\n- Hands-on experience with Pandas, NumPy, Scikit-learn, and data visualisation tools.\n- Familiarity with Power BI or Tableau.\n- Strong analytical, problem-solving, and communication skills.\n- Bachelor's degree in Data Science, Computer Science, Mathematics, Statistics, or a related field preferred.\n\n\nPreferred Qualifications\n\n- Experience with real-world datasets, predictive modelling, and statistical techniques.\n- Knowledge of cloud platforms such as AWS, Azure, or GCP.\n- Familiarity with TensorFlow, PyTorch, NLP, Computer Vision, or Generative AI.\n- Understanding of big data technologies, ETL pipelines, and databases such as PostgreSQL, MySQL, MongoDB, or Snowflake.\n- Exposure to model deployment, MLOps, Docker, FastAPI, and Git.\n- Knowledge of A/B testing, time-series forecasting, and responsible AI practices.\n- A portfolio of relevant data science projects or practical work is an added advantage.\n\n",
+  "posted": "2026-12-19",
+  "target": false,
+  "id": "d07dea302d",
+  "found_at": "2026-12-19T14:05-07:00",
+  "visa": "",
+  "fit": 6,
+  "fit_why": "Data science role: ML modelling, Power BI/Tableau, pandas; gaps in ML training"
+ }
+]
