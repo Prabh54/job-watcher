@@ -21,19 +21,19 @@
   "workday_blocked": "2026-12-19T04:05:37.671483+00:00"
  },
  "audit_result": {
-  "checked": 689,
-  "missing": 0,
-  "week": "2026-W50"
+  "checked": 788,
+  "missing": 1,
+  "week": "2026-W51"
  },
- "audit_week": "2026-W50",
+ "audit_week": "2026-W51",
  "backlog_rescue_1208": "2026-12-09T01:05:28.016923+00:00",
  "heartbeat_sent": "2026-12-19",
  "indeed_fail_streak": 0,
  "jobbank_fail_streak": 0,
- "last_active_run": "2026-12-20T15:05:55.086941+00:00",
- "last_indeed_ok": "2026-12-20T15:05:55.086941+00:00",
- "last_linkedin_ok": "2026-12-20T15:05:55.086941+00:00",
- "last_run": "2026-12-20T15:05:55.086941+00:00",
+ "last_active_run": "2026-12-20T16:05:37.138207+00:00",
+ "last_indeed_ok": "2026-12-20T16:05:37.138207+00:00",
+ "last_linkedin_ok": "2026-12-20T16:05:37.138207+00:00",
+ "last_run": "2026-12-20T16:05:37.138207+00:00",
  "linkedin_zero_streak": 0,
  "missed_summary_reported": "2026-10-16",
  "repo_fail_streak": {
@@ -108,7 +108,7 @@
   "FISPAN": 0,
   "Faire": 0,
   "Float": 0,
-  "FluidAI Medical": 43,
+  "FluidAI Medical": 44,
   "Fours": 0,
   "Framestore": 0,
   "FuseFX": 0,
@@ -127,10 +127,10 @@
   "Jobber": 0,
   "Kabam": 0,
   "Kepler Communications": 0,
-  "Kinaxis": 53,
+  "Kinaxis": 54,
   "Klue": 0,
   "Later": 0,
-  "LayerZero Labs": 89,
+  "LayerZero Labs": 90,
   "League": 0,
   "Lightspeed": 0,
   "Lyft": 0,
@@ -147,7 +147,7 @@
   "Nexii": 0,
   "Nexthop.ai": 0,
   "Nintendo": 0,
-  "Novarc Technologies": 191,
+  "Novarc Technologies": 192,
   "Nutanix": 0,
   "OpusClip": 0,
   "PayByPhone": 0,
@@ -336,16 +336,21 @@
   "Xradar"
  ],
  "today": {
+  "audit": {
+   "checked": 788,
+   "missing": 1,
+   "week": "2026-W51"
+  },
   "date": "2026-12-20",
-  "linkedin_results": 269,
-  "linkedin_runs": 2,
+  "linkedin_results": 299,
+  "linkedin_runs": 3,
   "new_bc": 0,
-  "new_canada": 2,
-  "new_jobs": 2,
+  "new_canada": 3,
+  "new_jobs": 3,
   "problems": [
    "⚠️ FluidAI Medical careers feed failing"
   ],
-  "runs": 2,
+  "runs": 3,
   "target_new": 0,
   "visa_dropped": 4
  },
