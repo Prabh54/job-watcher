@@ -1,0 +1,62 @@
+[
+ {
+  "company": "Voith Group",
+  "role": "Software Development & Digital Transformation Intern/Student",
+  "location": "Hawkesbury, ON, Canada",
+  "link": "https://jobs.voith.com/job/Software-Development-&-Digital-Transformation-InternStudent/79551-en_US",
+  "source": "Indeed",
+  "jd": "**About the Voith Group**\n\nThe Voith Group is a global technology company. With its broad portfolio of systems, products, services and digital applications, Voith sets standards in the markets of energy, paper, raw materials and transport & automotive. Founded in 1867, the company today has around 20,700 employees, sales of € 4,8 billion and locations in over 60 countries worldwide and is thus one of the larger family-owned companies in Europe.\n\n  \n\nJoin us at Voith Paper! We are currently looking for:\n\n**Software Development & Digital Transformation Intern/Student**  \nHawkesbury, ON\n\n**Voith Paper Canada Inc. | Hawkesbury, Ontario**\n\n  \n\n**Location:** Hawkesbury, Ontario\n**Start Date:** Early January 2027 (Target)\n**Department:** HSE, Quality, IT & Operational Excellence (OPEX)\n**Position Type:** Internship / Co-op\n\n  \n\n### **Build Digital Solutions That Make a Difference!**\n\n  \n\nAre you passionate about software development, automation and digital innovation? Are you looking for an opportunity to apply your technical skills to real-world business challenges?\n\n**Voith Canada is looking for a motivated and technically skilled Software Development & Digital Transformation Intern** to support an exciting digital transformation initiative at our Hawkesbury facility.\n\nIn this hands-on role, you'll help develop innovative applications, automate business processes and create digital solutions that improve workplace safety, quality and operational efficiency.\n\nThis is more than a traditional internship. It's an opportunity to build real applications, collaborate with experienced professionals and contribute to meaningful projects.\n\n  \n\n### **What You'll Do:**\n\n  \n\nAs part of our HSE, Quality, IT & OPEX team, you will:\n\n  \n\n* **Develop digital applications:** Design and build user-friendly solutions using Microsoft Power Apps, Power Fx and Dataverse.\n* **Automate business processes:** Create workflows using Power Automate to streamline approvals, notifications, task assignments and reporting.\n* **Build dashboards and analytics:** Develop interactive Power BI dashboards to monitor performance indicators and support data-driven decisions.\n* **Optimize Excel solutions:** Develop and enhance Excel VBA macros, automated reports and Power Query transformations.\n* **Support system integration:** Connect Microsoft 365 applications and business systems using APIs, connectors and structured data.\n* **Improve data management:** Design structured databases and develop reliable, secure data-management solutions.\n* **Test and deploy applications:** Participate in software testing, troubleshooting, documentation and implementation.\n* **Drive digital transformation:** Collaborate with operational teams to replace manual processes with efficient, scalable digital tools.\n\n### **What We're Looking For:**\n\n  \n\n**Education:**\n\n  \n\nCurrently enrolled in or recently graduated from a college or university program in:\n\n* Computer Science\n* Software Engineering\n* Computer Engineering\n* Information Systems\n* Or a related technical field\n  \n\nWe're looking for candidates with:\n\n  \n\n* Practical experience with **Microsoft Power Apps and Power Automate**\n* Knowledge of **Microsoft Dataverse and Power Fx**\n* Strong **Microsoft Excel VBA programming skills** , including macros and automation\n* Familiarity with **Power BI, Power Query and DAX**\n* Understanding of relational databases and SQL fundamentals\n* Knowledge of software development, debugging and testing\n* Strong analytical and problem-solving abilities\n* Good communication skills and the ability to work independently and collaboratively\n* Bilingual - French and English\n\n### **Why Join Voith?**\n\n  \n\nAt Voith, you'll have the opportunity to:\n\n  \n\n✅ Salary between 22 and 27$/hour\n\n✅ Gain meaningful hands-on experience developing real software solutions.\n\n✅ Work with modern Microsoft technologies, including Power Apps, Power Automate, Dataverse and Power BI.\n\n✅ Contribute to digital transformation projects that improve safety, quality and operational performance.\n\n✅ Collaborate with experienced professionals across operations, quality, HSE and IT.\n\n✅ Develop valuable technical and professional skills in a real industrial environment.\n\n✅ Build your professional portfolio through practical projects with measurable business impact.\n\n  \n\n### **What Will Success Look Like?**\n\n  \n\nDuring your internship/contract, you'll contribute to developing and implementing digital solutions that:\n\n* Simplify and automate operational processes\n* Improve data accuracy, accessibility and traceability\n* Support effective action tracking and reporting\n* Provide meaningful dashboards and performance insights\n* Create a foundation for future digital transformation initiatives\n\n### **Ready to Make an Impact?**\n\n  \n\nIf you're a curious, motivated and solutions-oriented student who enjoys turning ideas into functional applications, **we want to hear from you!**",
+  "posted": "2026-12-21",
+  "target": false,
+  "id": "d3b58bbf8f",
+  "found_at": "2026-12-21T13:05-07:00",
+  "visa": "",
+  "fit": 3,
+  "fit_why": "Low-code Power Platform/Excel VBA role; mismatched with his web and LLM stack"
+ },
+ {
+  "company": "State Street",
+  "role": "Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
+  "location": "Boston Massachusetts",
+  "link": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "sponsors ✅",
+  "target": false,
+  "id": "13a2b24313",
+  "found_at": "2026-12-21T13:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ },
+ {
+  "company": "Symbotic",
+  "role": "Intern- Software Engineer",
+  "location": "USA Wilmington, MA -",
+  "link": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Software-Engineer_R7963",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "sponsors ✅",
+  "target": false,
+  "id": "84fccf5c90",
+  "found_at": "2026-12-21T13:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ },
+ {
+  "company": "Jonas Software",
+  "role": "AI Software Engineer Intern",
+  "location": "Markham, ON, Canada",
+  "link": "https://talentmanagementsolution.wd3.myworkdayjobs.com/JonasSoftwareCanada/job/Canada---Markham---Ontario/AI-Software-Engineering-Intern_R55999-1",
+  "source": "Simplify off-season",
+  "jd": "",
+  "posted": "",
+  "visa": "",
+  "target": false,
+  "id": "062c9c8426",
+  "found_at": "2026-12-21T13:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ }
+]
