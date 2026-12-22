@@ -1,0 +1,17 @@
+[
+ {
+  "company": "Techo-Bloc",
+  "role": "Data Engineering Intern",
+  "location": "Saint-Hubert, Quebec, Canada",
+  "link": "https://www.linkedin.com/jobs/view/4503500981/",
+  "source": "LinkedIn",
+  "jd": "Duration: February to December 2027, with the possibility of extending\n\nTecho-Bloc designs and manufactures landscaping products that transform outdoor spaces across North America. Behind those products is a growing volume of data, and we're building the foundation that will turn it into clear, reliable answers. This is an 11-month internship made for recent graduates. That's enough time to go beyond the basics, see your work reach the teams who need it and learn what it takes to make data trustworthy.\n\nWhy join Techo-Bloc?\n\n\n\n- 11 months of real experience: Time to design, build, test and improve\n- A dedicated mentor: Learn directly from the team, who will guide you throughout your internship\n- Modern data practices: Work hands-on with medallion architecture and semantic modelling\n- The full journey: Follow data from its raw state to the reports that support decisions\n- Visible impact: Your work will help teams across the company trust their numbers\n- Competitive pay\n\nJob Description\n\nAs part of our IT team, you'll help develop the data architecture that supports our reporting. You'll transform raw data into clean, structured, business-ready information, and make sure it's tested, documented and easy to understand. We're looking for someone who enjoys the logic of building a solid pipeline as much as the satisfaction of a report that finally makes sense.\n\nOverview Of Responsibilities\n\n\n\n- Contribute to the development of our medallion data architecture (bronze, silver and gold layers)\n- Develop gold layer datasets that are ready for business use\n- Build the semantic layer that supports reporting\n- Test data and pipelines to ensure accuracy, quality and reliability\n- Document data sources, transformations and definitions\n\nQualifications\n\n\n\n- Recent graduate of a bachelor's program in computer science, data science or a related field\n- Available full-time from February 1 to December 31, 2027\n- Good knowledge of SQL and of a programming language such as Python\n- Understanding of databases and data modelling concepts\n- Analytical, rigorous and attentive to detail\n- Able to explain technical ideas clearly, in person and in writing\n- Curious and eager to learn new technologies\n- Able to communicate in English; French is an asset\n\nNever built a medallion architecture? No problem. Bring solid fundamentals and a desire to learn, and we'll help you build the rest, one layer at a time.\n\nAdditional Information\n\nReady to put your degree to work? Send us your resume. If you have a GitHub profile or a data project you're proud of, include that too.\n\nWe thank all applicants for their interest. Only those selected for the next steps will be contacted.",
+  "posted": "2026-12-22",
+  "target": false,
+  "id": "8888b648c4",
+  "found_at": "2026-12-22T09:05-07:00",
+  "visa": "",
+  "fit": 7,
+  "fit_why": "Data pipelines, SQL, Python fit; medallion/semantic layer is new"
+ }
+]
