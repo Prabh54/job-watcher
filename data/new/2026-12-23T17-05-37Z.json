@@ -1,0 +1,47 @@
+[
+ {
+  "company": "PCL Construction",
+  "role": "Student AI Developer",
+  "location": "Edmonton, Alberta, Canada",
+  "link": "https://www.linkedin.com/jobs/view/4505984049/",
+  "source": "LinkedIn",
+  "jd": "The future you want is within reach. Let’s build it together.\n\nAt PCL Industrial Management Inc., part of the PCL Family of Companies (PCL), we build more than projects — we build opportunities, careers and communities. We invest in our people and projects, and that shared commitment drives how we work, grow and lead in the construction industry.\n\nWhy Choose PCL? \n\nGrow Your Career As a Student AI Developer At Our Industrial Management District In Nisku, AB, With The Support You Deserve. At PCL, We Invest In Your Learning, Well-being And Future. Our Offerings Give You The Opportunity To\n\n\n\n- Earn competitive weekly pay\n- Gain hands-on experience on real projects\n- Develop in-demand skills through mentorship and PCL’s College of Construction\n- Build connections through inclusive student events and networking events\n- Follow clear career pathways to full-time roles — more than 150 students hired last year\n- Access medical, dental and vision benefits with no waiting period\n- Receive mental health and wellness support, including Employee Assistance Program\n\nResponsibilities\n\nJoin us as a Student AI Developer for our Industrial Management district, within our Canadian Industrial sector for 8 or 12 months starting in May 2027. Depending on your assigned project as a Student AI Developer, you will have the opportunity to contribute to our team by:\n\n\n\n- Collaborate on the design and development of generative AI agents that integrate with PCL’s business systems.\n- Work with structured and unstructured data to fine-tune prompts and optimize model performance.\n- Assist in developing secure and scalable APIs and interfaces for AI-powered tools.\n- Support testing, documentation, and deployment of AI solutions.\n- Ensure compliance with PCL’s governance, security and development standards.\n- Work closely with business and technical teams to capture feedback and to understand and document use cases &amp; requirements.\n\nQualifications\n\n\n\n- Currently pursuing a degree or diploma in Computer Science, Software Engineering, Data Science, or a related field\n- Familiarity with generative AI concepts and services (e.g., GPT, prompt engineering, MCP, A2A)\n- Experience with Python, REST APIs, and cloud platforms (preferably Azure)\n- Understanding of data security, privacy, and responsible AI principles\n- Strong problem-solving and analytical skills\n- Effective communication and collaboration skills\n- Enthusiastic, self-motivated, and eager to learn\n- Able to manage multiple tasks in a fast-paced environment\n- Detail-oriented with a focus on accuracy and quality\n- Interest in UI/UX design for AI-powered interfaces\n- Hands-on experience with generative AI development frameworks, such as Semantic Kernel, and familiarity with building AI-driven applications\n- A valid driver's license and access to a reliable vehicle may be required depending on the project site/location.\n\nNext Step: \n\n\n\n- Please note that candidates selected to move forward will receive an email to complete a short online video interview\n\nYour Work Has Purpose Here\n\nPCL projects are where life happens, where communities connect, careers begin, and progress is made. Regardless of the type of project, we are building something bigger: a future that’s inclusive, resilient and full of opportunity.\n\nAt PCL Industrial Management Inc., we are committed to creating a workplace where everyone belongs. We value the diverse experiences, identities and perspectives our employees bring. Employment decisions are based on merit, potential and the drive to make a difference, regardless of race, gender, age, ability or background.\n\nWe know everyone’s needs are different, if you require accommodation during the application process, please contact careers@pcl.com and include the position and location of interest.\n\nThis recruitment process does not involve the use of artificial intelligence (AI) to screen, assess, or select applicants. All hiring decisions are made by human reviewers.\n\nPrimary Location: Edmonton, Alberta (Ind Mgmt)\n\nJob Title: Student AI Developer\n\nRequisition ID: 15343",
+  "posted": "2026-12-23",
+  "target": false,
+  "id": "42ee1d4de5",
+  "found_at": "2026-12-23T10:05-07:00",
+  "visa": "",
+  "fit": 8,
+  "fit_why": "Gen-AI agents, Python APIs, RAG and LLM work match core stack"
+ },
+ {
+  "company": "Rockwell Automation",
+  "role": "Intern - Software Engineer",
+  "location": "Milwaukee, WI",
+  "link": "https://rockwellautomation.wd1.myworkdayjobs.com/external_rockwell_automation/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-2",
+  "source": "speedyapply USA",
+  "jd": "",
+  "posted": "",
+  "visa": "check sponsorship",
+  "target": false,
+  "id": "ff8149b0a6",
+  "found_at": "2026-12-23T10:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ },
+ {
+  "role": "AI Intern",
+  "location": "San Jose, CA, US, 95128",
+  "link": "https://jobs.netapp.com/job/San-Jose-AI-Intern-CA-95128/1461016800/?feedId=null",
+  "jd": "Job Summary\n\r\n We are looking for motivated students with backgrounds in Computer Science, AI/ML, or Data Analytics to help develop advanced AI-driven tools for manufacturing test engineering. You will work with the engineering team to design and implement intelligent systems that enhance insight generation, efficiency, and automation. \n\n  \n\n Responsibilities: \n\n \n Collaborate with the engineering team to design AI-driven solutions. \n\n Assist in prototyping and implementing intelligent systems. \n\n Contribute to improving workflows for test, debug, and yield. \n\n \n\n Job Requirements\n\r\n \n Basic understanding of AI/ML concepts and tools. \n\n Familiarity with programming languages such as Python or R. \n\n Interest in developing intelligent systems for automation. \n\n Good problem-solving skills and attention to detail. \n\n \n\n Education\n\r\n Must be enrolled in an academic or professional program. Preferred degree in Engineering or Computer Science. \n\n\n\n Compensation:\nFinal compensation packages are competitive and in line with industry standards, reflecting a variety of factors, and include a comprehensive benefits package. Benefits may vary by country and region, and further details will be provided as part of the recruitment process.",
+  "company": "NetApp",
+  "source": "Career page",
+  "posted": "",
+  "visa": "no restriction found",
+  "target": true,
+  "id": "461672bec9",
+  "found_at": "2026-12-23T10:05-07:00",
+  "fit": 5,
+  "fit_why": "AI intern for manufacturing test engineering; weak fit to his web/LLM stack"
+ }
+]
