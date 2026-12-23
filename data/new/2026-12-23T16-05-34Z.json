@@ -1,0 +1,47 @@
+[
+ {
+  "company": "Viavi Solutions",
+  "role": "Software Engineering Co-Op",
+  "location": "Bothell, WA USA",
+  "link": "https://viavisolutions.wd1.myworkdayjobs.com/careers/job/Bothell-WA-USA/Software-Engineering-Co-Op_260005457",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "sponsors ✅",
+  "target": false,
+  "id": "da7bb486e8",
+  "found_at": "2026-12-23T09:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ },
+ {
+  "company": "Motorola Solutions",
+  "role": "Data Scientist (Summer 2027 Internship)",
+  "location": "Schaumburg, IL",
+  "link": "https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Schaumburg-IL/Data-Scientist--Summer-2027-Internship-_R71914",
+  "source": "Zapply 2027",
+  "jd": "",
+  "posted": "",
+  "visa": "check sponsorship",
+  "target": true,
+  "id": "f9cae5ddf8",
+  "found_at": "2026-12-23T09:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ },
+ {
+  "company": "Kepler Communications",
+  "role": "Flight Software Engineer Intern",
+  "location": "Toronto, ON, Canada",
+  "link": "https://jobs.lever.co/kepler/cffcc83a-eae1-4a8e-bbf7-f7b81a35b803/apply",
+  "source": "Simplify Summer 2027",
+  "jd": "At Kepler Communications, we're not just imagining the future of on-demand space connectivity - we're leading it!\n \nOur mission is to provide real-time on-orbit connectivity for critical missions, enabling a new era of data-driven intelligence and innovation. With 33 satellites launched to date, Kepler operates the first commercial optical data relay constellation, enabling real-time, continuous space communications while supporting advanced on-orbit compute and hosted payload capabilities. \n \nIndustry-leading technology is only part of the story. What sets Kepler apart is our team: bold thinkers, skilled builders, and passionate problem-solvers who thrive on pushing the boundaries of what’s possible in space. We believe great ideas come from diverse perspectives, and we’re committed to creating an environment where you can grow, lead, and make a global impact. \n \nIf you’re ready to reach higher, move faster, and do work that shapes the future space economy - this is your launchpad. Come build the future with Kepler! \n \n \n \nWhat We Offer: \n- Build and operate real satellites! \n- Get hands-on with cutting-edge space technology and real-world engineering challenges. \n- Dedicated mentorship to support your learning and growth. \n- Fun and collaborative work environment where you'll learn quickly and feel supported. \n- Team-building events and opportunities to connect across the company. \n- Fully stocked Toronto office kitchen with snacks, drinks, games, and top-notch kitchen appliances. \n- Frequent in-office and company-wide events to stay connected and engaged. \n- Make a direct impact on Kepler's growth and success. \n- We’re a certified Great Place to Work® seven years in a row. \n\n\nWe invest heavily to deliver the best products to our customers, and so we’re on the hunt for a top-tier Flight Software Engineering Intern who will have the opportunity to work on a variety of tasks, including satellite on-board software, payload software, IoT modules and ground equipment. \n\n\nPosition Responsibilities::\n• Design and develop reliable, high-quality software related to: \n\n• Embedded Linux applications and platform software for both space and ground systems \n\n• Flight software applications and services supporting spacecraft command and control, telemetry, fault detection and recovery, resource management, and on-orbit operations \n\n• Develop spacecraft application software related to Guidance, Navigation, and Control embedded subsystem \n\n• Linux-based development on Xilinx Zynq MPSoCs, Versal SoCs, and NVIDIA Jetson-class hardware \n\n• Writing thorough tests and documentation \n\n• Participating in software design review and code review processes \n\n• Work with electrical, digital design, and operations teams to identify required features and solidify the system architecture\n\nPosition Requirements: :\n• 2+ years of embedded systems experience \n\n• Currently enrolled in a Computer Science or equivalent degree program  \n\n• Strong software design and development skills, including algorithms, testing and debugging \n\n• Proficiency in C/C++, with general familiarity in embedded concepts  \n\n• Experience with embedded operating systems and build systems, including OpenEmbedded/Yocto  \n\n• Embedded Linux experience \n\n• Excellent communication skills  \n\n• Ability to effectively use git  \n\n• Demonstrated willingness and ability to leverage AI-assisted engineering and development tools to improve productivity, design quality, and innovation while adapting to evolving technologies and best practices \n\n• Currently enrolled in a post-secondary program and returning to studies after the internship \n\n• Available for a full-time internship beginning May 2027 for 4 months. \n\n• Work out of our new Toronto office (24 Ward Street)!  This position is  hybrid with 3 days  at our Toronto office (24 Ward Street).\n\nBonus Points: :\n• Relevant experience with hobbies or University design team  \n\n• Python development experience  \n\n• Hardware debugging experience (oscilloscopes, logic analyzers, etc.)\n\nHourly Rate Range: $29.75 to $39.00 CAD\nActual total compensation will be determined at the Company’s discretion and is based on a variety of job-related factors, which may include, but are not limited to, relevant knowledge, skills, experience, performance, and education and/or training. The Company encourages all qualified applicants to apply, even if the posted salary range does not align with their expectations, as it does not reflect our total compensation package.\nJob Type: This is for a current vacancy\n\n\nEmployment Equity & Accommodation Statement \nKepler Communications is an equal opportunity employer committed to building a diverse and inclusive workplace. We welcome applications from all qualified individuals, including women, Indigenous peoples, persons with disabilities, members of visible minorities, and people of all sexual orientations and gender identities. \n \nIf you require accommodation during any stage of the recruitment process, please contact our People & Culture team at accommodation@kepler.space, and we will work with you to meet your needs.",
+  "posted": "",
+  "visa": "",
+  "target": false,
+  "id": "ad42941d99",
+  "found_at": "2026-12-23T09:05-07:00",
+  "fit": 3,
+  "fit_why": "Embedded flight software in C/C++ on Zynq; no embedded experience"
+ }
+]
