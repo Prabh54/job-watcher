@@ -18,7 +18,7 @@
   "target_RBC": "2026-11-18T21:05:31.956653+00:00",
   "target_TD Bank": "2026-11-18T20:05:34.867200+00:00",
   "target_Workstream": "2026-12-14T18:05:29.975204+00:00",
-  "workday_blocked": "2026-12-23T14:05:36.620042+00:00"
+  "workday_blocked": "2026-12-25T20:05:50.850837+00:00"
  },
  "audit_result": {
   "checked": 788,
@@ -29,11 +29,11 @@
  "backlog_rescue_1208": "2026-12-09T01:05:28.016923+00:00",
  "heartbeat_sent": "2026-12-24",
  "indeed_fail_streak": 0,
- "jobbank_fail_streak": 0,
- "last_active_run": "2026-12-25T19:05:32.365475+00:00",
- "last_indeed_ok": "2026-12-25T19:05:32.365475+00:00",
- "last_linkedin_ok": "2026-12-25T18:56:56.157551+00:00",
- "last_run": "2026-12-25T19:05:32.365475+00:00",
+ "jobbank_fail_streak": 1,
+ "last_active_run": "2026-12-25T20:05:50.850837+00:00",
+ "last_indeed_ok": "2026-12-25T20:05:50.850837+00:00",
+ "last_linkedin_ok": "2026-12-25T20:05:50.850837+00:00",
+ "last_run": "2026-12-25T20:05:50.850837+00:00",
  "linkedin_zero_streak": 0,
  "missed_summary_reported": "2026-10-16",
  "repo_fail_streak": {
@@ -108,7 +108,7 @@
   "FISPAN": 0,
   "Faire": 0,
   "Float": 0,
-  "FluidAI Medical": 135,
+  "FluidAI Medical": 136,
   "Fours": 0,
   "Framestore": 0,
   "FuseFX": 0,
@@ -127,10 +127,10 @@
   "Jobber": 0,
   "Kabam": 0,
   "Kepler Communications": 0,
-  "Kinaxis": 145,
+  "Kinaxis": 146,
   "Klue": 0,
   "Later": 0,
-  "LayerZero Labs": 181,
+  "LayerZero Labs": 182,
   "League": 0,
   "Lightspeed": 0,
   "Lyft": 0,
@@ -337,21 +337,22 @@
  ],
  "today": {
   "date": "2026-12-25",
-  "linkedin_results": 536,
-  "linkedin_runs": 6,
+  "linkedin_results": 550,
+  "linkedin_runs": 7,
   "new_bc": 0,
-  "new_canada": 10,
-  "new_jobs": 20,
+  "new_canada": 11,
+  "new_jobs": 21,
   "problems": [
-   "⚠️ FluidAI Medical careers feed failing"
+   "⚠️ FluidAI Medical careers feed failing",
+   "ℹ️ Workday careers pages paused"
   ],
-  "runs": 7,
-  "target_new": 0,
-  "us_low_fit": 7,
-  "us_no_canada": 15,
-  "visa_dropped": 13
+  "runs": 8,
+  "target_new": 1,
+  "us_low_fit": 13,
+  "us_no_canada": 18,
+  "visa_dropped": 21
  },
- "workday_blocked_at": "2026-12-25T14:05:36.162476+00:00",
+ "workday_blocked_at": "2026-12-25T20:05:50.850837+00:00",
  "yesterday": {
   "date": "2026-12-24",
   "linkedin_results": 945,
