@@ -54,7 +54,6 @@
   "amazon|2027 frontier ai robotics internship undergraduate united states frontier ai robotics frontier ai robotics|us": "2026-12-03T15:05:36.808359+00:00",
   "amazon|data center infrastructure engineer intern summer 2027 midwest southeast|us": "2026-11-28T23:05:36.237044+00:00",
   "amazon|front end engineer internship 2027 us|us": "2026-12-24T22:05:43.061181+00:00",
-  "amazon|front end engineer intern|us": "2026-11-25T00:05:29.646113+00:00",
   "amazon|junior software development engineer intern jr developer program|ca-bc": "2026-12-19T00:05:36.162214+00:00",
   "amazon|junior software development engineer intern jr developer program|us": "2026-12-19T00:05:36.162214+00:00",
   "amazon|junior software development engineer intern junior developer program|us": "2026-12-19T00:05:36.162214+00:00",
@@ -600,7 +599,6 @@
   "henkel|ai strategy enablement intern summer 2027|us": "2026-12-04T00:05:36.396451+00:00",
   "heron power|intern software engineering connected systems|other": "2026-12-14T23:05:31.785142+00:00",
   "hewlett packard enterprise|ai ml developer intern|us": "2026-11-25T14:05:38.152320+00:00",
-  "hewlett packard enterprise|cloud security engagement intern|us": "2026-11-25T00:05:29.646113+00:00",
   "hewlett packard enterprise|software development intern ai assisted development|ca-qc": "2026-12-11T14:05:32.143390+00:00",
   "hiarc|software engineering intern|us": "2026-12-15T00:05:32.711222+00:00",
   "hitachi|industrial vlm knowledge ai intern|us": "2026-12-18T00:05:57.363716+00:00",
@@ -749,7 +747,6 @@
   "jobgether|software engineer co op agents|ca": "2026-12-05T02:05:28.494116+00:00",
   "jobply|software engineer intern ai enablement usa|us": "2026-12-07T18:05:28.863818+00:00",
   "jobverse io|intern systems software engineering|us": "2026-11-25T01:05:24.356746+00:00",
-  "johns hopkins applied physics laboratory|artificial intelligence and complex systems intern|us": "2026-11-25T00:05:29.646113+00:00",
   "johnson controls|software engineer intern|us": "2026-12-10T16:05:31.150025+00:00",
   "johnson controls|software engineering intern|us": "2026-12-10T16:05:31.150025+00:00",
   "jonas software|ai engineer intern|ca-on": "2026-12-15T22:05:37.514071+00:00",
@@ -1019,7 +1016,6 @@
   "nuvacore|cpu software intern|ca-on": "2026-11-26T02:05:27.877026+00:00",
   "nvidia|agentic ai engineer intern summer 2027|ca": "2026-12-05T03:05:29.593173+00:00",
   "nvidia|agentic ai engineer intern summer 2027|us": "2026-12-05T03:05:29.593173+00:00",
-  "nvidia|ai and quant devtech engineering intern summer 2027|us": "2026-11-25T00:05:29.646113+00:00",
   "nvidia|ai and quant devtech engineering intern|ca": "2026-11-28T01:05:26.044077+00:00",
   "nvidia|ai factory digital twin intern summer 2027|us": "2026-12-17T02:05:29.263252+00:00",
   "nvidia|applied physics ml research intern summer 2027|ca": "2026-12-16T01:05:32.664623+00:00",
@@ -1423,8 +1419,6 @@
   "sun life|business operations software engineer 2027 co op|us": "2026-12-04T20:05:33.096023+00:00",
   "sun life|business operations software engineer co op|us": "2026-12-04T00:05:36.396451+00:00",
   "sunlife|student associate software engineer mainframe winter 2027|ca-on": "2026-12-18T19:05:31.558642+00:00",
-  "super com|data engineering intern|ca": "2026-11-25T00:05:29.646113+00:00",
-  "super com|data engineering intern|ca-on": "2026-11-25T00:05:29.646113+00:00",
   "superhuman|machine learning research intern|ca-on": "2026-12-16T20:05:30.753253+00:00",
   "superhuman|software engineering intern|ca-on": "2026-12-05T02:05:28.494116+00:00",
   "superior data science|full stack agentic ai engineer intern|us": "2026-12-03T17:05:31.592634+00:00",
@@ -9212,12 +9206,6 @@
    "role": "Cloud Software Engineering Intern",
    "since": "2026-12-09"
   },
-  "https://zapply.jobs/l/d/oracle-wsp-100625": {
-   "company": "WSP",
-   "location": "Vancouver, BC",
-   "role": "Web Developer Intern – January 2027",
-   "since": "2026-12-03"
-  },
   "https://zapply.jobs/l/d/radancy-sanofi-47578250688": {
    "company": "Sanofi",
    "location": "Cambridge, Massachusetts",
@@ -9361,12 +9349,6 @@
    "location": "Draper, UT",
    "role": "AI Program Intern",
    "since": "2026-12-07"
-  },
-  "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202611-130688": {
-   "company": "Genentech",
-   "location": "South San Francisco",
-   "role": "2027 Summer Intern - Systems Biology AI for Biology Translation (AIBT)",
-   "since": "2026-12-03"
   },
   "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-130847": {
    "company": "Genentech",
