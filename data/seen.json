@@ -210,6 +210,9 @@
   "bosch group|software engineering intern agentic ai platform|us": "2026-12-22T14:31:30.713471+00:00",
   "bosch group|video production intern ai automation summer 2027 diablo tools|us": "2026-11-30T17:05:27.729158+00:00",
   "bosch|software engineering intern agentic ai platform|us": "2026-12-23T19:05:32.232149+00:00",
+  "boston children s hospital|ai healthcare intern coach college program|us": "2026-12-29T00:05:52.432993+00:00",
+  "boston children s hospital|machine learning in brain image analysis intern coach college|us": "2026-12-29T00:05:52.432993+00:00",
+  "boston children s hospital|software engineer intern|us": "2026-12-29T00:05:52.432993+00:00",
   "boston dynamics|software intern ai ml logistics robotics atlas team|us": "2026-12-19T17:05:34.203785+00:00",
   "boston dynamics|software intern ai ml logistics robotics stretch team|other": "2026-12-18T17:05:39.894588+00:00",
   "boston dynamics|software intern ai ml logistics robotics stretch team|us": "2026-12-19T17:05:34.203785+00:00",
@@ -329,6 +332,7 @@
   "coca cola canada bottling limited|co op cloud engineering|ca-on": "2026-12-01T19:05:30.756253+00:00",
   "coca cola canada bottling limited|co op data engineer|ca-on": "2026-12-01T19:05:30.756253+00:00",
   "coca cola canada bottling|co op data engineer|ca-on": "2026-12-01T20:05:31.054939+00:00",
+  "codal|full stack software engineer intern|us": "2026-12-29T00:05:52.432993+00:00",
   "coderabbit|software engineer intern|us": "2026-12-26T22:05:34.578273+00:00",
   "coldquanta|summer 2027 software engineering intern|us": "2026-12-15T05:05:31.862248+00:00",
   "collaborative robotics|software engineer intern agentic robotics|us": "2026-12-16T03:05:35.816470+00:00",
@@ -1103,7 +1107,6 @@
   "philadelphia gas works|data science intern engineering services|us": "2026-12-12T00:05:30.797410+00:00",
   "philip morris international|future in progress data science internship|ca-on": "2026-12-21T21:05:36.014269+00:00",
   "philips|co op data engineering reedsville pa july december 2027|us": "2026-12-06T17:05:27.728098+00:00",
-  "phydata inc|machine learning engineer intern|ca-on": "2026-11-29T00:05:32.013112+00:00",
   "physicsx|data science intern|us": "2026-12-01T14:05:31.098221+00:00",
   "picton mahoney asset management|data engineer intern|ca-on": "2026-12-05T02:05:28.494116+00:00",
   "picton mahoney asset management|intern data engineer winter 2027 8 months|ca-on": "2026-12-05T02:05:28.494116+00:00",
@@ -1725,6 +1728,7 @@
   "zynga|machine learning engineer intern|ca-on": "2026-12-02T00:05:26.928080+00:00"
  },
  "links": {
+  "http://codal.jobs/?gh_jid=5520773008": "2026-12-29",
   "http://getfiber.ai/careers?gh_jid=5225258007": "2026-10-07",
   "http://innovativesystems.applytojob.com/apply/nPMqeNSQOo/InternCoop-Summer-2027-Software-Engineering": "2026-10-28",
   "http://innovativesystems.applytojob.com/apply/wJuSCjOOqx/InternCoopSpring-2027-Software-Engineering": "2026-10-07",
@@ -5604,6 +5608,9 @@
   "https://simon.wd1.myworkdayjobs.com/simon/job/Indianapolis-IN/Intern---Front-End-Developer--Computer-Science--Web-Development--or-Information-Sciences-Majors-_R13975": "2026-10-07",
   "https://simonsfoundation.wd1.myworkdayjobs.com/simonsfoundationcareers/job/162-Fifth-Avenue-New-York-NY/Software-Engineer-Intern_R0002210": "2026-12-02",
   "https://simventions.jibeapply.com/jobs/1631?icims=1": "2026-10-28",
+  "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774": "2026-12-29",
+  "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854": "2026-12-29",
+  "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762": "2026-12-29",
   "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Pittsburgh-PA/Intern-AI-Center-of-Excellence-Data-Science_R92480-1": "2026-11-05",
   "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Pittsburgh-PA/Intern-Robotics-Software-Engineering_R92482": "2026-11-05",
   "https://smithnephew.wd5.myworkdayjobs.com/external/job/Andover-MA/Intern-Agentic-AI-Software-Engineering_R92953": "2026-10-21",
@@ -9438,12 +9445,6 @@
    "role": "Cloud Software Engineering Intern",
    "since": "2026-12-09"
   },
-  "https://zapply.jobs/l/d/radancy-sanofi-47578250688": {
-   "company": "Sanofi",
-   "location": "Cambridge, Massachusetts",
-   "role": "2027 US Coop Analytical Chemistry AI in NMR Cambridge",
-   "since": "2026-12-07"
-  },
   "https://zapply.jobs/l/d/rippling-apexanalytix-careers-0ab75bb7-08ee-403a-bbe5-3937bb948b19": {
    "company": "APEX Analytix",
    "location": "Greensboro, NC",
@@ -9461,12 +9462,6 @@
    "location": "Gaithersburg - MD",
    "role": "Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization",
    "since": "2026-12-10"
-  },
-  "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609308": {
-   "company": "Bristol Myers Squibb",
-   "location": "Seattle 400 Dexter - WA - US",
-   "role": "Summer Intern – AI for Single-Cell & Spatial Genomics in Neurodegeneration",
-   "since": "2026-12-07"
   },
   "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609335": {
    "company": "Bristol Myers Squibb",
@@ -9510,18 +9505,6 @@
    "role": "AI & Business Process Improvement Intern",
    "since": "2026-12-09"
   },
-  "https://zapply.jobs/l/d/workday-plexus-plexus-careers-R041586": {
-   "company": "Plexus",
-   "location": "Neenah, WI",
-   "role": "Intern - IT Data Science (Summer 2027)",
-   "since": "2026-12-07"
-  },
-  "https://zapply.jobs/l/d/workday-proofpoint-proofpointcareers-R15095": {
-   "company": "Proofpoint",
-   "location": "Draper, UT",
-   "role": "AI Program Intern",
-   "since": "2026-12-07"
-  },
   "https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-130847": {
    "company": "Genentech",
    "location": "South San Francisco",
@@ -9545,12 +9528,6 @@
    "location": "Waltham MA",
    "role": "Investment Banking & AI Product Intern",
    "since": "2026-12-08"
-  },
-  "https://zapply.jobs/l/d/workday-vanguard-vanguard-external-181766": {
-   "company": "Vanguard",
-   "location": "Malvern, PA",
-   "role": "College to Corporate IT Internship - Data Science (PA)",
-   "since": "2026-12-07"
   }
  }
 }
