@@ -337,6 +337,16 @@
   "Xradar"
  ],
  "today": {
+  "date": "2026-12-30",
+  "linkedin_results": 0,
+  "linkedin_runs": 0,
+  "new_jobs": 0,
+  "problems": [],
+  "runs": 0,
+  "visa_dropped": 0
+ },
+ "workday_blocked_at": "2026-12-30T03:05:32.049085+00:00",
+ "yesterday": {
   "date": "2026-12-29",
   "linkedin_results": 1356,
   "linkedin_runs": 16,
@@ -358,26 +368,5 @@
   "us_low_fit": 11,
   "us_no_canada": 11,
   "visa_dropped": 5
- },
- "workday_blocked_at": "2026-12-30T03:05:32.049085+00:00",
- "yesterday": {
-  "date": "2026-12-28",
-  "linkedin_results": 1017,
-  "linkedin_runs": 16,
-  "new_bc": 1,
-  "new_canada": 7,
-  "new_jobs": 11,
-  "problems": [
-   "⚠️ Apify failed, used JobSpy backup",
-   "⚠️ FluidAI Medical careers feed failing",
-   "⚠️ Apify failed, used JobSpy backup",
-   "⚠️ Kinaxis careers feed failing",
-   "⚠️ LayerZero Labs careers feed failing"
-  ],
-  "runs": 17,
-  "target_new": 2,
-  "us_low_fit": 6,
-  "us_no_canada": 11,
-  "visa_dropped": 10
  }
 }
