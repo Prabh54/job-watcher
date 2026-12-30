@@ -886,6 +886,8 @@
   "lockheed martin|vehicle systems integration engineer intern|us": "2026-12-09T14:05:29.601179+00:00",
   "lodgelink|intern software engineer|ca-ab": "2026-12-04T17:05:30.161004+00:00",
   "london computer systems|software developer co op intern|us": "2026-12-14T19:05:29.854013+00:00",
+  "loop|ai software engineer intern|other": "2026-12-30T00:05:36.371871+00:00",
+  "loop|ai software engineer intern|us": "2026-12-30T00:05:36.371871+00:00",
   "loto qu bec|stage d veloppement logiciel|ca-qc": "2026-12-03T23:05:40.239676+00:00",
   "lpl financial|intern 2027 data engineer|other": "2026-12-06T20:51:55.401461+00:00",
   "lucid motors|intern ai strategy and governance summer 2027|us": "2026-12-08T19:05:27.752309+00:00",
@@ -1565,6 +1567,7 @@
   "tencent|data science intern|us": "2026-12-02T01:05:28.783090+00:00",
   "tenet healthcare|data engineer intern|us": "2026-12-25T20:05:50.850837+00:00",
   "teradyne|ai engineer intern|us": "2026-12-26T16:05:35.034928+00:00",
+  "teradyne|software engineering co op|us": "2026-12-30T00:05:36.371871+00:00",
   "terrapower|ai developer intern finance|us": "2026-12-05T01:05:29.047452+00:00",
   "terrapower|ai developer intern hr technology workforce intelligence|us": "2026-12-05T01:05:29.047452+00:00",
   "terrapower|ai developer intern|us": "2026-12-16T21:05:31.374076+00:00",
@@ -2125,6 +2128,8 @@
   "https://ats.rippling.com/forterra/jobs/988bc637-2b57-4e15-b594-b2bb4b545395": "2026-12-17",
   "https://ats.rippling.com/golden/jobs/2ba326f7-9259-47df-9f54-bef4ce5c5fb5": "2026-10-29",
   "https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc": "2026-12-17",
+  "https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1": "2026-12-30",
+  "https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706": "2026-12-30",
   "https://ats.rippling.com/overland-ai/jobs/37dd9f44-cdb1-4e2e-98c5-800b9b8cb40e": "2026-10-29",
   "https://ats.rippling.com/raptor-maps-inc/jobs/be25d98e-262f-42a2-8276-dffbfbbf402a": "2026-11-18",
   "https://ats.rippling.com/rippling/jobs/a07e4e46-3721-4934-b57b-0d58412e22ba": "2026-10-28",
@@ -4811,6 +4816,7 @@
   "https://jobs.statefarm.com/jobs/46227?icims=1&lang=en-us": "2026-11-06",
   "https://jobs.statefarm.com/jobs/46353?icims=1": "2026-10-28",
   "https://jobs.teradyne.com/Teradyne/job/North-Reading-AI-Engineering-Intern,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1455140800/?ats=successfactors": "2026-12-26",
+  "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op,-Spring-2027,-(Teradyne,-North-Reading,-MA)-MA/1461696400/?ats=successfactors": "2026-12-30",
   "https://jobs.trilogyhs.com/jobs/214624?icims=1&lang=en-us": "2026-11-10",
   "https://jobs.uhsinc.com/jobs/367247?icims=1": "2026-10-28",
   "https://jobs.uhsinc.com/jobs/399372?icims=1&lang=en-us": "2026-12-10",
@@ -9524,12 +9530,6 @@
   "zoetis/zoetis": "zoetis.wd5.myworkdayjobs.com"
  },
  "zapply_pending": {
-  "https://zapply.jobs/l/d/eightfold-bostonscientific-563602813900562": {
-   "company": "Boston Scientific",
-   "location": "United States US-MN-Maple Grove",
-   "role": "Urology R&D Software Engineering Co-op",
-   "since": "2026-12-08"
-  },
   "https://zapply.jobs/l/d/oracle-emerson-electric-26008995": {
    "company": "Emerson Electric",
    "location": "Austin, TX, United States",
@@ -9553,18 +9553,6 @@
    "location": "Gaithersburg - MD",
    "role": "Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization",
    "since": "2026-12-10"
-  },
-  "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609335": {
-   "company": "Bristol Myers Squibb",
-   "location": "Cambridge Crossing MA US",
-   "role": "Spatial Omics Data Platform & AI Agents Intern",
-   "since": "2026-12-08"
-  },
-  "https://zapply.jobs/l/d/workday-bristolmyerssquibb-bms-R1609336": {
-   "company": "Bristol Myers Squibb",
-   "location": "Princeton NJ US",
-   "role": "Agentic AI & Enterprise Workflow Automation Intern",
-   "since": "2026-12-08"
   },
   "https://zapply.jobs/l/d/workday-gdit-external-career-site-RQ232949": {
    "company": "GDIT",
@@ -9613,12 +9601,6 @@
    "location": "New York - New York",
    "role": "Summer 2027 Intern - AI Builder",
    "since": "2026-12-14"
-  },
-  "https://zapply.jobs/l/d/workday-ssctech-ssctechnologies-R48292": {
-   "company": "SS&C Technologies",
-   "location": "Waltham MA",
-   "role": "Investment Banking & AI Product Intern",
-   "since": "2026-12-08"
   }
  }
 }
