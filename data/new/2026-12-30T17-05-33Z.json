@@ -1,0 +1,62 @@
+[
+ {
+  "company": "BMO",
+  "role": "Software Developer, Summer 2027 (Co-op/Internship) - 8 Months",
+  "location": "Toronto, ON",
+  "link": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-1",
+  "source": "Zapply Canada",
+  "jd": "",
+  "posted": "",
+  "visa": "",
+  "target": true,
+  "id": "1ee0e28b11",
+  "found_at": "2026-12-30T10:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ },
+ {
+  "company": "BMO",
+  "role": "Software Developer, Summer 2027 (Co-op/Internship) - 4 Months",
+  "location": "Toronto, ON",
+  "link": "https://bmo.wd3.myworkdayjobs.com/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031568-1",
+  "source": "Zapply Canada",
+  "jd": "",
+  "posted": "",
+  "visa": "",
+  "target": true,
+  "id": "56b123ea47",
+  "found_at": "2026-12-30T10:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ },
+ {
+  "company": "Huawei",
+  "role": "Engineer Co-op - Compiler",
+  "location": "Markham, ON, Canada",
+  "link": "https://huaweicanada.recruitee.com/o/co-op-engineer-compiler-7",
+  "source": "frogg Canada",
+  "jd": "Huawei Canada has an immediate co-op opening for an Engineer. \n \n About the team: \n The Heterogeneous Compiler Lab, led by esteemed technical experts with extensive industry and academic experience, publishes innovative research at leading conferences. Recognized as key contributors to the LLVM Compiler Infrastructure project, this lab excels in developing diversified IP compiler collaborations, focusing on AI, GPU, and CPU architectures. Our efforts include heterogeneous compilation technology and SW-HW co-design, optimizing for AI, graphics, games, and mobile applications while tackling technological challenges through open-source community. \n \n About the job: \n \n• Design, develop, and test software to satisfy business requirements in a wide range of products, possibly including (but not limited to): \n \n• Compilers targeting next-generation mobile, network, or server hardware; \n \n• Language runtimes for new programming languages; \n \n• System-level optimization of deep learning frameworks; \n \n• Concurrent programming frameworks and distributed systems that can scale from embedded devices to cloud services. \n \n• Analyze and optimize software system performance. \n \n• Participate in scrums and project planning. \n \n• Learn and adopt new technologies; research, survey, and present industry trends to the team. \n \n The total target annual compensation for this position ranges from $58,000 to $104,000 depending on education, experience, and demonstrated expertise. \n\n About the ideal candidate: \n \n• Currently enrolled in a university and registered with the school’s co-op program. \n \n• Major in Computer Science, Computer Engineering, or another relevant discipline. \n \n• Strong background in C++ programming. \n \n• Solid grasp of fundamental concepts related to system design, such as data structures, algorithms, and operating systems. \n \n• Experience working in Linux, or Unix-like development environment; proficiency in a Unix shell. \n \n Additional Information: \n Huawei Canada is committed to a fair, inclusive, and accessible recruitment process. If you require accommodation during any stage of the hiring process, please let us know and we will work with you to meet your needs. \n All applications for this position are reviewed directly by our hiring team, we do not use artificial intelligence tools to screen or select candidates.",
+  "posted": "",
+  "visa": "",
+  "target": false,
+  "id": "763531e5cb",
+  "found_at": "2026-12-30T10:05-07:00",
+  "fit": 3,
+  "fit_why": "C++ compiler/systems work, outside his web and LLM stack"
+ },
+ {
+  "company": "BMO",
+  "role": "Junior Software Developer, Summer 2027 (Co-op/Internship) - 8 Months",
+  "location": "Toronto, ON, CAN",
+  "link": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565",
+  "source": "HansonChen06 Canada",
+  "jd": "",
+  "posted": "",
+  "visa": "",
+  "target": true,
+  "id": "4c9fa8719c",
+  "found_at": "2026-12-30T10:05-07:00",
+  "fit": "",
+  "fit_why": ""
+ }
+]
