@@ -326,7 +326,11 @@
   "carfax canada|developer co op|ca-on": "2026-11-27T18:05:38.044679+00:00",
   "cargurus|data platform engineer intern|us": "2026-11-24T14:05:33.350526+00:00",
   "cargurus|finance ai solutions intern|us": "2026-11-24T14:05:33.350526+00:00",
+<<<<<<< HEAD
   "cargurus|software development engineer intern full stack|us": "2026-12-31T20:05:30.960783+00:00",
+=======
+  "cargurus|software development engineer intern full stack|us": "2026-12-31T20:12:35.295229+00:00",
+>>>>>>> f989b3a (watcher run 2026-12-31T20:17Z)
   "cargurus|software development engineer intern|us": "2026-11-24T14:05:33.350526+00:00",
   "cargurus|software engineer intern full stack|us": "2026-11-24T14:05:33.350526+00:00",
   "cariad inc|contract intern engineer i vla triage infrastructure optimization|us": "2026-12-03T18:05:33.470518+00:00",
