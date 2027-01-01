@@ -227,3 +227,4 @@ Found,Fit,Company,Role,Location,Source,Link,Fit_Why
 2026-12-31,4,Fab2,Infrastructure Software Engineering Intern - Summer,"Austin, TX +1",speedyapply USA,https://jobs.ashbyhq.com/Fab2/53f3fe23-9d2d-4eef-bd28-968d011f86c7,Rust/Go systems infra and bare-metal ops; his stack is web/Python
 2026-12-31,3,Fab2,Rust Software Engineering Intern - Chip Design Tools - Summer,"Austin, TX +1",speedyapply USA,https://jobs.ashbyhq.com/Fab2/2b0ab443-c7d8-4547-9766-111747f0b361,Rust-core systems and graphics role; no Rust or wgpu experience
 >>>>>>> f989b3a (watcher run 2026-12-31T20:17Z)
+2027-01-01,6,The Church of Jesus Christ of Latter-day Saints,Software Engineer Technical Intern,"Riverton, UT; Lehi, UT",Simplify Summer 2027,https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280,"Generic enterprise internship; Java/.NET/cloud-infra leaning, limited core-stack overlap"
